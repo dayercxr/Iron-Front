@@ -1,0 +1,316 @@
+{
+  "version": "19.0.0",
+  "bundleSha256": "896f211f7eab56bd260622caee87feb9287fefa20612772d2f59986f96fe3adf",
+  "passed": 18,
+  "results": [
+    {
+      "name": "hq family 0: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "hq family 1: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "hq family 2: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "armor family 0: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "armor family 1: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "armor family 2: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "air family 0: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "air family 1: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "air family 2: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "relay family 0: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "relay family 1: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "relay family 2: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "fort family 0: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "fort family 1: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "fort family 2: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "missile family 0: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "missile family 1: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    },
+    {
+      "name": "missile family 2: less material grain, retained strong edges and exact alpha",
+      "status": "passed"
+    }
+  ],
+  "stats": [
+    {
+      "type": "hq",
+      "family": 0,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39901,
+      "flatSurfaceResidualBefore": 5.211928481742293,
+      "flatSurfaceResidualAfter": 2.6439390052880833,
+      "noiseRatio": 0.5072861253852513,
+      "strongEdgeContrastRatio": 0.8999558380650343,
+      "edges": 9932,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "hq",
+      "family": 1,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39810,
+      "flatSurfaceResidualBefore": 5.120344686008492,
+      "flatSurfaceResidualAfter": 2.6119288809344408,
+      "noiseRatio": 0.5101080183276765,
+      "strongEdgeContrastRatio": 0.9039879404015115,
+      "edges": 9870,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "hq",
+      "family": 2,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39485,
+      "flatSurfaceResidualBefore": 5.248456897556025,
+      "flatSurfaceResidualAfter": 2.683393117639581,
+      "noiseRatio": 0.5112727740774853,
+      "strongEdgeContrastRatio": 0.9018894680218721,
+      "edges": 10034,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "armor",
+      "family": 0,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39985,
+      "flatSurfaceResidualBefore": 5.087238325622105,
+      "flatSurfaceResidualAfter": 2.5748045066899894,
+      "noiseRatio": 0.5061301126235566,
+      "strongEdgeContrastRatio": 0.9006456169878224,
+      "edges": 9925,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "armor",
+      "family": 1,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39694,
+      "flatSurfaceResidualBefore": 5.0108866642313235,
+      "flatSurfaceResidualAfter": 2.5344496284073226,
+      "noiseRatio": 0.5057886554287314,
+      "strongEdgeContrastRatio": 0.9036794993383905,
+      "edges": 9951,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "armor",
+      "family": 2,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39623,
+      "flatSurfaceResidualBefore": 5.14009133836403,
+      "flatSurfaceResidualAfter": 2.619395426898486,
+      "noiseRatio": 0.5096009495683743,
+      "strongEdgeContrastRatio": 0.9019673573553779,
+      "edges": 9959,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "air",
+      "family": 0,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 48016,
+      "flatSurfaceResidualBefore": 4.755052121167889,
+      "flatSurfaceResidualAfter": 2.4263213189353556,
+      "noiseRatio": 0.5102617715028172,
+      "strongEdgeContrastRatio": 0.9055299782672315,
+      "edges": 10917,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "air",
+      "family": 1,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 48135,
+      "flatSurfaceResidualBefore": 4.814042186558582,
+      "flatSurfaceResidualAfter": 2.4745890910979362,
+      "noiseRatio": 0.5140356056719453,
+      "strongEdgeContrastRatio": 0.9047847341399605,
+      "edges": 10775,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "air",
+      "family": 2,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 48005,
+      "flatSurfaceResidualBefore": 4.936498071034209,
+      "flatSurfaceResidualAfter": 2.5126393177793847,
+      "noiseRatio": 0.5089922616444941,
+      "strongEdgeContrastRatio": 0.9060331063368157,
+      "edges": 11678,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "relay",
+      "family": 0,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 40194,
+      "flatSurfaceResidualBefore": 5.1562663992138535,
+      "flatSurfaceResidualAfter": 2.6156562049061858,
+      "noiseRatio": 0.507277165761835,
+      "strongEdgeContrastRatio": 0.9000188006985389,
+      "edges": 9805,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "relay",
+      "family": 1,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 38919,
+      "flatSurfaceResidualBefore": 5.154943838485082,
+      "flatSurfaceResidualAfter": 2.608675357794378,
+      "noiseRatio": 0.5060531093120516,
+      "strongEdgeContrastRatio": 0.9014116551672143,
+      "edges": 9715,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "relay",
+      "family": 2,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 40219,
+      "flatSurfaceResidualBefore": 5.118464731843151,
+      "flatSurfaceResidualAfter": 2.5909637062085107,
+      "noiseRatio": 0.5061993863295624,
+      "strongEdgeContrastRatio": 0.8991500606996333,
+      "edges": 9698,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "fort",
+      "family": 0,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 39242,
+      "flatSurfaceResidualBefore": 5.238538955710703,
+      "flatSurfaceResidualAfter": 2.649715446460392,
+      "noiseRatio": 0.5058119198620926,
+      "strongEdgeContrastRatio": 0.8994281891554311,
+      "edges": 10149,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "fort",
+      "family": 1,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 40232,
+      "flatSurfaceResidualBefore": 5.265537819397494,
+      "flatSurfaceResidualAfter": 2.6574893753728266,
+      "noiseRatio": 0.5046947655722864,
+      "strongEdgeContrastRatio": 0.8991271720159056,
+      "edges": 9986,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "fort",
+      "family": 2,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 40067,
+      "flatSurfaceResidualBefore": 5.274500284523371,
+      "flatSurfaceResidualAfter": 2.6629637557091765,
+      "noiseRatio": 0.5048750804930168,
+      "strongEdgeContrastRatio": 0.90071104910665,
+      "edges": 9794,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "missile",
+      "family": 0,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 24056,
+      "flatSurfaceResidualBefore": 5.298452244762178,
+      "flatSurfaceResidualAfter": 2.796248010891269,
+      "noiseRatio": 0.5277480822169379,
+      "strongEdgeContrastRatio": 0.9214737666562367,
+      "edges": 9925,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "missile",
+      "family": 1,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 23787,
+      "flatSurfaceResidualBefore": 5.104096289990333,
+      "flatSurfaceResidualAfter": 2.6814689557321256,
+      "noiseRatio": 0.525356263554582,
+      "strongEdgeContrastRatio": 0.9207727775316031,
+      "edges": 9974,
+      "maxAlphaError": 0
+    },
+    {
+      "type": "missile",
+      "family": 2,
+      "nativeCell": 2048,
+      "comparisonDensity": 4,
+      "samples": 26664,
+      "flatSurfaceResidualBefore": 5.105676652040168,
+      "flatSurfaceResidualAfter": 2.590148216696674,
+      "noiseRatio": 0.5073075310520656,
+      "strongEdgeContrastRatio": 0.9285566755190374,
+      "edges": 8343,
+      "maxAlphaError": 0
+    }
+  ],
+  "note": "Compares cached v18 and v19 relief on identical source pixels at LOD 4. This density audit does not downsample or replace delivered artwork. Native atlas continuity is independently verified by art-audit-v19.py."
+}

@@ -1,0 +1,73 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 12,
+  "results": [
+    {
+      "name": "survival counts cover every integer from 7 to 40, including 7 and 13",
+      "status": "passed"
+    },
+    {
+      "name": "early count ranges widen gradually and keep sparse maps available at every level",
+      "status": "passed"
+    },
+    {
+      "name": "rival counts reserve two bases per faction and at least three neutral expansion sites",
+      "status": "passed"
+    },
+    {
+      "name": "400 generated maps have separated, bounded sites and complete productive road networks",
+      "status": "passed"
+    },
+    {
+      "name": "most links are diagonal and a substantial share have visible gentle arcs",
+      "status": "passed"
+    },
+    {
+      "name": "seeded generation is repeatable and different seeds yield different layouts",
+      "status": "passed"
+    },
+    {
+      "name": "six fixed campaigns have deterministic irregular layouts and their designed force counts",
+      "status": "passed"
+    },
+    {
+      "name": "curved-road tank movement uses the drawn centerline and reaches its next node without corner stops",
+      "status": "passed"
+    },
+    {
+      "name": "saved layouts and moving convoy positions survive import with no added or replaced roads",
+      "status": "passed"
+    },
+    {
+      "name": "valid old straight-road networks are preserved exactly rather than gaining new random links",
+      "status": "passed"
+    },
+    {
+      "name": "invalid or incomplete saved road graphs repair connectivity without losing valid saved paths",
+      "status": "passed"
+    },
+    {
+      "name": "the survival briefing explains sparse counts without exposing map or faction selectors",
+      "status": "passed"
+    }
+  ],
+  "stats": {
+    "maps": 400,
+    "edges": 10781,
+    "minSpacing": 238.23725853835077,
+    "maxSegmentTurn": 0.14851884164329254,
+    "curved": 10770,
+    "diagonal": 7392,
+    "maxGenerationMs": 1474.9925809999986
+  },
+  "limitations": [
+    "Seeded property and simulation checks; not a human balance playtest or an Apple M3 GPU benchmark."
+  ],
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

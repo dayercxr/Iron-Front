@@ -1,0 +1,126 @@
+{
+  "version": "21.0.0",
+  "bundleSha256": "8df406f577472e8c0d9b7d5d46bf95da5b95888afee0e83d88a1088aca4642d2",
+  "passed": 17,
+  "results": [
+    {
+      "name": "offline title boots at DPR 2 and exposes working menu buttons",
+      "status": "passed"
+    },
+    {
+      "name": "title contains a short readable menu and one grounded background with no equipment collage",
+      "status": "passed",
+      "visibleText": "IRON\nFRONT\nCampaign\nSurvival\nResearch\nArsenal\nTraining\nField manual\nUSA Command\n21.0"
+    },
+    {
+      "name": "campaign shows six mission names, progression locks and difficulty without revealing level characteristics",
+      "status": "passed"
+    },
+    {
+      "name": "selecting the first mission deploys directly through the real loading path with saved difficulty",
+      "status": "passed"
+    },
+    {
+      "name": "battlefield header and floating command dock are substantially reduced",
+      "status": "passed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1512,
+        "h": 43
+      },
+      "dock": {
+        "x": 318.5,
+        "y": 871.40625,
+        "w": 875,
+        "h": 100.59375
+      }
+    },
+    {
+      "name": "all combat commands remain accessible in the compact HUD",
+      "status": "passed"
+    },
+    {
+      "name": "dispatch fractions and read-only minimap focus work",
+      "status": "passed"
+    },
+    {
+      "name": "campaign pause, restart cancellation and Escape resume work",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research and highlighted prerequisite links remain functional",
+      "status": "passed"
+    },
+    {
+      "name": "on-demand arsenal decodes portraits after lazy title startup",
+      "status": "passed"
+    },
+    {
+      "name": "arrival silhouettes remain full-size through the merge, rotation and fade",
+      "status": "passed",
+      "frames": 6
+    },
+    {
+      "name": "1280px viewport retains compact commands and expandable minimap",
+      "status": "passed"
+    },
+    {
+      "name": "760px viewport retains compact commands and expandable minimap",
+      "status": "passed"
+    },
+    {
+      "name": "130 percent text scaling keeps the compact HUD inside a narrow window",
+      "status": "passed",
+      "dock": {
+        "x": 12,
+        "y": 693.71875,
+        "w": 736,
+        "h": 96.28125
+      }
+    },
+    {
+      "name": "survival retirement clears the active run and returns to the new menu",
+      "status": "passed"
+    },
+    {
+      "name": "manual, command identity and training remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "tested flows have no JavaScript or material-worker errors and respect the finish cache budget",
+      "status": "passed",
+      "material": {
+        "pixels": 15715998,
+        "budget": 83886080,
+        "entries": 86,
+        "queued": 3,
+        "pending": 4,
+        "builds": 86,
+        "synchronous": 0,
+        "evictions": 0,
+        "errors": 0,
+        "worker": true
+      }
+    }
+  ],
+  "screenshots": [
+    "qa/home-v21.jpg",
+    "qa/campaign-v21.jpg",
+    "qa/battle-v21.jpg",
+    "qa/pause-v21.jpg",
+    "qa/research-v21.jpg",
+    "qa/parking-0-v21.jpg",
+    "qa/parking-0_25-v21.jpg",
+    "qa/parking-0_65-v21.jpg",
+    "qa/parking-1_15-v21.jpg",
+    "qa/parking-1_4-v21.jpg",
+    "qa/parking-1_65-v21.jpg",
+    "qa/battle-1280-v21.jpg",
+    "qa/battle-760-v21.jpg",
+    "qa/battle-760-large-v21.jpg",
+    "qa/home-return-v21.jpg"
+  ],
+  "engine": "158.0.8127.0",
+  "note": "Software Chromium, DPR 2. Test-only simulation freeze; real UI deployment and native terrain generation remain enabled. Native M3 Pro and Safari/Firefox performance not measured."
+}

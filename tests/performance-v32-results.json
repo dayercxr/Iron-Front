@@ -1,0 +1,334 @@
+{
+  "version": "32.0.0",
+  "bundleSha256": "d8afe97b90fdf82cab5395574392e057dc4e4ed6b6867fe05a0e228f43e6b7c8",
+  "passed": 7,
+  "results": [
+    {
+      "name": "dense combined-arms play retains High / DPR 2, native textures and bounded render caches",
+      "status": "passed"
+    },
+    {
+      "name": "a minor HUD height change reuses the native backdrop instead of rebuilding the map",
+      "status": "passed"
+    },
+    {
+      "name": "worker and synchronous tank finishes preserve alpha and pixels, including worker-failure fallback",
+      "status": "passed",
+      "maxRGB": 0,
+      "alpha": 0,
+      "transferredInput": true,
+      "fallbackMismatch": 0,
+      "detachedFallbackMismatch": 0
+    },
+    {
+      "name": "controlled combat improves p95 draw cost while retaining the exact battle state",
+      "status": "passed",
+      "baseline": {
+        "median": 130,
+        "p95": 261.1000000005588,
+        "max": 398.90000000037253,
+        "over100": 106
+      },
+      "current": {
+        "median": 100.3999999994412,
+        "p95": 131.80000000074506,
+        "max": 222.20000000018626,
+        "over100": 62
+      }
+    },
+    {
+      "name": "controlled zoom improves p95 draw cost while retaining the exact battle state",
+      "status": "passed",
+      "baseline": {
+        "median": 344.90000000037253,
+        "p95": 434,
+        "max": 584.3000000007451,
+        "over100": 120
+      },
+      "current": {
+        "median": 230.6000000005588,
+        "p95": 320.59999999962747,
+        "max": 455.79999999981374,
+        "over100": 120
+      }
+    },
+    {
+      "name": "native tank texture finishing leaves the UI thread while heartbeat stalls remain bounded",
+      "status": "passed",
+      "baseline": {
+        "mainFinish": {
+          "calls": 6,
+          "total": 142.20000000018626,
+          "max": 57.40000000037253
+        },
+        "duration": 795.0999999996275,
+        "heartbeats": 34,
+        "p95": 66,
+        "max": 149,
+        "native": true,
+        "prep": null
+      },
+      "current": {
+        "mainFinish": {
+          "calls": 6,
+          "total": 0.9000000013038516,
+          "max": 0.20000000018626451
+        },
+        "duration": 588.9000000003725,
+        "heartbeats": 34,
+        "p95": 34.5,
+        "max": 36.799999999813735,
+        "native": true,
+        "prep": {
+          "jobs": 18,
+          "errors": 0,
+          "pending": 0
+        }
+      }
+    },
+    {
+      "name": "dense gameplay, zoom reversal, texture promotion and fallback produce no page errors",
+      "status": "passed"
+    }
+  ],
+  "runs": {
+    "baseline": {
+      "combat": {
+        "draw": {
+          "median": 130,
+          "p95": 261.1000000005588,
+          "max": 398.90000000037253,
+          "over100": 106
+        },
+        "frame": {
+          "median": 170.79999999981374,
+          "p95": 318.29999999981374,
+          "max": 453.90000000037253,
+          "over100": 120
+        },
+        "state": "ede7fa1e46d2d9e2c517ea46a2f14af2c6490628e4da43b8aab50d63c2be75d3",
+        "resources": {
+          "views": null,
+          "prep": null,
+          "materials": {
+            "pixels": 2170422,
+            "fallbackPixels": 2170422,
+            "fallbackBudget": 20971520,
+            "budget": 83886080,
+            "entries": 65,
+            "queued": 0,
+            "pending": 0,
+            "builds": 65,
+            "synchronous": 0,
+            "evictions": 0,
+            "errors": 0,
+            "worker": true
+          },
+          "terrain": {
+            "builds": 2,
+            "pixels": 48465600,
+            "budget": 50331648,
+            "bitmapPromotions": 0
+          },
+          "density": 2,
+          "canvas": [
+            2560,
+            1514
+          ]
+        }
+      },
+      "zoom": {
+        "draw": {
+          "median": 344.90000000037253,
+          "p95": 434,
+          "max": 584.3000000007451,
+          "over100": 120
+        },
+        "frame": {
+          "median": 399.5,
+          "p95": 474.40000000037253,
+          "max": 623.4000000003725,
+          "over100": 120
+        },
+        "state": "3d198de4e3f72a84f7129f0b4d1de037adb08f34a5d30e62442092c6e94935a5",
+        "resources": {
+          "views": null,
+          "prep": null,
+          "materials": {
+            "pixels": 9540501,
+            "fallbackPixels": 6033821,
+            "fallbackBudget": 20971520,
+            "budget": 83886080,
+            "entries": 86,
+            "queued": 17,
+            "pending": 18,
+            "builds": 139,
+            "synchronous": 0,
+            "evictions": 0,
+            "errors": 0,
+            "worker": true
+          },
+          "terrain": {
+            "builds": 2,
+            "pixels": 48465600,
+            "budget": 50331648,
+            "bitmapPromotions": 0
+          },
+          "density": 2,
+          "canvas": [
+            2560,
+            1514
+          ]
+        }
+      },
+      "preparation": {
+        "mainFinish": {
+          "calls": 6,
+          "total": 142.20000000018626,
+          "max": 57.40000000037253
+        },
+        "duration": 795.0999999996275,
+        "heartbeats": 34,
+        "p95": 66,
+        "max": 149,
+        "native": true,
+        "prep": null
+      }
+    },
+    "current": {
+      "combat": {
+        "draw": {
+          "median": 100.3999999994412,
+          "p95": 131.80000000074506,
+          "max": 222.20000000018626,
+          "over100": 62
+        },
+        "frame": {
+          "median": 136.8999999994412,
+          "p95": 202.3999999994412,
+          "max": 259.19999999925494,
+          "over100": 120
+        },
+        "state": "ede7fa1e46d2d9e2c517ea46a2f14af2c6490628e4da43b8aab50d63c2be75d3",
+        "resources": {
+          "views": {
+            "pixels": 20964352,
+            "budget": 20971520,
+            "hits": 9487,
+            "builds": 11672,
+            "allocations": 892,
+            "reuses": 10780,
+            "shadowPixels": 8388608,
+            "shadowBudget": 8388608
+          },
+          "prep": {
+            "jobs": 6,
+            "errors": 0,
+            "pending": 0
+          },
+          "materials": {
+            "pixels": 2170422,
+            "fallbackPixels": 2170422,
+            "fallbackBudget": 20971520,
+            "budget": 83886080,
+            "entries": 65,
+            "queued": 0,
+            "pending": 0,
+            "builds": 65,
+            "synchronous": 0,
+            "evictions": 0,
+            "errors": 0,
+            "worker": true
+          },
+          "terrain": {
+            "builds": 2,
+            "pixels": 49500384,
+            "budget": 50331648,
+            "bitmapPromotions": 2
+          },
+          "density": 2,
+          "canvas": [
+            2560,
+            1514
+          ]
+        }
+      },
+      "zoom": {
+        "draw": {
+          "median": 230.6000000005588,
+          "p95": 320.59999999962747,
+          "max": 455.79999999981374,
+          "over100": 120
+        },
+        "frame": {
+          "median": 291.5,
+          "p95": 400,
+          "max": 546.5,
+          "over100": 120
+        },
+        "state": "3d198de4e3f72a84f7129f0b4d1de037adb08f34a5d30e62442092c6e94935a5",
+        "resources": {
+          "views": {
+            "pixels": 20954112,
+            "budget": 20971520,
+            "hits": 18436,
+            "builds": 30236,
+            "allocations": 909,
+            "reuses": 29327,
+            "shadowPixels": 8388608,
+            "shadowBudget": 8388608
+          },
+          "prep": {
+            "jobs": 6,
+            "errors": 0,
+            "pending": 0
+          },
+          "materials": {
+            "pixels": 9800065,
+            "fallbackPixels": 6167457,
+            "fallbackBudget": 20971520,
+            "budget": 83886080,
+            "entries": 87,
+            "queued": 15,
+            "pending": 16,
+            "builds": 141,
+            "synchronous": 0,
+            "evictions": 0,
+            "errors": 0,
+            "worker": true
+          },
+          "terrain": {
+            "builds": 2,
+            "pixels": 49500384,
+            "budget": 50331648,
+            "bitmapPromotions": 2
+          },
+          "density": 2,
+          "canvas": [
+            2560,
+            1514
+          ]
+        }
+      },
+      "preparation": {
+        "mainFinish": {
+          "calls": 6,
+          "total": 0.9000000013038516,
+          "max": 0.20000000018626451
+        },
+        "duration": 588.9000000003725,
+        "heartbeats": 34,
+        "p95": 34.5,
+        "max": 36.799999999813735,
+        "native": true,
+        "prep": {
+          "jobs": 18,
+          "errors": 0,
+          "pending": 0
+        }
+      }
+    }
+  },
+  "engine": "158.0.8127.0",
+  "note": "Matched software Chromium, High / DPR 2, 1280x800; 80 convoys on campaign operation 50. Native Mac GPU FPS is not measured. Warm-up is excluded. Simulation states must remain exact."
+}

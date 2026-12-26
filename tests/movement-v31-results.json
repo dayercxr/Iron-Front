@@ -1,0 +1,226 @@
+{
+  "version": "31.0.0",
+  "bundleSha256": "327d61a710ea0810db0daf7493a26d52c5ff8f04a28aeff04d6a5dd98d3cf521",
+  "passed": 6,
+  "results": [
+    {
+      "name": "all 32 native view boundaries lose their abrupt silhouette step, including the heading wrap",
+      "status": "passed",
+      "cases": [
+        {
+          "kind": "tank",
+          "index": 0,
+          "before": 2.5064111328125,
+          "after": 0.03498291015625
+        },
+        {
+          "kind": "tank",
+          "index": 1,
+          "before": 2.44892333984375,
+          "after": 0.03426025390625
+        },
+        {
+          "kind": "tank",
+          "index": 2,
+          "before": 2.36267822265625,
+          "after": 0.0314697265625
+        },
+        {
+          "kind": "tank",
+          "index": 3,
+          "before": 2.3494580078125,
+          "after": 0.03410888671875
+        },
+        {
+          "kind": "tank",
+          "index": 4,
+          "before": 2.30725830078125,
+          "after": 0.0318701171875
+        },
+        {
+          "kind": "tank",
+          "index": 5,
+          "before": 2.28384521484375,
+          "after": 0.03210693359375
+        },
+        {
+          "kind": "tank",
+          "index": 6,
+          "before": 2.43087890625,
+          "after": 0.0336572265625
+        },
+        {
+          "kind": "tank",
+          "index": 7,
+          "before": 2.42907470703125,
+          "after": 0.03411376953125
+        },
+        {
+          "kind": "tank",
+          "index": 8,
+          "before": 2.48712890625,
+          "after": 0.034267578125
+        },
+        {
+          "kind": "tank",
+          "index": 9,
+          "before": 2.36702880859375,
+          "after": 0.036123046875
+        },
+        {
+          "kind": "tank",
+          "index": 10,
+          "before": 2.73946044921875,
+          "after": 0.03351806640625
+        },
+        {
+          "kind": "tank",
+          "index": 11,
+          "before": 2.75267578125,
+          "after": 0.043818359375
+        },
+        {
+          "kind": "tank",
+          "index": 12,
+          "before": 2.71255615234375,
+          "after": 0.0364697265625
+        },
+        {
+          "kind": "tank",
+          "index": 13,
+          "before": 2.64477294921875,
+          "after": 0.03459716796875
+        },
+        {
+          "kind": "tank",
+          "index": 14,
+          "before": 2.41027587890625,
+          "after": 0.03415771484375
+        },
+        {
+          "kind": "tank",
+          "index": 15,
+          "before": 2.48791259765625,
+          "after": 0.03281982421875
+        },
+        {
+          "kind": "heli",
+          "index": 0,
+          "before": 1.143056640625,
+          "after": 0.015439453125
+        },
+        {
+          "kind": "heli",
+          "index": 1,
+          "before": 1.32968994140625,
+          "after": 0.01947265625
+        },
+        {
+          "kind": "heli",
+          "index": 2,
+          "before": 1.484296875,
+          "after": 0.01935302734375
+        },
+        {
+          "kind": "heli",
+          "index": 3,
+          "before": 1.469833984375,
+          "after": 0.0230322265625
+        },
+        {
+          "kind": "heli",
+          "index": 4,
+          "before": 1.4521875,
+          "after": 0.02247314453125
+        },
+        {
+          "kind": "heli",
+          "index": 5,
+          "before": 1.42500244140625,
+          "after": 0.0184130859375
+        },
+        {
+          "kind": "heli",
+          "index": 6,
+          "before": 1.24631103515625,
+          "after": 0.01825439453125
+        },
+        {
+          "kind": "heli",
+          "index": 7,
+          "before": 1.0788623046875,
+          "after": 0.01538818359375
+        },
+        {
+          "kind": "heli",
+          "index": 8,
+          "before": 1.33684814453125,
+          "after": 0.01572265625
+        },
+        {
+          "kind": "heli",
+          "index": 9,
+          "before": 1.37469970703125,
+          "after": 0.01988037109375
+        },
+        {
+          "kind": "heli",
+          "index": 10,
+          "before": 1.220263671875,
+          "after": 0.01623291015625
+        },
+        {
+          "kind": "heli",
+          "index": 11,
+          "before": 1.06745361328125,
+          "after": 0.01780029296875
+        },
+        {
+          "kind": "heli",
+          "index": 12,
+          "before": 1.02704345703125,
+          "after": 0.0175634765625
+        },
+        {
+          "kind": "heli",
+          "index": 13,
+          "before": 1.14287109375,
+          "after": 0.01365234375
+        },
+        {
+          "kind": "heli",
+          "index": 14,
+          "before": 1.25373291015625,
+          "after": 0.01785888671875
+        },
+        {
+          "kind": "heli",
+          "index": 15,
+          "before": 1.25219482421875,
+          "after": 0.016728515625
+        }
+      ]
+    },
+    {
+      "name": "interpolated views retain opacity, full silhouettes and one application of the parking fade",
+      "status": "passed"
+    },
+    {
+      "name": "moving figures retain fractional-pixel travel instead of snapping to pixel centers",
+      "status": "passed"
+    },
+    {
+      "name": "wheel and button zoom ease to their target while preserving the point under the cursor",
+      "status": "passed"
+    },
+    {
+      "name": "zoom timing agrees at 30/60/120 Hz and handles reversal, fit and zoom limits",
+      "status": "passed"
+    },
+    {
+      "name": "all 29 existing platform trajectories and convoy poses remain exact to the approved v29 build",
+      "status": "passed",
+      "traces": 58
+    }
+  ]
+}

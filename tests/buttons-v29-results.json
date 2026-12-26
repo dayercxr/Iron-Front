@@ -1,0 +1,2160 @@
+{
+  "version": "29.0.0",
+  "bundleSha256": "b9eb9293801a3120dcb5ac4158ca4aab63276804f4eb2d20110dcd53c1f3060d",
+  "passed": 2,
+  "results": [
+    {
+      "name": "all button text and symbols fit their own boxes across 306 screen/scale/layout cases",
+      "status": "passed"
+    },
+    {
+      "name": "interface audit produces no browser errors",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "home",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "campaign",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "settings",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "reset",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "nation",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "research-0",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "research-1",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "research-2",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "research-3",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "research-4",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "research-5",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "arsenal",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "defenses",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "manual",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "screen": "restart",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "hud",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "pause",
+      "issues": 0
+    },
+    {
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "screen": "restart",
+      "issues": 0
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

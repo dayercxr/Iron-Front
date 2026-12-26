@@ -1,0 +1,226 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 6,
+  "results": [
+    {
+      "name": "desert native map is fully painted at fractional zooms and legal extreme pans without black border seams",
+      "status": "passed",
+      "frames": 5,
+      "backdropBuilds": 1
+    },
+    {
+      "name": "green native map is fully painted at fractional zooms and legal extreme pans without black border seams",
+      "status": "passed",
+      "frames": 5,
+      "backdropBuilds": 1
+    },
+    {
+      "name": "snow native map is fully painted at fractional zooms and legal extreme pans without black border seams",
+      "status": "passed",
+      "frames": 5,
+      "backdropBuilds": 1
+    },
+    {
+      "name": "ash native map is fully painted at fractional zooms and legal extreme pans without black border seams",
+      "status": "passed",
+      "frames": 5,
+      "backdropBuilds": 1
+    },
+    {
+      "name": "urban native map is fully painted at fractional zooms and legal extreme pans without black border seams",
+      "status": "passed",
+      "frames": 5,
+      "backdropBuilds": 1
+    },
+    {
+      "name": "coast native map is fully painted at fractional zooms and legal extreme pans without black border seams",
+      "status": "passed",
+      "frames": 5,
+      "backdropBuilds": 1
+    }
+  ],
+  "samples": [
+    {
+      "biome": "desert",
+      "zoom": 1,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "desert",
+      "zoom": 1.47,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "desert",
+      "zoom": 2.13,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "desert",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "desert",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "green",
+      "zoom": 1,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "green",
+      "zoom": 1.47,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "green",
+      "zoom": 2.13,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "green",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "green",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "snow",
+      "zoom": 1,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "snow",
+      "zoom": 1.47,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "snow",
+      "zoom": 2.13,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "snow",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "snow",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "ash",
+      "zoom": 1,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "ash",
+      "zoom": 1.47,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "ash",
+      "zoom": 2.13,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "ash",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "ash",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "urban",
+      "zoom": 1,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "urban",
+      "zoom": 1.47,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "urban",
+      "zoom": 2.13,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "urban",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "urban",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "coast",
+      "zoom": 1,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "coast",
+      "zoom": 1.47,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "coast",
+      "zoom": 2.13,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "coast",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    },
+    {
+      "biome": "coast",
+      "zoom": 3,
+      "darkPixels": 0,
+      "maxDarkRun": 0
+    }
+  ],
+  "note": "Each biome tested in an isolated native Canvas process to bound the software raster backend; no browser GPU timing claim."
+}

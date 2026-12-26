@@ -1,0 +1,865 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 212,
+  "backend": "Node VM and Native Canvas; isolated groups, one process at a time",
+  "results": [
+    {
+      "name": "all packed runtime sheets decode with valid source frames and crop anchors",
+      "status": "passed"
+    },
+    {
+      "name": "154 technology nodes form a valid acyclic dependency graph",
+      "status": "passed"
+    },
+    {
+      "name": "twenty-seven chassis have distinct model assets, statistics, and weapon profiles",
+      "status": "passed"
+    },
+    {
+      "name": "independent turret artwork exists for all four tank chassis",
+      "status": "passed"
+    },
+    {
+      "name": "fortification 0 / I / II / III use four visibly different images",
+      "status": "passed"
+    },
+    {
+      "name": "three gun mounts and all three upgrade levels have different artwork",
+      "status": "passed"
+    },
+    {
+      "name": "research enforces prerequisites and charges the current balanced price exactly once",
+      "status": "passed"
+    },
+    {
+      "name": "a distant tank order targets only the first base and follows one rendered road leg",
+      "status": "passed"
+    },
+    {
+      "name": "distant tank orders stop at neutral or hostile intermediate bases rather than passing through",
+      "status": "passed"
+    },
+    {
+      "name": "helicopters fly directly to every field base across hostile road blocks",
+      "status": "passed"
+    },
+    {
+      "name": "every moving ground group remains on the rendered road network",
+      "status": "passed"
+    },
+    {
+      "name": "a base captured ahead intercepts a tank convoy at that base",
+      "status": "passed"
+    },
+    {
+      "name": "losing the source behind a convoy never teleports it backward",
+      "status": "passed"
+    },
+    {
+      "name": "dispatch conserves units and classic repeat selection sends all",
+      "status": "passed"
+    },
+    {
+      "name": "unlocking or equipping a new vehicle never changes a convoy already in transit",
+      "status": "passed"
+    },
+    {
+      "name": "equal opposing volleys deal equal damage only when their shells arrive",
+      "status": "passed"
+    },
+    {
+      "name": "no extra collision damage is applied when tanks cross at the same position",
+      "status": "passed"
+    },
+    {
+      "name": "weapon range prevents out-of-range shots",
+      "status": "passed"
+    },
+    {
+      "name": "reload cooldown prevents a duplicate immediate volley",
+      "status": "passed"
+    },
+    {
+      "name": "armor protection reduces unit losses by its explicit multiplier",
+      "status": "passed"
+    },
+    {
+      "name": "friendly fire cannot reduce convoy health",
+      "status": "passed"
+    },
+    {
+      "name": "queued projectiles also reject friendly targets on impact",
+      "status": "passed"
+    },
+    {
+      "name": "tank turrets rotate independently while hull heading follows the road",
+      "status": "passed"
+    },
+    {
+      "name": "turrets use the short turn across the \u00b1\u03c0 boundary",
+      "status": "passed"
+    },
+    {
+      "name": "unaligned turrets hold fire until they have aimed at the target",
+      "status": "passed"
+    },
+    {
+      "name": "a destroyed shooter cancels delayed burst rounds while airborne rounds continue",
+      "status": "passed"
+    },
+    {
+      "name": "convoy weapon requests against a garrison are rejected without damage",
+      "status": "passed"
+    },
+    {
+      "name": "basic capture uses remaining strength, with no duplicate arrival damage",
+      "status": "passed"
+    },
+    {
+      "name": "equal effective capture forces claim the base with an empty garrison",
+      "status": "passed"
+    },
+    {
+      "name": "guns require supply and research, cannot upgrade past the unlocked level",
+      "status": "passed"
+    },
+    {
+      "name": "preinstalled emplacements exist when a level begins",
+      "status": "passed"
+    },
+    {
+      "name": "anti-air guns damage aircraft by the full volley amount",
+      "status": "passed"
+    },
+    {
+      "name": "ground-only guns do not fire at helicopters",
+      "status": "passed"
+    },
+    {
+      "name": "suppressed base guns stop firing and resume after suppression ends",
+      "status": "passed"
+    },
+    {
+      "name": "guns retain their type and level when a base changes allegiance",
+      "status": "passed"
+    },
+    {
+      "name": "in-flight damage and chassis survive a save roundtrip without being applied twice",
+      "status": "passed"
+    },
+    {
+      "name": "version-1 saves migrate without losing credits, research, or convoy units",
+      "status": "passed"
+    },
+    {
+      "name": "malformed statistics and invalid road routes are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "renderer and tank movement share the exact same road geometry",
+      "status": "passed"
+    },
+    {
+      "name": "base guns never fire beyond their engagement radius",
+      "status": "passed"
+    },
+    {
+      "name": "later burst rounds launch from the moving shooter rather than its old position",
+      "status": "passed"
+    },
+    {
+      "name": "terrain and scenery cache retains two source pixels per world unit",
+      "status": "passed"
+    },
+    {
+      "name": "Retina canvas preserves native 2x rendering and high-quality image sampling",
+      "status": "passed"
+    },
+    {
+      "name": "static terrain reuses its pixel-aligned viewport cache between frames",
+      "status": "passed"
+    },
+    {
+      "name": "density-aware rasters preserve source anchors and bounded faction materials",
+      "status": "passed"
+    },
+    {
+      "name": "silhouette shadow caches stay compact despite larger model textures",
+      "status": "passed"
+    },
+    {
+      "name": "research, armor, aviation, and defensive gun interfaces render",
+      "status": "passed"
+    },
+    {
+      "name": "tanks and helicopters never fire at their destination garrison",
+      "status": "passed"
+    },
+    {
+      "name": "rival factions target each other in moving combat",
+      "status": "passed"
+    },
+    {
+      "name": "own and neutral garrisons are visible while all rival garrisons start concealed",
+      "status": "passed"
+    },
+    {
+      "name": "a failed assault reveals the live result for exactly three game seconds to its attacker",
+      "status": "passed"
+    },
+    {
+      "name": "a captured base is visible to its former owner for three seconds",
+      "status": "passed"
+    },
+    {
+      "name": "launching a scout does not reveal its destination before arrival",
+      "status": "passed"
+    },
+    {
+      "name": "hidden counts do not leak through HUD totals, inspection toasts, or keyboard descriptions",
+      "status": "passed"
+    },
+    {
+      "name": "enemy AI makes the same order when only a concealed rival count changes",
+      "status": "passed"
+    },
+    {
+      "name": "reconnaissance remains private to the observing faction and prompts an AI reaction",
+      "status": "passed"
+    },
+    {
+      "name": "capturing a missile triangle returns the same surviving convoy along real roads",
+      "status": "passed"
+    },
+    {
+      "name": "friendly missile sites cannot absorb a reinforcement dispatch",
+      "status": "passed"
+    },
+    {
+      "name": "a missile-site convoy returns to its original base even after that base falls",
+      "status": "passed"
+    },
+    {
+      "name": "a legacy returning convoy parks at its next compatible base rather than automatically continuing",
+      "status": "passed"
+    },
+    {
+      "name": "tactical missile damage is applied on impact and cannot capture or reveal a concealed base",
+      "status": "passed"
+    },
+    {
+      "name": "a convoy can evade a fixed missile aim point by moving out of its blast",
+      "status": "passed"
+    },
+    {
+      "name": "a missile already airborne retains its launching faction after the site changes hands",
+      "status": "passed"
+    },
+    {
+      "name": "large procedural field networks connect without staging shortcuts",
+      "status": "passed"
+    },
+    {
+      "name": "rival AI orders attacks against another rival when the player is beyond hostile road blocks",
+      "status": "passed"
+    },
+    {
+      "name": "rival economies and decision clocks advance independently",
+      "status": "passed"
+    },
+    {
+      "name": "campaign victory waits for every rival army and its airborne tactical missiles",
+      "status": "passed"
+    },
+    {
+      "name": "malformed faction, reconnaissance, missile, origin and theater fields are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "camera zoom preserves the world point under the cursor and fit resets the view",
+      "status": "passed"
+    },
+    {
+      "name": "original menus, pointer dispatch and new zoom controls stay connected",
+      "status": "passed"
+    },
+    {
+      "name": "friendly mixed-type convoys return without conversion or losing strength",
+      "status": "passed"
+    },
+    {
+      "name": "compatible allied reinforcements merge above the production limit without holding",
+      "status": "passed"
+    },
+    {
+      "name": "cross-type capture costs twice the strength and returns surviving native units",
+      "status": "passed"
+    },
+    {
+      "name": "insufficient cross-type assaults damage the enemy by half their native strength",
+      "status": "passed"
+    },
+    {
+      "name": "both convoy types pay twelve strength per defending missile and return survivors",
+      "status": "passed"
+    },
+    {
+      "name": "an equal missile capture consumes exactly twelve assault points per defending round",
+      "status": "passed"
+    },
+    {
+      "name": "missile batteries start with one to five rounds in all newly generated theaters",
+      "status": "passed"
+    },
+    {
+      "name": "missile production takes fifty seconds and all production is capped",
+      "status": "passed"
+    },
+    {
+      "name": "missile salvos consume the selected whole stock fraction and retain fractional production",
+      "status": "passed"
+    },
+    {
+      "name": "sub-one missile stock cannot launch, and a one-round stock launches exactly one",
+      "status": "passed"
+    },
+    {
+      "name": "missile research improves damage, flight, production and capacity while preserving in-flight snapshots",
+      "status": "passed"
+    },
+    {
+      "name": "missile impact uses fortification protection but never the twelve-times capture penalty",
+      "status": "passed"
+    },
+    {
+      "name": "salvos have staggered launches that survive save validation and hit once per missile",
+      "status": "passed"
+    },
+    {
+      "name": "missile blasts hit rival ground and air convoys while protecting friendly convoys",
+      "status": "passed"
+    },
+    {
+      "name": "readiness flags rise only at capacity for every faction and mobile or missile type",
+      "status": "passed"
+    },
+    {
+      "name": "destruction creates one persistent scar and a longer multi-stage explosion",
+      "status": "passed"
+    },
+    {
+      "name": "battle scars remain bounded and retain their locations through save export/import",
+      "status": "passed"
+    },
+    {
+      "name": "campaign theater sizes, faction counts and compositions are fixed and ignore obsolete choices",
+      "status": "passed"
+    },
+    {
+      "name": "survival generates varied sizes, factions, one/two/mixed compositions, and all six biomes",
+      "status": "passed"
+    },
+    {
+      "name": "every tank field has an edge to a non-staging node across all campaign and 80 survival maps",
+      "status": "passed"
+    },
+    {
+      "name": "survival pressure increases unit counts, production and combat power on each level",
+      "status": "passed"
+    },
+    {
+      "name": "airfield fortification uses twelve distinct circular-site sprites",
+      "status": "passed"
+    },
+    {
+      "name": "version-four saves retain map, research and currency while migrating missile recharge to stock",
+      "status": "passed"
+    },
+    {
+      "name": "malformed scars and missile launch intervals are rejected on import",
+      "status": "passed"
+    },
+    {
+      "name": "deployment briefings have no base-count or rival-count choices",
+      "status": "passed"
+    },
+    {
+      "name": "an owned missile site can be selected while a regular field base is selected",
+      "status": "passed"
+    },
+    {
+      "name": "a regular base can be selected directly after a missile battery",
+      "status": "passed"
+    },
+    {
+      "name": "a stocked missile can target empty ground through the actual pointer handlers",
+      "status": "passed"
+    },
+    {
+      "name": "all faction colors, circular sites, flags, saved scars and capture/explosion effects render at Retina",
+      "status": "passed"
+    },
+    {
+      "name": "tanks can damage moving aircraft without firing at their destination base",
+      "status": "passed"
+    },
+    {
+      "name": "automatic tank targeting turns and fires at airborne rivals while continuing along roads",
+      "status": "passed"
+    },
+    {
+      "name": "missile batteries accept all three fortification levels and researched gun mounts",
+      "status": "passed"
+    },
+    {
+      "name": "missile fortification increases actual production without turning reinforcements into missiles",
+      "status": "passed"
+    },
+    {
+      "name": "missile guns fire normally and retain their mount after capture",
+      "status": "passed"
+    },
+    {
+      "name": "missile fortifications and guns persist across prepare and save import",
+      "status": "passed"
+    },
+    {
+      "name": "missiles deploy from the same dispatch API at 25, 50 and 100 percent",
+      "status": "passed"
+    },
+    {
+      "name": "selecting a battery then clicking an enemy fires the chosen fraction without an arming key",
+      "status": "passed"
+    },
+    {
+      "name": "no newly generated campaign or survival map contains staging nodes",
+      "status": "passed"
+    },
+    {
+      "name": "survival reserves arrive only in existing rival production bases and create no new nodes",
+      "status": "passed"
+    },
+    {
+      "name": "eliminated factions cannot receive survival reserves or respawn inside occupied territory",
+      "status": "passed"
+    },
+    {
+      "name": "clearing survival generates a fresh harder theater after the recovery interval",
+      "status": "passed"
+    },
+    {
+      "name": "legacy staging saves migrate without losing in-transit strength or field positions",
+      "status": "passed"
+    },
+    {
+      "name": "ground architecture contains seventy-two logical faction and fortification cells",
+      "status": "passed"
+    },
+    {
+      "name": "all six missile fortifications use unique native images",
+      "status": "passed"
+    },
+    {
+      "name": "fortification progressively reduces actual missile damage at every base type",
+      "status": "passed"
+    },
+    {
+      "name": "penetrating advanced missiles still lose damage against fortified structures",
+      "status": "passed"
+    },
+    {
+      "name": "blast-hardening research stacks with fortification and keeps convoy capture modifiers separate",
+      "status": "passed"
+    },
+    {
+      "name": "ten missile models have distinct assets, flight profiles and interception resilience",
+      "status": "passed"
+    },
+    {
+      "name": "researching advanced models requires prerequisites and unlocks their actual loadout",
+      "status": "passed"
+    },
+    {
+      "name": "already-launched missiles retain their model, damage and resilience through new research",
+      "status": "passed"
+    },
+    {
+      "name": "missile-defense installations enforce research, sequential upgrades and supply costs",
+      "status": "passed"
+    },
+    {
+      "name": "base guns and missile-defense mounts coexist and survive capture",
+      "status": "passed"
+    },
+    {
+      "name": "CIWS intercepts a conventional incoming missile before impact with no ground crater",
+      "status": "passed"
+    },
+    {
+      "name": "hardened missile airframes can survive one CIWS hit and overwhelm its reload",
+      "status": "passed"
+    },
+    {
+      "name": "the laser grid intercepts a boost-glide vehicle while a hypersonic round survives its first hit",
+      "status": "passed"
+    },
+    {
+      "name": "suppression disables missile interception without removing the installed system",
+      "status": "passed"
+    },
+    {
+      "name": "a salvo can overwhelm one system and missile defense never fires at allied missiles",
+      "status": "passed"
+    },
+    {
+      "name": "a defense system can protect a nearby allied base within its coverage",
+      "status": "passed"
+    },
+    {
+      "name": "interception projectiles and cooldowns survive save import without duplicate damage",
+      "status": "passed"
+    },
+    {
+      "name": "interception upgrades improve range, damage and reload without changing an airborne shot",
+      "status": "passed"
+    },
+    {
+      "name": "lowered flags are visibly furled and only full bases display broad fabric",
+      "status": "passed"
+    },
+    {
+      "name": "tanks brake and pivot at a sharp road bend while base junctions remain mandatory stops",
+      "status": "passed"
+    },
+    {
+      "name": "helicopters follow curved approaches with bounded yaw and bank rather than instant corners",
+      "status": "passed"
+    },
+    {
+      "name": "returning tanks retain their heading and turn before accelerating in the opposite direction",
+      "status": "passed"
+    },
+    {
+      "name": "road geometry is rounded once and path-distance metrics are cached",
+      "status": "passed"
+    },
+    {
+      "name": "new model and missile loadouts plus defenses roundtrip in the expanded profile schema",
+      "status": "passed"
+    },
+    {
+      "name": "malformed missile models, interceptor payloads and defense levels are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "the strategic armory and all three loadout categories render with six research branches",
+      "status": "passed"
+    },
+    {
+      "name": "tanks merge on arrival, park cosmetically and never auto-continue",
+      "status": "passed"
+    },
+    {
+      "name": "a tank sent beyond an allied airfield reaches that airfield and returns without conversion",
+      "status": "passed"
+    },
+    {
+      "name": "a tank order across a missile battery captures only that battery and returns",
+      "status": "passed"
+    },
+    {
+      "name": "an owned missile site blocks a through-order without consuming tank units",
+      "status": "passed"
+    },
+    {
+      "name": "legacy convoys keep their strength and location but terminate at the next base on import",
+      "status": "passed"
+    },
+    {
+      "name": "new productive road networks remain connected without using missile batteries as transit nodes",
+      "status": "passed"
+    },
+    {
+      "name": "road geometry avoids bases which are not endpoints of that road",
+      "status": "passed"
+    },
+    {
+      "name": "enemy transfers and attacks issue only one road leg at a time",
+      "status": "passed"
+    },
+    {
+      "name": "rear enemy garrisons transfer to compatible fronts in small-army battles",
+      "status": "passed"
+    },
+    {
+      "name": "shift-drag box selection adds only owned mobile-unit bases",
+      "status": "passed"
+    },
+    {
+      "name": "right-click dispatch uses the same mandatory first-stop rule",
+      "status": "passed"
+    },
+    {
+      "name": "focus selection respects the command dock and moves the camera smoothly",
+      "status": "passed"
+    },
+    {
+      "name": "the research interface filters branches and exposes reachable prerequisite links",
+      "status": "passed"
+    },
+    {
+      "name": "invalid saved docking timers are rejected",
+      "status": "passed"
+    },
+    {
+      "name": "an explicit direct road takes priority over an indirect route through another base",
+      "status": "passed"
+    },
+    {
+      "name": "fog estimates retain observed over-limit reinforcements while forecasting production",
+      "status": "passed"
+    },
+    {
+      "name": "production models retain native v17 cells and all 1234 packaged frames",
+      "status": "passed"
+    },
+    {
+      "name": "every displayed prerequisite has an actual connected node in the full research map",
+      "status": "passed"
+    },
+    {
+      "name": "branch trees display unique cross-branch prerequisite portals with explicit links",
+      "status": "passed"
+    },
+    {
+      "name": "ten international programs unlock distinct optional platforms without mandatory replacement",
+      "status": "passed"
+    },
+    {
+      "name": "international choices exchange mobility, protection, reach and blast capability",
+      "status": "passed"
+    },
+    {
+      "name": "research and arsenal refits leave deployed models and launch statistics unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "the dedicated arsenal is accessible from navigation and lists every model by category",
+      "status": "passed"
+    },
+    {
+      "name": "arsenal comparison reports the actual current researched statistics",
+      "status": "passed"
+    },
+    {
+      "name": "reset confirmation is required and cancellation never alters progress",
+      "status": "passed"
+    },
+    {
+      "name": "confirmed reset clears all progress while preserving preferences and unrelated storage",
+      "status": "passed"
+    },
+    {
+      "name": "a failed reset save preserves the live battle and original stored progress",
+      "status": "passed"
+    },
+    {
+      "name": "successful captures park and fade all surviving units into their new garrison",
+      "status": "passed"
+    },
+    {
+      "name": "arrival followers begin exactly where their road formation ended",
+      "status": "passed"
+    },
+    {
+      "name": "failed assaults and incompatible returns never create parking ghosts",
+      "status": "passed"
+    },
+    {
+      "name": "aircraft land and merge above the production limit without converting or duplicating units",
+      "status": "passed"
+    },
+    {
+      "name": "cosmetic arrival state remains bounded and parked headings survive imports",
+      "status": "passed"
+    },
+    {
+      "name": "new international loadouts and launch snapshots survive browser save import",
+      "status": "passed"
+    },
+    {
+      "name": "offline combat audio produces finite non-silent waveforms with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "audio limits concurrent effects and releases replaced voices during dense combat",
+      "status": "passed"
+    },
+    {
+      "name": "muting and pausing silence the soundscape while keeping audio preferences saved",
+      "status": "passed"
+    },
+    {
+      "name": "all six strongpoint types have three distinct architectural layouts across seven fortification tiers",
+      "status": "passed"
+    },
+    {
+      "name": "campaign architecture is fixed while survival generation assigns repeatable varied layouts",
+      "status": "passed"
+    },
+    {
+      "name": "architecture persists through saves, capture, fortification and repeated preparation",
+      "status": "passed"
+    },
+    {
+      "name": "legacy saves receive architecture without changing roads, counts or combat random state",
+      "status": "passed"
+    },
+    {
+      "name": "invalid architecture and mismatched missile defense models are rejected on import",
+      "status": "passed"
+    },
+    {
+      "name": "all fifteen new programs unlock distinct optional aircraft, missile or defense hardware",
+      "status": "passed"
+    },
+    {
+      "name": "modern and autonomous aircraft retain correct rotor configurations and distinct weapon salvos",
+      "status": "passed"
+    },
+    {
+      "name": "six gun mounts provide eighteen distinct model and upgrade combinations",
+      "status": "passed"
+    },
+    {
+      "name": "new gun mounts enforce research and supply while preserving their own firing statistics",
+      "status": "passed"
+    },
+    {
+      "name": "all six interception models have different native hardware artwork and meaningful coverage tradeoffs",
+      "status": "passed"
+    },
+    {
+      "name": "interceptor alternatives require prior tier installation, charge refits and never allow free duplicate installs",
+      "status": "passed"
+    },
+    {
+      "name": "alternative interception hardware actually damages and destroys hostile missiles",
+      "status": "passed"
+    },
+    {
+      "name": "captured missile defense variants retain models and survive automatic saves",
+      "status": "passed"
+    },
+    {
+      "name": "the defense arsenal and research inspector expose every new hardware model",
+      "status": "passed"
+    },
+    {
+      "name": "destroyed convoys leave one cosmetic burning wreck without duplicating damage or battlefield scars",
+      "status": "passed"
+    },
+    {
+      "name": "wrecks burn, settle and fade entirely within three seconds",
+      "status": "passed"
+    },
+    {
+      "name": "disabling wreckage immediately restores original explosion and persistent-scar behavior",
+      "status": "passed"
+    },
+    {
+      "name": "wreck effects are bounded and paused with the battlefield, and remain absent from saved unit counts",
+      "status": "passed"
+    },
+    {
+      "name": "wreck setting migrates safely from old profiles and confirmed reset preserves the preference",
+      "status": "passed"
+    },
+    {
+      "name": "active ground units, arrival ghosts and wreckage render after every base in the scene",
+      "status": "passed"
+    },
+    {
+      "name": "damaged silhouettes reuse their native cache and evict surfaces above the wreck memory budget",
+      "status": "passed"
+    },
+    {
+      "name": "five command nations expose balanced doctrines and distinct national flags",
+      "status": "passed"
+    },
+    {
+      "name": "command identity is accessible from home, settings and deployment briefings",
+      "status": "passed"
+    },
+    {
+      "name": "army colors change rendered vehicle pixels without reusing stale directional or portrait caches",
+      "status": "passed"
+    },
+    {
+      "name": "invalid command selections and malformed colors cannot change progress or inject markup",
+      "status": "passed"
+    },
+    {
+      "name": "new operations snapshot their nation while active convoys retain their original doctrine statistics",
+      "status": "passed"
+    },
+    {
+      "name": "all five national doctrines apply their advertised strengths and tradeoffs",
+      "status": "passed"
+    },
+    {
+      "name": "nation and color survive save import while missing old identities migrate to USA blue",
+      "status": "passed"
+    },
+    {
+      "name": "endless theater transitions preserve the run doctrine despite a changed next-operation preference",
+      "status": "passed"
+    },
+    {
+      "name": "confirmed reset preserves national command and army color preferences",
+      "status": "passed"
+    },
+    {
+      "name": "all forty-four new module programs have real simulation effects in their advertised systems",
+      "status": "passed"
+    },
+    {
+      "name": "late research extends the connected tree to deeper combined-arms dependencies",
+      "status": "passed"
+    },
+    {
+      "name": "module purchases charge resources once and never alter already-deployed stats or missiles",
+      "status": "passed"
+    },
+    {
+      "name": "parked garrisons remain in their reserved ground-plane bay across fortification tiers while moving units keep foreground priority",
+      "status": "passed"
+    },
+    {
+      "name": "architecture foreground layers retain native anchors and composite solid pieces while preserving open service courts",
+      "status": "passed"
+    },
+    {
+      "name": "new acoustic buffers include finite tank tracks, drone turbines, flight whooshes and missile impacts",
+      "status": "passed"
+    },
+    {
+      "name": "four shared sound beds distinguish engines, rotors, autonomous turbines and missile flight",
+      "status": "passed"
+    },
+    {
+      "name": "movement audio switches off and pauses independently while missile impact sounds retain the effects channel",
+      "status": "passed"
+    }
+  ],
+  "validatedJavaScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+  "priorBundleSha256": "bd7659408e22da315b43dd26eddd935533d8dfabed9d7b82eb5e8fd25377263c",
+  "scope": "The Native Canvas harness extracts only the script. Its exact byte identity across the final CSS-only dispatch-control correction is verified in style-validation-v20.json. Browser layout validation uses the final whole HTML.",
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

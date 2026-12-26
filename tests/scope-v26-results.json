@@ -1,0 +1,26 @@
+{
+  "version": "26.0.0",
+  "bundleSha256": "7de4e7f4c8d633cf660e7cb2a60c27b4ba4d55d88dcb0fe5895437ca0eaa77ab",
+  "passed": true,
+  "changedModules": [
+    "arrivals-v9.js",
+    "arsenal-v9.js",
+    "assembled-game.js",
+    "command-v11.js",
+    "index.html",
+    "interface-v22.js",
+    "interface-v24.css",
+    "interface-v24.js",
+    "motion.js",
+    "research-v14.js",
+    "research-v21-config.js"
+  ],
+  "addedModules": [
+    "singapore-v26.js"
+  ],
+  "unchangedSourceModules": 75,
+  "unchangedProductionAssetsAndFonts": 335,
+  "baseGeometryMountsTerrainAndMaterialsUnchanged": true,
+  "combatCaptureMissileAIAndPersistenceSourcesUnchanged": true,
+  "note": "New catalogue hooks and doctrine, home-only framing, bounded convoy motion/parking and research connection routing. Existing base art, hardpoint geometry, terrain, quality controls and core damage/capture/save systems remain exact v25."
+}

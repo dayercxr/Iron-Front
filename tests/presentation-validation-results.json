@@ -1,0 +1,123 @@
+{
+  "version": "16.0.0",
+  "bundleSha256": "9dcbd53adbe77dc4d66492daa03dd447e75534dda6ee7acc9ea90d761826a78f",
+  "passed": 29,
+  "results": [
+    {
+      "name": "silo 0 uses actual tube locations across all seven tiers",
+      "status": "passed"
+    },
+    {
+      "name": "silo 1 uses actual tube locations across all seven tiers",
+      "status": "passed"
+    },
+    {
+      "name": "silo 2 uses actual tube locations across all seven tiers",
+      "status": "passed"
+    },
+    {
+      "name": "trident rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "lance rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "specter rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "tempest rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "brahmos rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "stormshadow rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "prsm rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "iskander rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "hyunmoo rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "manta rises vertically, follows a continuous arc and hits its exact target on time",
+      "status": "passed"
+    },
+    {
+      "name": "legacy in-flight saves keep their original trajectory",
+      "status": "passed"
+    },
+    {
+      "name": "new salvos save and reload at the same visual position without army rescaling",
+      "status": "passed"
+    },
+    {
+      "name": "missile blast damage and fortification protection still resolve exactly once",
+      "status": "passed"
+    },
+    {
+      "name": "friendly and neutral units are not hit by silo blasts",
+      "status": "passed"
+    },
+    {
+      "name": "interceptors still track and destroy a newly launched missile",
+      "status": "passed"
+    },
+    {
+      "name": "campaign is won automatically when all rivals disappear, even with neutral sites left",
+      "status": "passed"
+    },
+    {
+      "name": "an enemy silo is still an owned position and cannot be silently ignored",
+      "status": "passed"
+    },
+    {
+      "name": "outstanding hostile missiles and shells prevent a premature victory",
+      "status": "passed"
+    },
+    {
+      "name": "mutual annihilation does not pay a survival clear reward to an eliminated player",
+      "status": "passed"
+    },
+    {
+      "name": "rivals eliminating each other clears survival once and opens a paused debrief",
+      "status": "passed"
+    },
+    {
+      "name": "the next-theater briefing matches the exact generated map and budgeted defenses",
+      "status": "passed"
+    },
+    {
+      "name": "all base sockets and parked bays use the shared source projection",
+      "status": "passed"
+    },
+    {
+      "name": "terrain contact art reuses resolved canvases, retaining separate biome treatments",
+      "status": "passed"
+    },
+    {
+      "name": "road mouths follow the immutable tank polyline and meet the slab at every angle",
+      "status": "passed"
+    },
+    {
+      "name": "home briefing exposes campaign, research and survival progress",
+      "status": "passed"
+    },
+    {
+      "name": "hidden Home panels perform no portrait or progress writes during battle",
+      "status": "passed"
+    }
+  ]
+}

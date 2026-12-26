@@ -1,0 +1,28 @@
+{
+  "version": "30.0.0",
+  "bundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": 5,
+  "results": [
+    {
+      "name": "Home shows the selected flag and national abbreviation with an accessible full country name",
+      "status": "passed"
+    },
+    {
+      "name": "both readable research branches unlock the new platforms through visible local connections",
+      "status": "passed"
+    },
+    {
+      "name": "each nation offers exactly two tanks and two aircraft, with working origin filters and equipment controls",
+      "status": "passed"
+    },
+    {
+      "name": "nine nations and the Home flag fit desktop, intermediate and narrow layouts",
+      "status": "passed"
+    },
+    {
+      "name": "new-nationality navigation and native artwork produce no browser errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

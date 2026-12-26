@@ -1,0 +1,25 @@
+{
+  "version": "30.0.0",
+  "bundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": true,
+  "changedModules": [
+    "assembled-game.js",
+    "command-v11.js",
+    "index.html",
+    "interface-v22.js",
+    "model-renderer.js",
+    "research-v11.js",
+    "retina-v17.js",
+    "theater-ui.js"
+  ],
+  "newModules": [
+    "catalogue-v30.js",
+    "interface-v30.css",
+    "presentation-v30.js"
+  ],
+  "unchangedSourceModules": 80,
+  "unchangedArtAndFontFiles": 347,
+  "approvedConvoyMotionAndArrivalSourcesByteExact": true,
+  "combatCaptureAIAndMissileSourcesByteExact": true,
+  "note": "Scoped continuous renderer/camera, national flag display and roster/doctrine additions. Approved path physics, spacing, collapse, center-only parking, ordered fade, saves, combat, AI, missile balance and old native art remain byte-exact to v29."
+}

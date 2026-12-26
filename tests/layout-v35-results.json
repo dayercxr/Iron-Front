@@ -1,0 +1,2339 @@
+{
+  "version": "35.0.0",
+  "bundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "passed": 4,
+  "results": [
+    {
+      "name": "all research titles, subtitles, cost/status rows and external nodes stay contained without overlapping",
+      "status": "passed",
+      "nodes": 4284
+    },
+    {
+      "name": "all Arsenal categories keep names, stats and action text within their cards",
+      "status": "passed",
+      "cards": 930
+    },
+    {
+      "name": "Home, Campaign, settings, nation, manual and tutorial buttons contain text and symbols",
+      "status": "passed",
+      "cases": 231
+    },
+    {
+      "name": "layout navigation at five viewports and three scales produces no browser errors",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 1512,
+      "h": 982,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 28,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 14,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 18,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 13,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 28,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 14,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 18,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 13,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 28,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 14,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 18,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 13,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 1280,
+      "h": 720,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 760,
+      "h": 900,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 28,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 14,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 18,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 13,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 28,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 14,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 18,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 13,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 28,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 14,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 18,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 23,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 13,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 390,
+      "h": 844,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.15,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "research--1",
+      "done": true,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 119,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 19,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 10,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 6,
+      "issues": 0
+    },
+    {
+      "screen": "campaign",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    },
+    {
+      "screen": "tutorial",
+      "done": false,
+      "w": 844,
+      "h": 390,
+      "scale": 1.3,
+      "nodes": 0,
+      "cards": 0,
+      "issues": 0
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

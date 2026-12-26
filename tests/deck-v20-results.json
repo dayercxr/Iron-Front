@@ -1,0 +1,1527 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 126,
+  "results": [
+    {
+      "name": "base-hq-0-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-0-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-0-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-0-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-0-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-0-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-0-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-1-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-hq-2-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-0-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-1-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-armor-2-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-0-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-1-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-air-2-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-0-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-1-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-relay-2-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-0-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-1-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-fort-2-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-0-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-1-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-0: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-1: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-2: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-3: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-4: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-5: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    },
+    {
+      "name": "base-missile-2-6: exact alpha, local deck repair, no launch-aperture edits",
+      "status": "passed"
+    }
+  ],
+  "stats": [
+    {
+      "key": "base-hq-0-0",
+      "nativeCell": 2048,
+      "changedPixels": 35791,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-0-1",
+      "nativeCell": 2048,
+      "changedPixels": 35995,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-0-2",
+      "nativeCell": 2048,
+      "changedPixels": 36375,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-0-3",
+      "nativeCell": 2048,
+      "changedPixels": 36452,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-0-4",
+      "nativeCell": 2048,
+      "changedPixels": 36434,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-0-5",
+      "nativeCell": 2048,
+      "changedPixels": 36369,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-0-6",
+      "nativeCell": 2048,
+      "changedPixels": 36468,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-0",
+      "nativeCell": 2048,
+      "changedPixels": 35616,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-1",
+      "nativeCell": 2048,
+      "changedPixels": 35936,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-2",
+      "nativeCell": 2048,
+      "changedPixels": 36295,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-3",
+      "nativeCell": 2048,
+      "changedPixels": 36418,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-4",
+      "nativeCell": 2048,
+      "changedPixels": 36467,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-5",
+      "nativeCell": 2048,
+      "changedPixels": 36408,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-1-6",
+      "nativeCell": 2048,
+      "changedPixels": 36513,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-0",
+      "nativeCell": 2048,
+      "changedPixels": 35669,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-1",
+      "nativeCell": 2048,
+      "changedPixels": 35942,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-2",
+      "nativeCell": 2048,
+      "changedPixels": 36330,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-3",
+      "nativeCell": 2048,
+      "changedPixels": 36503,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-4",
+      "nativeCell": 2048,
+      "changedPixels": 36463,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-5",
+      "nativeCell": 2048,
+      "changedPixels": 36371,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-hq-2-6",
+      "nativeCell": 2048,
+      "changedPixels": 36511,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-0",
+      "nativeCell": 2048,
+      "changedPixels": 35791,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-1",
+      "nativeCell": 2048,
+      "changedPixels": 35995,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-2",
+      "nativeCell": 2048,
+      "changedPixels": 36331,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-3",
+      "nativeCell": 2048,
+      "changedPixels": 36494,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-4",
+      "nativeCell": 2048,
+      "changedPixels": 36479,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-5",
+      "nativeCell": 2048,
+      "changedPixels": 36436,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-0-6",
+      "nativeCell": 2048,
+      "changedPixels": 36521,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-0",
+      "nativeCell": 2048,
+      "changedPixels": 35616,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-1",
+      "nativeCell": 2048,
+      "changedPixels": 35936,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-2",
+      "nativeCell": 2048,
+      "changedPixels": 36306,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-3",
+      "nativeCell": 2048,
+      "changedPixels": 36416,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-4",
+      "nativeCell": 2048,
+      "changedPixels": 36456,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-5",
+      "nativeCell": 2048,
+      "changedPixels": 36421,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-1-6",
+      "nativeCell": 2048,
+      "changedPixels": 36578,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-0",
+      "nativeCell": 2048,
+      "changedPixels": 35669,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-1",
+      "nativeCell": 2048,
+      "changedPixels": 35942,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-2",
+      "nativeCell": 2048,
+      "changedPixels": 36278,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-3",
+      "nativeCell": 2048,
+      "changedPixels": 36423,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-4",
+      "nativeCell": 2048,
+      "changedPixels": 36440,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-5",
+      "nativeCell": 2048,
+      "changedPixels": 36510,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-armor-2-6",
+      "nativeCell": 2048,
+      "changedPixels": 36455,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-0",
+      "nativeCell": 2048,
+      "changedPixels": 35717,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-1",
+      "nativeCell": 2048,
+      "changedPixels": 35740,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-2",
+      "nativeCell": 2048,
+      "changedPixels": 35802,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-3",
+      "nativeCell": 2048,
+      "changedPixels": 35802,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-4",
+      "nativeCell": 2048,
+      "changedPixels": 35970,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-5",
+      "nativeCell": 2048,
+      "changedPixels": 36066,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-0-6",
+      "nativeCell": 2048,
+      "changedPixels": 36366,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-0",
+      "nativeCell": 2048,
+      "changedPixels": 35632,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-1",
+      "nativeCell": 2048,
+      "changedPixels": 35601,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-2",
+      "nativeCell": 2048,
+      "changedPixels": 35811,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-3",
+      "nativeCell": 2048,
+      "changedPixels": 35785,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-4",
+      "nativeCell": 2048,
+      "changedPixels": 35875,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-5",
+      "nativeCell": 2048,
+      "changedPixels": 35979,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-1-6",
+      "nativeCell": 2048,
+      "changedPixels": 36395,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-0",
+      "nativeCell": 2048,
+      "changedPixels": 35823,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-1",
+      "nativeCell": 2048,
+      "changedPixels": 35802,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-2",
+      "nativeCell": 2048,
+      "changedPixels": 35991,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-3",
+      "nativeCell": 2048,
+      "changedPixels": 35928,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-4",
+      "nativeCell": 2048,
+      "changedPixels": 35919,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-5",
+      "nativeCell": 2048,
+      "changedPixels": 36061,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-air-2-6",
+      "nativeCell": 2048,
+      "changedPixels": 36322,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-0",
+      "nativeCell": 2048,
+      "changedPixels": 35734,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-1",
+      "nativeCell": 2048,
+      "changedPixels": 35943,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-2",
+      "nativeCell": 2048,
+      "changedPixels": 36365,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-3",
+      "nativeCell": 2048,
+      "changedPixels": 36396,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-4",
+      "nativeCell": 2048,
+      "changedPixels": 36412,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-5",
+      "nativeCell": 2048,
+      "changedPixels": 36297,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-0-6",
+      "nativeCell": 2048,
+      "changedPixels": 36314,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-0",
+      "nativeCell": 2048,
+      "changedPixels": 35739,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-1",
+      "nativeCell": 2048,
+      "changedPixels": 35846,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-2",
+      "nativeCell": 2048,
+      "changedPixels": 36335,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-3",
+      "nativeCell": 2048,
+      "changedPixels": 36459,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-4",
+      "nativeCell": 2048,
+      "changedPixels": 36409,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-5",
+      "nativeCell": 2048,
+      "changedPixels": 36287,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-1-6",
+      "nativeCell": 2048,
+      "changedPixels": 36426,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-0",
+      "nativeCell": 2048,
+      "changedPixels": 35727,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-1",
+      "nativeCell": 2048,
+      "changedPixels": 35947,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-2",
+      "nativeCell": 2048,
+      "changedPixels": 36344,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-3",
+      "nativeCell": 2048,
+      "changedPixels": 36470,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-4",
+      "nativeCell": 2048,
+      "changedPixels": 36416,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-5",
+      "nativeCell": 2048,
+      "changedPixels": 36359,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-relay-2-6",
+      "nativeCell": 2048,
+      "changedPixels": 36445,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-0",
+      "nativeCell": 2048,
+      "changedPixels": 35550,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-1",
+      "nativeCell": 2048,
+      "changedPixels": 35900,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-2",
+      "nativeCell": 2048,
+      "changedPixels": 36234,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-3",
+      "nativeCell": 2048,
+      "changedPixels": 36386,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-4",
+      "nativeCell": 2048,
+      "changedPixels": 36531,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-5",
+      "nativeCell": 2048,
+      "changedPixels": 36392,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-0-6",
+      "nativeCell": 2048,
+      "changedPixels": 36552,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-0",
+      "nativeCell": 2048,
+      "changedPixels": 35744,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-1",
+      "nativeCell": 2048,
+      "changedPixels": 35840,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-2",
+      "nativeCell": 2048,
+      "changedPixels": 36247,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-3",
+      "nativeCell": 2048,
+      "changedPixels": 36435,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-4",
+      "nativeCell": 2048,
+      "changedPixels": 36384,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-5",
+      "nativeCell": 2048,
+      "changedPixels": 36359,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-1-6",
+      "nativeCell": 2048,
+      "changedPixels": 36496,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-0",
+      "nativeCell": 2048,
+      "changedPixels": 35743,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-1",
+      "nativeCell": 2048,
+      "changedPixels": 35842,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-2",
+      "nativeCell": 2048,
+      "changedPixels": 36178,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-3",
+      "nativeCell": 2048,
+      "changedPixels": 36417,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-4",
+      "nativeCell": 2048,
+      "changedPixels": 36351,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-5",
+      "nativeCell": 2048,
+      "changedPixels": 36358,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-fort-2-6",
+      "nativeCell": 2048,
+      "changedPixels": 36543,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-0",
+      "nativeCell": 2048,
+      "changedPixels": 35917,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-1",
+      "nativeCell": 2048,
+      "changedPixels": 36028,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-2",
+      "nativeCell": 2048,
+      "changedPixels": 35880,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-3",
+      "nativeCell": 2048,
+      "changedPixels": 36076,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-4",
+      "nativeCell": 2048,
+      "changedPixels": 36139,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-5",
+      "nativeCell": 2048,
+      "changedPixels": 36182,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-0-6",
+      "nativeCell": 2048,
+      "changedPixels": 36290,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-0",
+      "nativeCell": 2048,
+      "changedPixels": 35889,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-1",
+      "nativeCell": 2048,
+      "changedPixels": 35928,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-2",
+      "nativeCell": 2048,
+      "changedPixels": 35841,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-3",
+      "nativeCell": 2048,
+      "changedPixels": 35956,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-4",
+      "nativeCell": 2048,
+      "changedPixels": 36063,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-5",
+      "nativeCell": 2048,
+      "changedPixels": 36164,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-1-6",
+      "nativeCell": 2048,
+      "changedPixels": 36213,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-0",
+      "nativeCell": 2048,
+      "changedPixels": 35803,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-1",
+      "nativeCell": 2048,
+      "changedPixels": 35924,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-2",
+      "nativeCell": 2048,
+      "changedPixels": 35861,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-3",
+      "nativeCell": 2048,
+      "changedPixels": 36145,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-4",
+      "nativeCell": 2048,
+      "changedPixels": 36120,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-5",
+      "nativeCell": 2048,
+      "changedPixels": 36224,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    },
+    {
+      "key": "base-missile-2-6",
+      "nativeCell": 2048,
+      "changedPixels": 36332,
+      "alphaError": 0,
+      "outsideFootprints": 0,
+      "changedLaunchAperturePixels": 0
+    }
+  ],
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 5,
+  "results": [
+    {
+      "name": "every live research node has a nonempty clear description; catalog, prerequisites, prices and every module coefficient remain exact",
+      "status": "passed",
+      "programs": 119,
+      "rewritten": 91
+    },
+    {
+      "name": "corrected explanations distinguish actual platform weapons, tier VI, protection, missile production and jet-only drone modules",
+      "status": "passed"
+    },
+    {
+      "name": "every payload has a direct lossless native-size catalog composite with verified files and native dimensions",
+      "status": "passed",
+      "images": 47
+    },
+    {
+      "name": "rapid node selections set full-quality previews immediately without requesting or preparing battlefield atlases",
+      "status": "passed"
+    },
+    {
+      "name": "speculative preview warming is idle-scheduled, bounded to three images and cancelled logically by navigation",
+      "status": "passed"
+    }
+  ]
+}

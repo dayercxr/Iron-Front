@@ -1,0 +1,20 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 3,
+  "results": [
+    {
+      "name": "idle menu evicts unused decoded sources without changing profile or displayed equipment",
+      "status": "passed"
+    },
+    {
+      "name": "open arsenal keeps its native preview inputs while a modal is active",
+      "status": "passed"
+    },
+    {
+      "name": "arsenal reloads after eviction, the home tank stays visible, and DPR 2 and worker health remain intact",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

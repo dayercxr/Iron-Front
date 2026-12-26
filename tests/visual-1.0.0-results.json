@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "bundleSha256": "8fbf1db626aad9ab4a20708eb1e0d2fe4d8e62851cee491db5496e63b60d0654",
+  "passed": 4,
+  "results": [
+    {
+      "name": "release identity is 1.0.0 and all gameplay constants and executable source match the verified V49-equivalent release",
+      "status": "passed"
+    },
+    {
+      "name": "all embedded atlases, metadata and research portraits are byte-identical to V49",
+      "status": "passed"
+    },
+    {
+      "name": "every gun tier renders at all authored angles for all owners, including neutral sites",
+      "status": "passed",
+      "draws": 1440
+    },
+    {
+      "name": "All six guns and the retained interceptor mounts compose on supported sockets across base categories and fortification 0/III/VI",
+      "status": "passed",
+      "cases": 54
+    }
+  ]
+}

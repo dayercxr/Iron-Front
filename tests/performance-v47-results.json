@@ -1,0 +1,83 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 2,
+  "results": [
+    {
+      "name": "same-host 40-base / 200-convoy CPU movement and combat complete with bounded command steps",
+      "status": "passed",
+      "baseline": {
+        "version": "46.0.0",
+        "bundleSha256": "5c0514eea4a8edf2c264d5671f77924d6c6eb0a175254f3d7e7691b9be85a685",
+        "roadVertices": 1079,
+        "movement": {
+          "meanMs": 3.055960646666608,
+          "p50Ms": 3.115259000000151,
+          "p95Ms": 3.519203000001653
+        },
+        "environment": "Linux x86_64, Node VM, @napi-rs/canvas; not browser GPU or Apple Silicon",
+        "seed": 110,
+        "wave": 15,
+        "bases": 40,
+        "convoys": 200,
+        "canvas": [
+          1512,
+          922
+        ],
+        "readyMs": 3196.492762,
+        "initialDecodedBytes": 0,
+        "activeDecodedBytes": 163746872,
+        "foundationSurfaceBytes": 0,
+        "foundationEntries": 0,
+        "combat": {
+          "meanMs": 1.0995249399999982,
+          "p50Ms": 1.0444279999992432,
+          "p95Ms": 1.3054179999999178
+        },
+        "render": null,
+        "rssBytes": 1687752704,
+        "blendPixels": 0
+      },
+      "current": {
+        "version": "47.0.0",
+        "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+        "roadVertices": 1079,
+        "movement": {
+          "meanMs": 3.141534213333204,
+          "p50Ms": 3.0917349999999715,
+          "p95Ms": 3.663617999998678
+        },
+        "environment": "Linux x86_64, Node VM, @napi-rs/canvas; not browser GPU or Apple Silicon",
+        "seed": 110,
+        "wave": 15,
+        "bases": 40,
+        "convoys": 200,
+        "canvas": [
+          1512,
+          922
+        ],
+        "readyMs": 1042.7187199999998,
+        "initialDecodedBytes": 0,
+        "activeDecodedBytes": 161745632,
+        "foundationSurfaceBytes": 0,
+        "foundationEntries": 0,
+        "combat": {
+          "meanMs": 1.0824869333333724,
+          "p50Ms": 1.0463409999993019,
+          "p95Ms": 1.256755999998859
+        },
+        "render": null,
+        "rssBytes": 1733931008,
+        "blendPixels": 0
+      },
+      "note": "Comparative timings are informational; source audit establishes identical simulation. No FPS, total-browser-memory or M3 measurement."
+    },
+    {
+      "name": "native gun sheets reduce full decoded atlas backing without reducing frame density or view count",
+      "status": "passed",
+      "priorPixels": 82384272,
+      "currentPixels": 38955846,
+      "rgbaBytesSaved": 173713704
+    }
+  ]
+}

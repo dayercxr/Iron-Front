@@ -1,0 +1,13 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 1,
+  "results": [
+    {
+      "name": "native gun and interception mounts compose over all base categories, three appearances and fortifications 0/III/VI without errors; reserved supports remain separated",
+      "status": "passed",
+      "compositions": 27,
+      "mountDrawPairs": 486
+    }
+  ]
+}

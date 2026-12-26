@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.py[cod]
+/qa/
+/Iron-Front.html
+/Iron-Front-*.html
+/Iron-Front-*-Source.zip
+/Iron-Front-save-*.json
+.env
+.env.*
+.DS_Store

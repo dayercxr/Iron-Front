@@ -1,0 +1,33 @@
+{
+  "version": "33.0.0",
+  "bundleSha256": "74423a1219e3272447a8698e834e2148b7d8fc07402db4fad8a5e9afcbe7ba10",
+  "passed": 6,
+  "results": [
+    {
+      "name": "real Survival launch earns no uncompleted lifetime record and receives its own field allocation",
+      "status": "passed"
+    },
+    {
+      "name": "the real clear/debrief/advance flow records only the cleared frontier and resets a 500-stock field to its new allocation",
+      "status": "passed",
+      "supply": 55,
+      "rivals": 1
+    },
+    {
+      "name": "Home and cold reload preserve the unfinished frontier, its supply and rival roster without raising the lifetime record",
+      "status": "passed"
+    },
+    {
+      "name": "the recovery countdown advances automatically to a fresh frontier while retaining the highest successfully cleared level",
+      "status": "passed"
+    },
+    {
+      "name": "retirement resets only the active streak and keeps the cleared lifetime record and paused Campaign",
+      "status": "passed"
+    },
+    {
+      "name": "complete Survival progression, recovery, resume and retirement produce no browser page errors",
+      "status": "passed"
+    }
+  ]
+}

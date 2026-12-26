@@ -1,0 +1,22 @@
+{
+  "version": "46.0.0",
+  "bundleSha256": "5c0514eea4a8edf2c264d5671f77924d6c6eb0a175254f3d7e7691b9be85a685",
+  "passed": 3,
+  "results": [
+    {
+      "name": "real render queues preserve the v45 approach-to-parking stack through smoother bearing queries",
+      "status": "passed",
+      "baselineReversals": 0,
+      "currentReversals": 0
+    },
+    {
+      "name": "both platforms retain positions, view identity and depth ranks through handoff at every quality; return routes clear the lock",
+      "status": "passed",
+      "cohorts": 12
+    },
+    {
+      "name": "scalar monotone depth keys keep global ordering transitive across overlapping formations",
+      "status": "passed"
+    }
+  ]
+}

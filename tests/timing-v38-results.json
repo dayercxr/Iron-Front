@@ -1,0 +1,20 @@
+{
+  "version": "38.0.0",
+  "bundleSha256": "fc5b1bbeb046bd67c4a7097a465a7dfaf3eb78c9ee47a73122c7a70cd747f3a3",
+  "passed": 3,
+  "results": [
+    {
+      "name": "arrival observation preserves every physical integration value and all three poses exactly to v34",
+      "status": "passed",
+      "cases": 204
+    },
+    {
+      "name": "substep crossing times respect travel order even when physical progress clamps to one",
+      "status": "passed"
+    },
+    {
+      "name": "crossing-time calculation handles constant speed, acceleration, braking and zero distance",
+      "status": "passed"
+    }
+  ]
+}

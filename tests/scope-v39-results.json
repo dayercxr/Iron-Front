@@ -1,0 +1,18 @@
+{
+  "version": "39.0.0",
+  "bundleSha256": "a91d852e39c9dcff314eb8448b80ee89fe5a782fee7d9a30b4c6d69baa1228c8",
+  "baselineBundleSha256": "fc5b1bbeb046bd67c4a7097a465a7dfaf3eb78c9ee47a73122c7a70cd747f3a3",
+  "passed": true,
+  "changedSourceModules": [
+    "src/arrivals-v9.js",
+    "src/assembled-game.js",
+    "src/index.html",
+    "src/model-renderer.js",
+    "src/presentation-v30.js",
+    "src/tactics.js",
+    "src/unit-sampling-v36.js"
+  ],
+  "unchangedAssetFontArtSourceFiles": 391,
+  "unchangedStylesheets": 20,
+  "note": "Changes are confined to the arrival visual clock/center continuity/lifetime and heading-invariant, cell-aligned moving-tank source sampling. Actual unit integration, roads, formation spread/compression, incoming speed bounds, scene depth, ownership/combat, AI, economy/rewards, production, balance, generation, save slots, UI, source artwork/fonts and Retina/DPR policies remain exact. V38 physical-pixel composition and original power-of-two mip levels plus view/shadow/mip/tint cache budgets remain unchanged. Completion visuals continue after Campaign results and Survival clears; ordinary Pause remains frozen."
+}

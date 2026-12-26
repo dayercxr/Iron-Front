@@ -1,0 +1,2455 @@
+{
+  "version": "25.0.0",
+  "bundleSha256": "0338ccdf5963e297fb231f79fbb5f5203f1aeb8e55bea9d4105ca036dad2e4c6",
+  "passed": 11,
+  "results": [
+    {
+      "name": "reproduces both-edge clipping with the former oversize rule and clears it with the corrected frame",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 1512 × 982 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 1280 × 800 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 1280 × 600 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 760 × 800 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 651 × 800 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 390 × 844 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "all eleven complete native tanks fit at 1920 × 1080 / DPR 2",
+      "status": "passed"
+    },
+    {
+      "name": "loadout captions, companion previews and the real Arsenal entry remain usable",
+      "status": "passed"
+    },
+    {
+      "name": "large and small chassis remain fully framed at DPR 3 with adequate native pixels",
+      "status": "passed"
+    },
+    {
+      "name": "native preview loading and navigation have no page or material-worker errors",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        255.703125,
+        42.67023809523812,
+        263.0096726190477,
+        28.933928571428567
+      ],
+      "captionGap": 28.933928571428567,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        274.70014880952374,
+        63.42083333333335,
+        286.098363095238,
+        35.36369047619047
+      ],
+      "captionGap": 35.36369047619047,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        251.90372023809516,
+        38.57857142857142,
+        259.21026785714275,
+        25.4267857142857
+      ],
+      "captionGap": 25.4267857142857,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        241.0900297619047,
+        32.44107142857143,
+        251.0269345238096,
+        22.211904761904748
+      ],
+      "captionGap": 22.211904761904748,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        243.13586309523805,
+        34.48690476190478,
+        253.07276785714294,
+        23.96547619047618
+      ],
+      "captionGap": 23.96547619047618,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        230.5686011904761,
+        22.504166666666663,
+        240.5055059523811,
+        13.151785714285666
+      ],
+      "captionGap": 13.151785714285666,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        237.58288690476184,
+        28.933928571428567,
+        247.5197916666666,
+        18.997023809523796
+      ],
+      "captionGap": 18.997023809523796,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        241.67455357142853,
+        33.02559523809526,
+        251.6114583333333,
+        22.504166666666663
+      ],
+      "captionGap": 22.504166666666663,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        234.36800595238094,
+        25.719047619047615,
+        244.01264880952385,
+        16.366666666666674
+      ],
+      "captionGap": 16.366666666666674,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        256.5799107142857,
+        47.93095238095236,
+        266.51681547619046,
+        30.6875
+      ],
+      "captionGap": 30.6875,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        251.31919642857144,
+        42.67023809523812,
+        260.96383928571436,
+        29.22619047619048
+      ],
+      "captionGap": 29.22619047619048,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        219.40625,
+        34.76190476190476,
+        225.35863095238096,
+        23.571428571428555
+      ],
+      "captionGap": 23.571428571428555,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        234.88244047619048,
+        51.66666666666666,
+        244.16815476190482,
+        28.809523809523853
+      ],
+      "captionGap": 28.809523809523853,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        216.31101190476193,
+        31.428571428571416,
+        222.2633928571429,
+        20.714285714285722
+      ],
+      "captionGap": 20.714285714285722,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        207.50148809523807,
+        26.428571428571416,
+        215.59672619047626,
+        18.095238095238074
+      ],
+      "captionGap": 18.095238095238074,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        209.1681547619047,
+        28.095238095238102,
+        217.2633928571429,
+        19.52380952380952
+      ],
+      "captionGap": 19.52380952380952,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        198.93005952380952,
+        18.333333333333343,
+        207.0252976190477,
+        10.714285714285722
+      ],
+      "captionGap": 10.714285714285722,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        204.64434523809518,
+        23.571428571428555,
+        212.73958333333337,
+        15.476190476190482
+      ],
+      "captionGap": 15.476190476190482,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        207.97767857142856,
+        26.904761904761898,
+        216.07291666666674,
+        18.33333333333337
+      ],
+      "captionGap": 18.33333333333337,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        202.0252976190476,
+        20.952380952380963,
+        209.88244047619048,
+        13.333333333333371
+      ],
+      "captionGap": 13.333333333333371,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        220.12053571428567,
+        39.04761904761904,
+        228.21577380952385,
+        25
+      ],
+      "captionGap": 25,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        215.83482142857133,
+        34.76190476190476,
+        223.69196428571433,
+        23.809523809523853
+      ],
+      "captionGap": 23.809523809523853,
+      "frame": [
+        588.8125,
+        200
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        228.78125,
+        30.416666666666657,
+        233.98958333333326,
+        20.625
+      ],
+      "captionGap": 20.625,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        242.32291666666663,
+        45.20833333333334,
+        250.44791666666663,
+        25.208333333333314
+      ],
+      "captionGap": 25.208333333333314,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        226.07291666666663,
+        27.5,
+        231.28125,
+        18.125
+      ],
+      "captionGap": 18.125,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        218.36458333333337,
+        23.125,
+        225.44791666666663,
+        15.833333333333314
+      ],
+      "captionGap": 15.833333333333314,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        219.82291666666663,
+        24.583333333333343,
+        226.90625,
+        17.083333333333314
+      ],
+      "captionGap": 17.083333333333314,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        210.86458333333337,
+        16.04166666666667,
+        217.94791666666663,
+        9.375
+      ],
+      "captionGap": 9.375,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        215.86458333333337,
+        20.625,
+        222.94791666666663,
+        13.541666666666629
+      ],
+      "captionGap": 13.541666666666629,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        218.78125,
+        23.541666666666657,
+        225.86458333333326,
+        16.04166666666663
+      ],
+      "captionGap": 16.04166666666663,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        213.57291666666663,
+        18.333333333333343,
+        220.44791666666663,
+        11.666666666666629
+      ],
+      "captionGap": 11.666666666666629,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        229.40625,
+        34.166666666666686,
+        236.48958333333326,
+        21.875
+      ],
+      "captionGap": 21.875,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.8,
+      "clearance": [
+        225.65625,
+        30.416666666666657,
+        232.53125,
+        20.833333333333314
+      ],
+      "captionGap": 20.833333333333314,
+      "frame": [
+        588.8125,
+        175
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        107.40624999999994,
+        34.76190476190476,
+        113.35863095238096,
+        23.571428571428555
+      ],
+      "captionGap": 23.571428571428555,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        122.88244047619042,
+        51.66666666666666,
+        132.16815476190482,
+        28.809523809523853
+      ],
+      "captionGap": 28.809523809523853,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        104.31101190476187,
+        31.428571428571416,
+        110.26339285714289,
+        20.714285714285722
+      ],
+      "captionGap": 20.714285714285722,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        95.50148809523807,
+        26.428571428571416,
+        103.59672619047626,
+        18.095238095238074
+      ],
+      "captionGap": 18.095238095238074,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        97.1681547619047,
+        28.095238095238102,
+        105.26339285714289,
+        19.52380952380952
+      ],
+      "captionGap": 19.52380952380952,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        86.93005952380952,
+        18.333333333333343,
+        95.0252976190477,
+        10.714285714285722
+      ],
+      "captionGap": 10.714285714285722,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        92.64434523809518,
+        23.571428571428555,
+        100.73958333333337,
+        15.476190476190482
+      ],
+      "captionGap": 15.476190476190482,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        95.97767857142856,
+        26.904761904761898,
+        104.07291666666674,
+        18.33333333333337
+      ],
+      "captionGap": 18.33333333333337,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        90.02529761904759,
+        20.952380952380963,
+        97.88244047619048,
+        13.333333333333371
+      ],
+      "captionGap": 13.333333333333371,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        108.12053571428567,
+        39.04761904761904,
+        116.21577380952385,
+        25
+      ],
+      "captionGap": 25,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        103.83482142857139,
+        34.76190476190476,
+        111.69196428571433,
+        23.809523809523853
+      ],
+      "captionGap": 23.809523809523853,
+      "frame": [
+        364.8125,
+        200
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        81.24999999999994,
+        34.76190476190476,
+        87.20238095238096,
+        23.571428571428555
+      ],
+      "captionGap": 23.571428571428555,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        96.72619047619042,
+        51.66666666666666,
+        106.01190476190482,
+        28.809523809523853
+      ],
+      "captionGap": 28.809523809523853,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        78.15476190476187,
+        31.428571428571416,
+        84.10714285714289,
+        20.714285714285722
+      ],
+      "captionGap": 20.714285714285722,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        69.34523809523807,
+        26.428571428571416,
+        77.44047619047626,
+        18.095238095238074
+      ],
+      "captionGap": 18.095238095238074,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        71.0119047619047,
+        28.095238095238102,
+        79.10714285714289,
+        19.52380952380952
+      ],
+      "captionGap": 19.52380952380952,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        60.77380952380952,
+        18.333333333333343,
+        68.8690476190477,
+        10.714285714285722
+      ],
+      "captionGap": 10.714285714285722,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        66.48809523809518,
+        23.571428571428555,
+        74.58333333333337,
+        15.476190476190482
+      ],
+      "captionGap": 15.476190476190482,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        69.82142857142856,
+        26.904761904761898,
+        77.91666666666674,
+        18.33333333333337
+      ],
+      "captionGap": 18.33333333333337,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        63.86904761904759,
+        20.952380952380963,
+        71.72619047619048,
+        13.333333333333371
+      ],
+      "captionGap": 13.333333333333371,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        81.96428571428567,
+        39.04761904761904,
+        90.05952380952385,
+        25
+      ],
+      "captionGap": 25,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 651,
+      "height": 800,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.2,
+      "clearance": [
+        77.67857142857139,
+        34.76190476190476,
+        85.53571428571433,
+        23.809523809523853
+      ],
+      "captionGap": 23.809523809523853,
+      "frame": [
+        312.5,
+        200
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        100.0625,
+        29.547619047619037,
+        105.1220238095238,
+        20.03571428571422
+      ],
+      "captionGap": 20.03571428571422,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        113.2172619047619,
+        43.91666666666663,
+        121.11011904761904,
+        24.488095238095184
+      ],
+      "captionGap": 24.488095238095184,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        97.43154761904762,
+        26.714285714285666,
+        102.49107142857144,
+        17.60714285714289
+      ],
+      "captionGap": 17.60714285714289,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        89.94345238095238,
+        22.464285714285666,
+        96.82440476190476,
+        15.380952380952408
+      ],
+      "captionGap": 15.380952380952408,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        91.36011904761904,
+        23.880952380952408,
+        98.24107142857144,
+        16.595238095238074
+      ],
+      "captionGap": 16.595238095238074,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        82.6577380952381,
+        15.583333333333371,
+        89.53869047619048,
+        9.10714285714289
+      ],
+      "captionGap": 9.10714285714289,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        87.51488095238095,
+        20.035714285714334,
+        94.39583333333331,
+        13.154761904761926
+      ],
+      "captionGap": 13.154761904761926,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        90.34821428571428,
+        22.869047619047592,
+        97.22916666666669,
+        15.583333333333371
+      ],
+      "captionGap": 15.583333333333371,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        85.28869047619048,
+        17.809523809523853,
+        91.96726190476193,
+        11.333333333333371
+      ],
+      "captionGap": 11.333333333333371,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        100.66964285714286,
+        33.19047619047615,
+        107.55059523809524,
+        21.25
+      ],
+      "captionGap": 21.25,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 4.9411764705882355,
+      "clearance": [
+        97.02678571428572,
+        29.547619047619037,
+        103.70535714285717,
+        20.238095238095184
+      ],
+      "captionGap": 20.238095238095184,
+      "frame": [
+        327.625,
+        170
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "abrams",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        285,
+        146,
+        890,
+        741
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        265.625,
+        46.059523809523796,
+        273.5119047619046,
+        31.23214285714289
+      ],
+      "captionGap": 31.23214285714289,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "M1A1 Abrams",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "lancer",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        350,
+        217,
+        811,
+        719
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        286.1309523809525,
+        68.45833333333331,
+        298.43452380952385,
+        38.17261904761904
+      ],
+      "captionGap": 38.17261904761904,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "M8 Lancer",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "sep",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        272,
+        132,
+        903,
+        753
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        261.52380952380963,
+        41.64285714285711,
+        269.4107142857142,
+        27.446428571428555
+      ],
+      "captionGap": 27.446428571428555,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "M1A2 SEP",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        249.8511904761906,
+        35.01785714285711,
+        260.57738095238096,
+        23.97619047619048
+      ],
+      "captionGap": 23.97619047619048,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "aegis",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        242,
+        118,
+        924,
+        758
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        252.05952380952385,
+        37.22619047619048,
+        262.7857142857142,
+        25.869047619047592
+      ],
+      "captionGap": 25.869047619047592,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "XM-220 Aegis",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        238.4940476190477,
+        24.291666666666686,
+        249.22023809523807,
+        14.196428571428555
+      ],
+      "captionGap": 14.196428571428555,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "obsidian",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        223,
+        99,
+        943,
+        775
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        246.06547619047615,
+        31.232142857142833,
+        256.7916666666665,
+        20.505952380952408
+      ],
+      "captionGap": 20.505952380952408,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "X-510 Obsidian",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "leopard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        237,
+        113,
+        929,
+        763
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        250.4821428571429,
+        35.64880952380952,
+        261.20833333333326,
+        24.291666666666742
+      ],
+      "captionGap": 24.291666666666742,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "Leopard 2A7",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "challenger",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        212,
+        88,
+        955,
+        784
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        242.59523809523807,
+        27.76190476190476,
+        253.0059523809523,
+        17.666666666666742
+      ],
+      "captionGap": 17.666666666666742,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "Challenger 3",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        266.57142857142867,
+        51.73809523809524,
+        277.29761904761904,
+        33.125
+      ],
+      "captionGap": 33.125,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "id": "k2",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        270,
+        146,
+        897,
+        740
+      ],
+      "dpr": 2,
+      "pixelsPerCSSPixel": 3.169811320754717,
+      "clearance": [
+        260.8928571428571,
+        46.059523809523796,
+        271.30357142857133,
+        31.547619047619037
+      ],
+      "captionGap": 31.547619047619037,
+      "frame": [
+        730,
+        265
+      ],
+      "name": "K2 Black Panther",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "bastion",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        199,
+        77,
+        967,
+        795
+      ],
+      "dpr": 3,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        230.5686011904761,
+        22.504166666666663,
+        240.5055059523811,
+        13.151785714285666
+      ],
+      "captionGap": 13.151785714285666,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "MX-340 Bastion",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "vanguard",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        235,
+        111,
+        931,
+        764
+      ],
+      "dpr": 3,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        241.0900297619047,
+        32.44107142857143,
+        251.0269345238096,
+        22.211904761904748
+      ],
+      "captionGap": 22.211904761904748,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "XM-140 Vanguard",
+      "fit": "contain"
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "id": "leclerc",
+      "native": [
+        1200,
+        840
+      ],
+      "alpha": [
+        288,
+        164,
+        878,
+        735
+      ],
+      "dpr": 3,
+      "pixelsPerCSSPixel": 3.421588594704684,
+      "clearance": [
+        256.5799107142857,
+        47.93095238095236,
+        266.51681547619046,
+        30.6875
+      ],
+      "captionGap": 30.6875,
+      "frame": [
+        695.53125,
+        245.5
+      ],
+      "name": "Leclerc XLR",
+      "fit": "contain"
+    }
+  ],
+  "engine": "158.0.8127.0",
+  "note": "80 actual native-portrait/layout combinations. Alpha readbacks and fixture equipment selection are test-only; shipping correction is three scoped static CSS declarations. Software Chromium at DPR 2 and 3; no native Mac/Safari performance claim."
+}

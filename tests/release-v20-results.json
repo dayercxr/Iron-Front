@@ -1,0 +1,77 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 16,
+  "results": [
+    {
+      "name": "campaign pause exposes restart and survival pause exposes retirement",
+      "status": "passed"
+    },
+    {
+      "name": "restart confirmation keeps the battlefield paused and has no side effects",
+      "status": "passed"
+    },
+    {
+      "name": "Space dismisses restart confirmation and resumes without resetting",
+      "status": "passed"
+    },
+    {
+      "name": "campaign restart restores authored opening without rewards or progression loss",
+      "status": "passed"
+    },
+    {
+      "name": "restart retains operation nation and difficulty after preferences change",
+      "status": "passed"
+    },
+    {
+      "name": "retirement ends only the active streak and the next run begins at level one",
+      "status": "passed"
+    },
+    {
+      "name": "retiring during recovery keeps paid clear rewards without duplicate payout",
+      "status": "passed"
+    },
+    {
+      "name": "confirmation from a replaced modal or battle cannot reset the current operation",
+      "status": "passed"
+    },
+    {
+      "name": "tutorial exposes neither run-ending option and retains its restoration snapshot",
+      "status": "passed"
+    },
+    {
+      "name": "base material relief preserves alpha and strengthens broad structural contrast",
+      "status": "passed"
+    },
+    {
+      "name": "neutral material finish stays achromatic with the original alpha",
+      "status": "passed"
+    },
+    {
+      "name": "silo family 0 ports align to every native tier and cached metadata",
+      "status": "passed"
+    },
+    {
+      "name": "silo family 1 ports align to every native tier and cached metadata",
+      "status": "passed"
+    },
+    {
+      "name": "silo family 2 ports align to every native tier and cached metadata",
+      "status": "passed"
+    },
+    {
+      "name": "new plume rendering mutates no missile, battle or save state and stays frozen when paused",
+      "status": "passed"
+    },
+    {
+      "name": "legacy and projected in-flight missile saves preserve their original paths",
+      "status": "passed"
+    }
+  ],
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

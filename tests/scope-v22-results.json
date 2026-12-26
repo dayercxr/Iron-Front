@@ -1,0 +1,44 @@
+{
+  "version": "22.0.0",
+  "bundleSha256": "de04c8fd7ae6b7769a3a0f7842034ad19885971cbc89c58f51c740d471b947fc",
+  "passed": true,
+  "baseline": "Delivered v21 source hashes",
+  "changedModules": [
+    "assembled-game.js",
+    "arsenal-v9.js",
+    "base-definition-v18.js",
+    "model-renderer.js",
+    "battle-effects.js",
+    "index.html",
+    "arrivals-v9.js",
+    "hardpoints-v19.js"
+  ],
+  "newModules": [
+    "garrisons-v22.js",
+    "interface-v22.css",
+    "interface-v22.js",
+    "missile-config-v22.js",
+    "missiles-v22.js",
+    "silo-launch-v22.js"
+  ],
+  "protectedModules": [
+    "motion.js",
+    "tactics.js",
+    "operations.js",
+    "theater.js",
+    "road-doctrine.js",
+    "persistence.js",
+    "balance-v14.js",
+    "topology-v16.js",
+    "ai-v12.js",
+    "research-v21-config.js",
+    "deck-v20.js",
+    "materials-v20.js",
+    "retina-v17.js",
+    "tank-details-v21.js",
+    "flags-v14.js",
+    "pause-v14.js",
+    "training-v14.js"
+  ],
+  "note": "Core movement, capture, AI, roads, save validation, non-missile combat, native decode/worker budgets, flags and tutorial are unchanged. Intentional changes are cosmetic convoy/garrison behavior, missile stats/impacts/launch timing, UI, material de-graining, and two small airfield hardpoint-clearance corrections."
+}

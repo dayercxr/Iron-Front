@@ -1,0 +1,4385 @@
+{
+  "version": "31.0.0",
+  "bundleSha256": "327d61a710ea0810db0daf7493a26d52c5ff8f04a28aeff04d6a5dd98d3cf521",
+  "passed": 6,
+  "results": [
+    {
+      "name": "the delivered v30 build reproduces the Resume overflow and the status-column violation",
+      "status": "passed",
+      "reproduced": [
+        {
+          "width": 1512,
+          "height": 982,
+          "scale": 1,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 8
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 26,
+              "slot": [
+                1103,
+                1161
+              ],
+              "textBounds": [
+                1103,
+                1187
+              ]
+            }
+          ]
+        },
+        {
+          "width": 1512,
+          "height": 982,
+          "scale": 1.15,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 8
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 26,
+              "slot": [
+                1103,
+                1161
+              ],
+              "textBounds": [
+                1103,
+                1187
+              ]
+            }
+          ]
+        },
+        {
+          "width": 1512,
+          "height": 982,
+          "scale": 1.3,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 8
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 26,
+              "slot": [
+                1103,
+                1161
+              ],
+              "textBounds": [
+                1103,
+                1187
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scale": 1,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 36
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 46,
+              "slot": [
+                311,
+                349
+              ],
+              "textBounds": [
+                311,
+                395
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scale": 1.15,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 36
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 46,
+              "slot": [
+                311,
+                349
+              ],
+              "textBounds": [
+                311,
+                395
+              ]
+            }
+          ]
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scale": 1.3,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 36
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 46,
+              "slot": [
+                311,
+                349
+              ],
+              "textBounds": [
+                311,
+                395
+              ]
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "height": 780,
+          "scale": 1,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 36
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 46,
+              "slot": [
+                241,
+                279
+              ],
+              "textBounds": [
+                241,
+                325
+              ]
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "height": 780,
+          "scale": 1.15,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 36
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 46,
+              "slot": [
+                241,
+                279
+              ],
+              "textBounds": [
+                241,
+                325
+              ]
+            }
+          ]
+        },
+        {
+          "width": 320,
+          "height": 780,
+          "scale": 1.3,
+          "issues": [
+            {
+              "kind": "button",
+              "id": "",
+              "cls": "campaign-mission in-progress  available",
+              "text": "Resume",
+              "excess": 36
+            },
+            {
+              "kind": "campaign-column",
+              "text": "Resume",
+              "mission": "0",
+              "excess": 46,
+              "slot": [
+                241,
+                279
+              ],
+              "textBounds": [
+                241,
+                325
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "all campaign status states fit their own columns and buttons at nine sizes and three UI scales",
+      "status": "passed",
+      "cases": 135
+    },
+    {
+      "name": "Home, settings, nation, manual, every Arsenal tab and fresh/completed research branches keep button text and symbols contained",
+      "status": "passed"
+    },
+    {
+      "name": "the battlefield HUD, pause and restart controls remain contained",
+      "status": "passed"
+    },
+    {
+      "name": "the campaign Resume action restores the exact current battle without starting or resetting it",
+      "status": "passed"
+    },
+    {
+      "name": "all expanded layout cases finish without overflow or browser errors",
+      "status": "passed",
+      "cases": 585
+    }
+  ],
+  "cases": [
+    {
+      "screen": "campaign-fresh",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 650,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 650,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 650,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 650,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 650,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 650,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 650,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 650,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 650,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 650,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 650,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 650,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 650,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 650,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 650,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 651,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 651,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 651,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 651,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 651,
+      "height": 800,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 651,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 651,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 651,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 651,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 651,
+      "height": 800,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 651,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 651,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 651,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 651,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 651,
+      "height": 800,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-fresh",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-first",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-completed",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-middle",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "campaign-resume-last",
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "home",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "settings",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "reset",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "nation",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "manual",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-0-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-1-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-2-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-3-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-4-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "research-5-done",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-tank",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-heli",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-missile",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-guns",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "arsenal-counter",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 1512,
+      "height": 982,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 1512,
+      "height": 982,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 1280,
+      "height": 720,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 1280,
+      "height": 720,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 844,
+      "height": 390,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 844,
+      "height": 390,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 844,
+      "height": 390,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 320,
+      "height": 780,
+      "scale": 1,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 320,
+      "height": 780,
+      "scale": 1.15,
+      "issues": 0
+    },
+    {
+      "screen": "hud",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "pause",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    },
+    {
+      "screen": "restart",
+      "width": 320,
+      "height": 780,
+      "scale": 1.3,
+      "issues": 0
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

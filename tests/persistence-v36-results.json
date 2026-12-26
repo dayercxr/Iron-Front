@@ -1,0 +1,47 @@
+{
+  "version": "36.0.0",
+  "bundleSha256": "3b01060f6d50aeedb2047661bb5a6f5fc4444884609f3cadab094f40b918fd91",
+  "passed": 5,
+  "results": [
+    {
+      "name": "compact saves omit duplicate ground geometry and preserve the live in-memory paths",
+      "status": "passed"
+    },
+    {
+      "name": "Campaign and Survival compact round trips retain exact deployed stats, progress and reconstructed poses",
+      "status": "passed"
+    },
+    {
+      "name": "a missing or malformed compact road reference is rejected without changing the running world",
+      "status": "passed"
+    },
+    {
+      "name": "normal full-path saves remain readable through the same validator",
+      "status": "passed"
+    },
+    {
+      "name": "dense compact saves retain exact v35 wire data with no serialization regression",
+      "status": "passed",
+      "groups": 800,
+      "fullBytes": 1432700,
+      "compactBytes": 592808,
+      "ratio": 0.41376980526279056,
+      "raw": {
+        "medianMs": 7.197011000000202,
+        "p95Ms": 8.538853000000017
+      },
+      "compact": {
+        "medianMs": 4.398746000000756,
+        "p95Ms": 5.98189100000036
+      },
+      "baselineV35": {
+        "medianMs": 4.830105999999432,
+        "p95Ms": 6.672410999999556
+      },
+      "currentV36": {
+        "medianMs": 4.537444999999934,
+        "p95Ms": 7.316721000000143
+      }
+    }
+  ]
+}

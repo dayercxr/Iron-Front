@@ -1,0 +1,25 @@
+{
+  "version": "39.0.0",
+  "bundleSha256": "a91d852e39c9dcff314eb8448b80ee89fe5a782fee7d9a30b4c6d69baa1228c8",
+  "passed": 4,
+  "results": [
+    {
+      "name": "successful neutral and hostile captures retain all one/two/three survivor poses through center-only ordered parking and complete fade",
+      "status": "passed",
+      "cases": 4896
+    },
+    {
+      "name": "normal capture travel remains exact to v36; center continuity and ordered fades are verified separately",
+      "status": "passed",
+      "cases": 72
+    },
+    {
+      "name": "capture parking retains incoming bank and recoil for a continuous render handoff",
+      "status": "passed"
+    },
+    {
+      "name": "failed captures create no parking record or combat supply",
+      "status": "passed"
+    }
+  ]
+}

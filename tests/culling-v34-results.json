@@ -1,0 +1,245 @@
+{
+  "version": "34.0.0",
+  "bundleSha256": "90b20efa40930c94166091b238ee339517b8f3b860b69bee1fe7aad632b462e5",
+  "passed": 3,
+  "results": [
+    {
+      "name": "tighter painting guards preserve every battlefield pixel at all checked zooms and map corners",
+      "status": "passed",
+      "cases": 20,
+      "pixelsCompared": 45849600
+    },
+    {
+      "name": "fully offscreen model painting is skipped while viewport output remains identical",
+      "status": "passed",
+      "savedModelCalls": 161
+    },
+    {
+      "name": "native viewport comparisons produce no browser errors",
+      "status": "passed"
+    }
+  ],
+  "samples": [
+    {
+      "zoom": 1,
+      "corner": [
+        0,
+        0
+      ],
+      "oldCount": 321,
+      "newCount": 321,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1,
+      "corner": [
+        -1,
+        -1
+      ],
+      "oldCount": 321,
+      "newCount": 321,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1,
+      "corner": [
+        -1,
+        1
+      ],
+      "oldCount": 321,
+      "newCount": 321,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1,
+      "corner": [
+        1,
+        -1
+      ],
+      "oldCount": 321,
+      "newCount": 321,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1,
+      "corner": [
+        1,
+        1
+      ],
+      "oldCount": 321,
+      "newCount": 321,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1.5,
+      "corner": [
+        0,
+        0
+      ],
+      "oldCount": 321,
+      "newCount": 321,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1.5,
+      "corner": [
+        -1,
+        -1
+      ],
+      "oldCount": 233,
+      "newCount": 218,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1.5,
+      "corner": [
+        -1,
+        1
+      ],
+      "oldCount": 281,
+      "newCount": 270,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1.5,
+      "corner": [
+        1,
+        -1
+      ],
+      "oldCount": 241,
+      "newCount": 235,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 1.5,
+      "corner": [
+        1,
+        1
+      ],
+      "oldCount": 294,
+      "newCount": 289,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 2,
+      "corner": [
+        0,
+        0
+      ],
+      "oldCount": 283,
+      "newCount": 263,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 2,
+      "corner": [
+        -1,
+        -1
+      ],
+      "oldCount": 115,
+      "newCount": 111,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 2,
+      "corner": [
+        -1,
+        1
+      ],
+      "oldCount": 137,
+      "newCount": 128,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 2,
+      "corner": [
+        1,
+        -1
+      ],
+      "oldCount": 135,
+      "newCount": 118,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 2,
+      "corner": [
+        1,
+        1
+      ],
+      "oldCount": 177,
+      "newCount": 159,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 3,
+      "corner": [
+        0,
+        0
+      ],
+      "oldCount": 185,
+      "newCount": 156,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 3,
+      "corner": [
+        -1,
+        -1
+      ],
+      "oldCount": 55,
+      "newCount": 53,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 3,
+      "corner": [
+        -1,
+        1
+      ],
+      "oldCount": 64,
+      "newCount": 62,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 3,
+      "corner": [
+        1,
+        -1
+      ],
+      "oldCount": 63,
+      "newCount": 46,
+      "differingPixels": 0,
+      "pixels": 2292480
+    },
+    {
+      "zoom": 3,
+      "corner": [
+        1,
+        1
+      ],
+      "oldCount": 72,
+      "newCount": 66,
+      "differingPixels": 0,
+      "pixels": 2292480
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

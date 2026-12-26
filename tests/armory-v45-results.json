@@ -1,0 +1,56 @@
+{
+  "version": "45.0.0",
+  "bundleSha256": "b20857868264b0efe93e384187fb3776a948b9a778484d205652dc193932c20f",
+  "passed": 12,
+  "results": [
+    {
+      "name": "delivered v44 cold-tier refresh remains mounted before new artwork is ready",
+      "status": "passed"
+    },
+    {
+      "name": "cold upgrade leaves the existing screen mounted and disables repeat purchase without charging twice",
+      "status": "passed"
+    },
+    {
+      "name": "screen commits once only after preview decode, retaining live scroll, purchase focus and pause state",
+      "status": "passed"
+    },
+    {
+      "name": "level III preserves the focused card context when its upgrade button becomes disabled",
+      "status": "passed"
+    },
+    {
+      "name": "missile-defense purchases use the same stable image-ready refresh",
+      "status": "passed"
+    },
+    {
+      "name": "closing while previews decode prevents a stale refresh from reopening the dialog",
+      "status": "passed"
+    },
+    {
+      "name": "navigation tokens prevent an old async refresh overwriting another screen",
+      "status": "passed"
+    },
+    {
+      "name": "changing the selected base prevents a delayed refresh targeting the wrong base",
+      "status": "passed"
+    },
+    {
+      "name": "preview failures preserve the visible panel and installed upgrade instead of flashing or rolling back progress",
+      "status": "passed"
+    },
+    {
+      "name": "newer refresh wins and stale completion cannot release its artwork pins",
+      "status": "passed"
+    },
+    {
+      "name": "required preview atlases survive trimming while loading and pins release after commit",
+      "status": "passed"
+    },
+    {
+      "name": "first opening still stages the complete armory, with a separate cancellable preparation state",
+      "status": "passed"
+    }
+  ],
+  "backend": "instrumented DOM lifecycle with controlled atlas/image promises; no browser paint timing claim"
+}

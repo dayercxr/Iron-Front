@@ -1,0 +1,18 @@
+                                                                                    
+#app .research-node{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;justify-content:stretch;align-content:stretch;gap:calc(4px * var(--ui-scale));padding:calc(12px * var(--ui-scale)) calc(14px * var(--ui-scale));box-sizing:border-box}
+#app .research-node>strong{max-width:none;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal;font:700 calc(22px * var(--ui-scale))/1.08 var(--display);letter-spacing:.2px;margin:0;align-self:center}
+#app .research-node .node-top,#app .research-node .node-subtitle,#app .research-node .node-bottom{min-width:0;max-width:100%;font-size:calc(11px * var(--ui-scale));line-height:1.25;letter-spacing:.2px}
+#app .research-node .node-top{align-items:start;gap:8px}
+#app .research-node .node-top>span{min-width:0;overflow-wrap:anywhere}
+#app .research-node .node-top>b{flex:none;line-height:1}
+#app .research-node .node-subtitle{display:block;overflow-wrap:anywhere}
+#app .research-node .node-bottom{gap:8px;align-items:center}
+#app .research-node .node-bottom>span{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#app .research-node .node-bottom em{font:inherit;white-space:nowrap}
+#app .research-node .node-bottom small{flex:none;font-size:calc(10px * var(--ui-scale));letter-spacing:0;white-space:nowrap}
+#app .arsenal-card h3,#app .arsenal-role,#app .arsenal-card-top>span,#app .arsenal-card-top>b,#app .arsenal-research-link,#app .arsenal-choice p,#app .vehicle-stat-grid dt,#app .vehicle-stat-grid dd{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#app .arsenal-card-actions{min-width:0;flex-wrap:wrap;align-items:stretch}
+#app .arsenal-card-actions button{white-space:normal;overflow-wrap:anywhere;min-width:0;line-height:1.2}
+#app .inspector-requires button>strong,#app .inspector-unlocks button,#app .inspector-decision button,#app .workspace-head h2{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#app .panel .row>button{min-width:0;white-space:normal;overflow-wrap:anywhere}
+#app .tutorial-guide{max-height:calc(100vh - 130px);overflow-y:auto;box-sizing:border-box}

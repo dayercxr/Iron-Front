@@ -1,0 +1,65 @@
+{
+  "version": "16.0.0",
+  "bundleSha256": "9dcbd53adbe77dc4d66492daa03dd447e75534dda6ee7acc9ea90d761826a78f",
+  "engine": "QtWebEngine 5.15 / Chromium 83 with compatibility polyfills for QA only",
+  "checks": [
+    {
+      "mode": "survival",
+      "seed": 137,
+      "wave": 1,
+      "bases": 7,
+      "rivals": 1,
+      "biome": "coast",
+      "world": {
+        "w": 1865,
+        "h": 1081
+      },
+      "roads": 6,
+      "curved": 6,
+      "isolated": 0,
+      "moving": 1,
+      "saveRetainsRoads": true
+    },
+    {
+      "mode": "survival",
+      "seed": 110,
+      "wave": 1,
+      "bases": 22,
+      "rivals": 2,
+      "biome": "urban",
+      "world": {
+        "w": 2637,
+        "h": 1502
+      },
+      "roads": 26,
+      "curved": 26,
+      "isolated": 0,
+      "moving": 1,
+      "saveRetainsRoads": true
+    },
+    {
+      "mode": "survival",
+      "seed": 110,
+      "wave": 15,
+      "bases": 40,
+      "rivals": 3,
+      "biome": "urban",
+      "world": {
+        "w": 3009,
+        "h": 1706
+      },
+      "roads": 55,
+      "curved": 55,
+      "isolated": 0,
+      "moving": 1,
+      "saveRetainsRoads": true
+    }
+  ],
+  "screenshots": [
+    "/tmp/iron-front-v16-maps-8cstsd_4/0-survival-7.png",
+    "/tmp/iron-front-v16-maps-8cstsd_4/1-survival-22.png",
+    "/tmp/iron-front-v16-maps-8cstsd_4/2-survival-40.png"
+  ],
+  "notMeasured": "Apple M3 Pro GPU FPS or physical audio",
+  "passed": true
+}

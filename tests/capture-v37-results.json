@@ -1,0 +1,25 @@
+{
+  "version": "37.0.0",
+  "bundleSha256": "bdf535cd194ed0c3d997106867e3d7de1201c3d86ae083bd3a3cb00277070c6f",
+  "passed": 4,
+  "results": [
+    {
+      "name": "successful neutral and hostile captures retain all one/two/three survivor poses through center-only ordered parking and complete fade",
+      "status": "passed",
+      "cases": 4896
+    },
+    {
+      "name": "capture approach geometry and center times remain exact to v36; only requested turn and fade lead-in shorten",
+      "status": "passed",
+      "cases": 72
+    },
+    {
+      "name": "capture parking retains incoming bank and recoil for a continuous render handoff",
+      "status": "passed"
+    },
+    {
+      "name": "failed captures create no parking record or combat supply",
+      "status": "passed"
+    }
+  ]
+}

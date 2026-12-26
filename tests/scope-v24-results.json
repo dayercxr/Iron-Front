@@ -1,0 +1,50 @@
+{
+  "version": "24.0.0",
+  "bundleSha256": "1365a102a8cc3d3bba8351557a01910ccb0d981075ed1c29186c80e44f3f80cb",
+  "passed": true,
+  "baseline": "Delivered v23 source hashes",
+  "changedModules": [
+    "assembled-game.js",
+    "pause-v14.js",
+    "interface-v21.js",
+    "index.html",
+    "interface-v22.js",
+    "arrivals-v9.js",
+    "interface-v23.js"
+  ],
+  "newModules": [
+    "interface-v24.css",
+    "interface-v24.js"
+  ],
+  "protectedModules": [
+    "motion.js",
+    "tactics.js",
+    "operations.js",
+    "theater.js",
+    "road-doctrine.js",
+    "persistence.js",
+    "topology-v16.js",
+    "ai-v12.js",
+    "ai-missiles-v23.js",
+    "missiles-v22.js",
+    "missile-config-v22.js",
+    "balance-v14.js",
+    "research-v21-config.js",
+    "materials-v20.js",
+    "retina-v17.js",
+    "model-renderer.js",
+    "terrain-hd.js",
+    "terrain-surround-v23.js",
+    "tank-details-v21.js",
+    "base-definition-v18.js",
+    "readability-v15.js",
+    "deck-v20.js",
+    "hardpoints-v19.js",
+    "garrisons-v22.js",
+    "flags-v14.js",
+    "silo-launch-v22.js",
+    "battle-effects.js",
+    "training-v14.js"
+  ],
+  "note": "Only cosmetic convoy/parking, campaign resume entry routes, title and Pause presentation/lifecycle changed. Core movement, combat, captures, balance/AI, native art, terrain, save validation and worker budgets are exact v23 sources."
+}

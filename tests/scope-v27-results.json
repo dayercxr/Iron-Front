@@ -1,0 +1,21 @@
+{
+  "version": "27.0.0",
+  "bundleSha256": "f388dcf750f6f4b7866fe04b565a7e5233bce414971fe4f926be6e629fc0ff2d",
+  "passed": true,
+  "changedModules": [
+    "arrivals-v9.js",
+    "assembled-game.js",
+    "command-v11.js",
+    "flags-v14.js",
+    "index.html",
+    "interface-v24.css",
+    "motion.js"
+  ],
+  "newModules": [
+    "nations-v27.js"
+  ],
+  "unchangedSourceModules": 80,
+  "unchangedArtAndFontFiles": 342,
+  "baseTerrainCombatCaptureAIResearchAndSaveSourcesUnchanged": true,
+  "note": "Convoy pacing/docking, Vatican identity and square flag handling, native UH-1 replacement. Existing v26 asset files and all gameplay catalog/research/combat/capture/missile/AI/save code remain exact; movement timing changes uniformly for all owners and is independent of quality."
+}

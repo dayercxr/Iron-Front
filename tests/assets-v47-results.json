@@ -1,0 +1,19 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 2,
+  "results": [
+    {
+      "name": "all 288 native gun/tier views are distinct, nonempty, safely cropped, losslessly packed and unresampled",
+      "status": "passed",
+      "views": 288,
+      "priorAtlasPixels": 82384272,
+      "currentAtlasPixels": 38955846
+    },
+    {
+      "name": "all catalog previews retain the native composite dimensions and exact lossless source RGBA",
+      "status": "passed",
+      "images": 47
+    }
+  ]
+}

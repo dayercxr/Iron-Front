@@ -1,0 +1,25 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": true,
+  "baseline": "delivered V46 source ZIP",
+  "preservedFiles": 1376,
+  "protectedExistingArtFontStyleFiles": 420,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/assembled-game.js",
+    "src/presentation-v30.js",
+    "src/terrain-surround-v23.js",
+    "tests/harness.cjs"
+  ],
+  "physicsCombatAIMapGenerationRoutingSaveSourceByteExact": true,
+  "nativeBlendMathFiltersPivotsAndCroppingByteExact": true,
+  "terrainChange": "continuous decorative shoulder fade only; rivers and scenery placement preserved",
+  "researchChange": "text only; runtime catalog comparison excludes descriptions and checks every coefficient",
+  "newGunAtlases": 18,
+  "precomposedResearchImages": 47
+}

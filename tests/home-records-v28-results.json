@@ -1,0 +1,41 @@
+{
+  "version": "28.0.0",
+  "bundleSha256": "65c2c13d1a74bbc8e8f351d4b123ac6e453cfd37eee0a3307fe30e5dacf5aca0",
+  "passed": 8,
+  "results": [
+    {
+      "name": "a fresh command shows visible, unambiguous current and lifetime survival readouts without a duplicate hidden record",
+      "status": "passed"
+    },
+    {
+      "name": "Save & return to menu shows the unfinished streak separately from the higher lifetime record",
+      "status": "passed"
+    },
+    {
+      "name": "the compact charcoal and warm-metal readout fits desktop, short, tablet and narrow layouts",
+      "status": "passed"
+    },
+    {
+      "name": "reload preserves both records and the Survival button resumes the same run",
+      "status": "passed"
+    },
+    {
+      "name": "retirement clears the active streak while preserving the lifetime record through reload",
+      "status": "passed"
+    },
+    {
+      "name": "a defeat records the highest level reached and ends the current streak without reducing the lifetime best",
+      "status": "passed"
+    },
+    {
+      "name": "campaign save/resume keeps the lifetime survival record and does not masquerade as an active Survival streak",
+      "status": "passed"
+    },
+    {
+      "name": "survival readouts and repeated save/resume/retire flows produce no browser errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0",
+  "semantics": "Both values show the highest level reached, consistent with the existing Survival record. Current is only an unfinished Survival battle; defeat/retirement ends it. No score or save compatibility layer was added."
+}

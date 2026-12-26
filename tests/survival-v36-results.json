@@ -1,0 +1,80 @@
+{
+  "version": "36.0.0",
+  "bundleSha256": "3b01060f6d50aeedb2047661bb5a6f5fc4444884609f3cadab094f40b918fd91",
+  "passed": 11,
+  "results": [
+    {
+      "name": "all 50 Campaign missions retain exact v32 generation at every difficulty",
+      "status": "passed",
+      "cases": 150
+    },
+    {
+      "name": "entering, saving, pausing, reloading and losing an uncleared first frontier never earns a lifetime record",
+      "status": "passed"
+    },
+    {
+      "name": "a frontier clears only after all rival sites, units and live weapons are gone; rewards and records apply once",
+      "status": "passed",
+      "record": 1
+    },
+    {
+      "name": "a fresh frontier reshuffles nations, resets its stockpile and clocks, and retains run identity, difficulty and cleared count",
+      "status": "passed",
+      "supply": 58,
+      "rivals": 2
+    },
+    {
+      "name": "low and high previous stockpiles produce the same independently allocated next-level supply",
+      "status": "passed",
+      "previousStocks": [
+        0,
+        1,
+        150,
+        500
+      ],
+      "nextSupply": 62
+    },
+    {
+      "name": "new allocation varies with level seed and starting pressure while retaining research bonuses",
+      "status": "passed",
+      "distinctAllocations": 17
+    },
+    {
+      "name": "seeded sampling covers all rival identities, rival counts, biomes and compositions without freezing or duplicating a roster",
+      "status": "passed",
+      "cases": 4096,
+      "nationCounts": {
+        "russia": 1021,
+        "china": 981,
+        "uk": 1026,
+        "northkorea": 963,
+        "singapore": 888,
+        "vatican": 956,
+        "germany": 970,
+        "france": 941
+      },
+      "rosterChanges": 4020
+    },
+    {
+      "name": "successive real frontier transitions use fresh rosters rather than carrying prior enemy identities",
+      "status": "passed",
+      "levels": 12,
+      "distinctRosters": 11
+    },
+    {
+      "name": "Survival generation retains legal footholds, connected roads and bounded defenses across arbitrary seeds and levels",
+      "status": "passed",
+      "cases": 72,
+      "minSupply": 50,
+      "maxSupply": 87
+    },
+    {
+      "name": "cleared-only records and fresh allocations survive independent-slot export, import, retirement and cold reload",
+      "status": "passed"
+    },
+    {
+      "name": "rival reserve deliveries respect existing ownership, production caps and pause state without earning a record",
+      "status": "passed"
+    }
+  ]
+}

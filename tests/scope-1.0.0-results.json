@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "bundleSha256": "8fbf1db626aad9ab4a20708eb1e0d2fe4d8e62851cee491db5496e63b60d0654",
+  "passed": true,
+  "checks": 100,
+  "reference": "V49 gameplay and artwork",
+  "executableSourceSha256": "8e5d1e7b8c1da9d21141b8a45f6402ffc770ddae5166633d1a60da3a50582dc0",
+  "allEmbeddedArtworkIdentical": true,
+  "handoverDocuments": 0,
+  "backend": "native Canvas and instrumented DOM; no new live-browser or target-Mac timing measurement"
+}

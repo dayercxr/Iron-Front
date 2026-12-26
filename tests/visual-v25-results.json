@@ -1,0 +1,43 @@
+{
+  "version": "25.0.0",
+  "bundleSha256": "0338ccdf5963e297fb231f79fbb5f5203f1aeb8e55bea9d4105ca036dad2e4c6",
+  "passed": 8,
+  "results": [
+    {
+      "name": "hq: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "armor: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "air: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "relay: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "fort: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "missile: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "eighteen airfield turret-heading views render for support and landing-area inspection",
+      "status": "passed"
+    },
+    {
+      "name": "native architectural accent coverage remains bounded at 12.5 percent rather than a compound-wide color wash",
+      "status": "passed"
+    }
+  ],
+  "baseViews": 126,
+  "airfieldHeadingViews": 18,
+  "additionalUnarmedViews": 18,
+  "review": "Fresh internal contact sheets cover six categories, three families, seven tiers and installed guns/interceptors. No architecture replacement or speculative relocation was needed; native concrete/steel, supported architecture, approved mounting bays, permanent garrisons and controlled accents retained. Eighteen unarmed advanced category/family views verify the cleaned deck material without empty circular stamps."
+}

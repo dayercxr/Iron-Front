@@ -1,0 +1,228 @@
+{
+  "version": "42.0.0",
+  "bundleSha256": "40889187d01762c7d9a4c39e99697651d821edbbe2965f2c43c8b2780c52513b",
+  "passed": 1,
+  "results": [
+    {
+      "name": "all 15 tank hulls and turrets have substantially smaller native-view registration jumps while authored poses retain their pixels",
+      "status": "passed",
+      "parts": 30,
+      "boundaries": 480,
+      "registrationEnergyRatio": 0.01634854648277204,
+      "nativePoseMaxPremultipliedDelta": 1.4,
+      "nativePoseMaxAlphaDelta": 1,
+      "rows": [
+        {
+          "model": "abrams",
+          "part": "hulls",
+          "old": 204.26998828245095,
+          "fresh": 2.364644442769317,
+          "ratio": 0.01157607371817951
+        },
+        {
+          "model": "abrams",
+          "part": "turrets",
+          "old": 29.12865397110106,
+          "fresh": 0.9178762971211335,
+          "ratio": 0.03151111266699008
+        },
+        {
+          "model": "lancer",
+          "part": "hulls",
+          "old": 142.85394616522552,
+          "fresh": 2.4346704183388566,
+          "ratio": 0.017043074298576995
+        },
+        {
+          "model": "lancer",
+          "part": "turrets",
+          "old": 9.502811893593345,
+          "fresh": 1.6935732040186071,
+          "ratio": 0.1782181130156211
+        },
+        {
+          "model": "sep",
+          "part": "hulls",
+          "old": 221.19958186063425,
+          "fresh": 2.4327349760573984,
+          "ratio": 0.010997918511392719
+        },
+        {
+          "model": "sep",
+          "part": "turrets",
+          "old": 33.352351035455435,
+          "fresh": 0.531353817539067,
+          "ratio": 0.01593152509621309
+        },
+        {
+          "model": "vanguard",
+          "part": "hulls",
+          "old": 134.68510996313546,
+          "fresh": 0.7309860943226512,
+          "ratio": 0.005427371255239192
+        },
+        {
+          "model": "vanguard",
+          "part": "turrets",
+          "old": 29.55331577445704,
+          "fresh": 1.016459548646945,
+          "ratio": 0.034394094943670316
+        },
+        {
+          "model": "aegis",
+          "part": "hulls",
+          "old": 134.3141003481556,
+          "fresh": 0.75711289348678,
+          "ratio": 0.005636883182958957
+        },
+        {
+          "model": "aegis",
+          "part": "turrets",
+          "old": 31.77229366363961,
+          "fresh": 3.8990757524380477,
+          "ratio": 0.12271936655615681
+        },
+        {
+          "model": "bastion",
+          "part": "hulls",
+          "old": 134.64169267029536,
+          "fresh": 0.8001306553648229,
+          "ratio": 0.005942666342766112
+        },
+        {
+          "model": "bastion",
+          "part": "turrets",
+          "old": 29.29673390201403,
+          "fresh": 0.6137540438956512,
+          "ratio": 0.020949572261140626
+        },
+        {
+          "model": "obsidian",
+          "part": "hulls",
+          "old": 134.81304356593012,
+          "fresh": 0.7593105203334192,
+          "ratio": 0.005632322364727858
+        },
+        {
+          "model": "obsidian",
+          "part": "turrets",
+          "old": 29.537595093791268,
+          "fresh": 0.6689929058415582,
+          "ratio": 0.022648861686853407
+        },
+        {
+          "model": "leopard",
+          "part": "hulls",
+          "old": 134.34086998184134,
+          "fresh": 0.7644399300247938,
+          "ratio": 0.005690300577390351
+        },
+        {
+          "model": "leopard",
+          "part": "turrets",
+          "old": 28.47835472854657,
+          "fresh": 0.6428552981665616,
+          "ratio": 0.02257347042321116
+        },
+        {
+          "model": "challenger",
+          "part": "hulls",
+          "old": 135.49398139127115,
+          "fresh": 0.8161536774214219,
+          "ratio": 0.006023541924453335
+        },
+        {
+          "model": "challenger",
+          "part": "turrets",
+          "old": 23.87915194915408,
+          "fresh": 0.1907375681845894,
+          "ratio": 0.007987619015563335
+        },
+        {
+          "model": "leclerc",
+          "part": "hulls",
+          "old": 134.4888842796073,
+          "fresh": 0.7279587527385795,
+          "ratio": 0.0054127800720327685
+        },
+        {
+          "model": "leclerc",
+          "part": "turrets",
+          "old": 29.097638288115682,
+          "fresh": 0.6318682768005938,
+          "ratio": 0.021715448880903404
+        },
+        {
+          "model": "k2",
+          "part": "hulls",
+          "old": 134.99221204902932,
+          "fresh": 0.8052095142349179,
+          "ratio": 0.005964859024181817
+        },
+        {
+          "model": "k2",
+          "part": "turrets",
+          "old": 29.439324691760863,
+          "fresh": 0.31912648289811535,
+          "ratio": 0.010840142776353453
+        },
+        {
+          "model": "leopard2sg",
+          "part": "hulls",
+          "old": 114.42654586886509,
+          "fresh": 1.2283316369507125,
+          "ratio": 0.010734673738717962
+        },
+        {
+          "model": "leopard2sg",
+          "part": "turrets",
+          "old": 5.153012252226066,
+          "fresh": 2.158652218962687,
+          "ratio": 0.41891074837444137
+        },
+        {
+          "model": "hunter",
+          "part": "hulls",
+          "old": 111.25044033131435,
+          "fresh": 1.407803386155655,
+          "ratio": 0.012654362373425966
+        },
+        {
+          "model": "hunter",
+          "part": "turrets",
+          "old": 13.665970479138215,
+          "fresh": 0.6615797931082358,
+          "ratio": 0.04841074361445243
+        },
+        {
+          "model": "leopard2a8",
+          "part": "hulls",
+          "old": 125.25162901077042,
+          "fresh": 1.9338169812321366,
+          "ratio": 0.015439455730079545
+        },
+        {
+          "model": "leopard2a8",
+          "part": "turrets",
+          "old": 10.392704026531131,
+          "fresh": 3.1567874508778044,
+          "ratio": 0.3037503466681014
+        },
+        {
+          "model": "leclercs2",
+          "part": "hulls",
+          "old": 118.52385367615094,
+          "fresh": 2.3255556727965687,
+          "ratio": 0.019620992742531044
+        },
+        {
+          "model": "leclercs2",
+          "part": "turrets",
+          "old": 3.3445600839063196,
+          "fresh": 2.681029757940698,
+          "ratio": 0.8016090877964903
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": "27.0.0",
+  "bundleSha256": "f388dcf750f6f4b7866fe04b565a7e5233bce414971fe4f926be6e629fc0ff2d",
+  "passed": 4,
+  "results": [
+    {
+      "name": "Vatican City can be selected at desktop/tablet/narrow widths with a complete square flag",
+      "status": "passed"
+    },
+    {
+      "name": "Vatican identity survives a real reload, campaign deployment and Home/Continue",
+      "status": "passed"
+    },
+    {
+      "name": "the default UH-1 portrait loads its new native cockpit and retains aligned dynamic two-blade rotors",
+      "status": "passed"
+    },
+    {
+      "name": "nation selection, reload, mission resume and new aviation art produce no browser errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

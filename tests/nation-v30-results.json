@@ -1,0 +1,23 @@
+{
+  "version": "30.0.0",
+  "bundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": 4,
+  "results": [
+    {
+      "name": "Vatican City is a selectable command with an explicit modest protection/reload tradeoff",
+      "status": "passed"
+    },
+    {
+      "name": "Vatican flag keeps equal yellow/white fields and a detailed asymmetric heraldic emblem",
+      "status": "passed"
+    },
+    {
+      "name": "uniform-format waving flags share bounded surfaces without clipping at changing zooms",
+      "status": "passed"
+    },
+    {
+      "name": "current campaign and Survival saves retain Vatican identity without changing a live operation when the menu nation changes",
+      "status": "passed"
+    }
+  ]
+}

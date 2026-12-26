@@ -1,0 +1,1266 @@
+{
+  "version": "34.0.0",
+  "bundleSha256": "90b20efa40930c94166091b238ee339517b8f3b860b69bee1fe7aad632b462e5",
+  "passed": 8,
+  "results": [
+    {
+      "name": "Campaign and Survival occupy independent serialized operation slots",
+      "status": "passed",
+      "campaignTime": 147,
+      "survivalTime": 318
+    },
+    {
+      "name": "starting another campaign mission replaces only Campaign; selecting a new Survival run replaces only Survival",
+      "status": "passed"
+    },
+    {
+      "name": "completing or losing either mode clears only that mode and Home cannot erase the other slot",
+      "status": "passed"
+    },
+    {
+      "name": "training persistence preserves both slots and export/import rejects a mismatched slot",
+      "status": "passed"
+    },
+    {
+      "name": "the campaign contains 50 unique operations with bounded strictly increasing pressure",
+      "status": "passed",
+      "operations": 50,
+      "baseRange": [
+        12,
+        32
+      ],
+      "enemyProduction": [
+        1,
+        1.2
+      ],
+      "enemyThink": [
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "all 50 campaign maps have connected roads, reachable expansion and legal, bounded starting forces",
+      "status": "passed"
+    },
+    {
+      "name": "representative opening, middle and final operations simulate AI and combat without invalid state",
+      "status": "passed",
+      "missions": [
+        1,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "secondsEach": 240,
+      "note": "Automated smoke scenarios, not a guarantee of human difficulty ordering."
+    },
+    {
+      "name": "material fallbacks never borrow another faction and remain available under eviction pressure",
+      "status": "passed"
+    }
+  ],
+  "maps": [
+    {
+      "mission": 1,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 16
+    },
+    {
+      "mission": 2,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 12
+    },
+    {
+      "mission": 3,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 11
+    },
+    {
+      "mission": 4,
+      "bases": 13,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 5,
+      "bases": 13,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 6,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 7,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 8,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 9,
+      "bases": 15,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 13
+    },
+    {
+      "mission": 10,
+      "bases": 15,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 11,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 14
+    },
+    {
+      "mission": 12,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 13,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 12
+    },
+    {
+      "mission": 14,
+      "bases": 17,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 13
+    },
+    {
+      "mission": 15,
+      "bases": 17,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 14
+    },
+    {
+      "mission": 16,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 21
+    },
+    {
+      "mission": 17,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 27
+    },
+    {
+      "mission": 18,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 24
+    },
+    {
+      "mission": 19,
+      "bases": 19,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 30
+    },
+    {
+      "mission": 20,
+      "bases": 19,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 23
+    },
+    {
+      "mission": 21,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 20
+    },
+    {
+      "mission": 22,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 23
+    },
+    {
+      "mission": 23,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 25
+    },
+    {
+      "mission": 24,
+      "bases": 21,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 32
+    },
+    {
+      "mission": 25,
+      "bases": 21,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 26,
+      "bases": 22,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 24
+    },
+    {
+      "mission": 27,
+      "bases": 22,
+      "own": 2,
+      "enemy": 4,
+      "forts": 4,
+      "units": 38
+    },
+    {
+      "mission": 28,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 4,
+      "units": 34
+    },
+    {
+      "mission": 29,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 27
+    },
+    {
+      "mission": 30,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 31,
+      "bases": 24,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 32,
+      "bases": 24,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 33
+    },
+    {
+      "mission": 33,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 34
+    },
+    {
+      "mission": 34,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 32
+    },
+    {
+      "mission": 35,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 23
+    },
+    {
+      "mission": 36,
+      "bases": 26,
+      "own": 2,
+      "enemy": 6,
+      "forts": 0,
+      "units": 35
+    },
+    {
+      "mission": 37,
+      "bases": 26,
+      "own": 2,
+      "enemy": 6,
+      "forts": 4,
+      "units": 47
+    },
+    {
+      "mission": 38,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 4,
+      "units": 49
+    },
+    {
+      "mission": 39,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 58
+    },
+    {
+      "mission": 40,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 46
+    },
+    {
+      "mission": 41,
+      "bases": 28,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 45
+    },
+    {
+      "mission": 42,
+      "bases": 28,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 36
+    },
+    {
+      "mission": 43,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 48
+    },
+    {
+      "mission": 44,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 52
+    },
+    {
+      "mission": 45,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 2,
+      "units": 42
+    },
+    {
+      "mission": 46,
+      "bases": 30,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 40
+    },
+    {
+      "mission": 47,
+      "bases": 30,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 60
+    },
+    {
+      "mission": 48,
+      "bases": 31,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 43
+    },
+    {
+      "mission": 49,
+      "bases": 31,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 51
+    },
+    {
+      "mission": 50,
+      "bases": 32,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 63
+    },
+    {
+      "mission": 1,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 16
+    },
+    {
+      "mission": 2,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 12
+    },
+    {
+      "mission": 3,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 11
+    },
+    {
+      "mission": 4,
+      "bases": 13,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 5,
+      "bases": 13,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 6,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 7,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 8,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 9,
+      "bases": 15,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 13
+    },
+    {
+      "mission": 10,
+      "bases": 15,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 11,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 14
+    },
+    {
+      "mission": 12,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 13,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 12
+    },
+    {
+      "mission": 14,
+      "bases": 17,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 13
+    },
+    {
+      "mission": 15,
+      "bases": 17,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 14
+    },
+    {
+      "mission": 16,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 21
+    },
+    {
+      "mission": 17,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 27
+    },
+    {
+      "mission": 18,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 24
+    },
+    {
+      "mission": 19,
+      "bases": 19,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 30
+    },
+    {
+      "mission": 20,
+      "bases": 19,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 23
+    },
+    {
+      "mission": 21,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 20
+    },
+    {
+      "mission": 22,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 23
+    },
+    {
+      "mission": 23,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 25
+    },
+    {
+      "mission": 24,
+      "bases": 21,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 32
+    },
+    {
+      "mission": 25,
+      "bases": 21,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 26,
+      "bases": 22,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 24
+    },
+    {
+      "mission": 27,
+      "bases": 22,
+      "own": 2,
+      "enemy": 4,
+      "forts": 4,
+      "units": 38
+    },
+    {
+      "mission": 28,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 4,
+      "units": 34
+    },
+    {
+      "mission": 29,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 27
+    },
+    {
+      "mission": 30,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 31,
+      "bases": 24,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 32,
+      "bases": 24,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 33
+    },
+    {
+      "mission": 33,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 34
+    },
+    {
+      "mission": 34,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 32
+    },
+    {
+      "mission": 35,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 23
+    },
+    {
+      "mission": 36,
+      "bases": 26,
+      "own": 2,
+      "enemy": 6,
+      "forts": 0,
+      "units": 35
+    },
+    {
+      "mission": 37,
+      "bases": 26,
+      "own": 2,
+      "enemy": 6,
+      "forts": 4,
+      "units": 47
+    },
+    {
+      "mission": 38,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 4,
+      "units": 49
+    },
+    {
+      "mission": 39,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 58
+    },
+    {
+      "mission": 40,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 46
+    },
+    {
+      "mission": 41,
+      "bases": 28,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 45
+    },
+    {
+      "mission": 42,
+      "bases": 28,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 36
+    },
+    {
+      "mission": 43,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 48
+    },
+    {
+      "mission": 44,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 52
+    },
+    {
+      "mission": 45,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 2,
+      "units": 42
+    },
+    {
+      "mission": 46,
+      "bases": 30,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 40
+    },
+    {
+      "mission": 47,
+      "bases": 30,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 60
+    },
+    {
+      "mission": 48,
+      "bases": 31,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 43
+    },
+    {
+      "mission": 49,
+      "bases": 31,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 51
+    },
+    {
+      "mission": 50,
+      "bases": 32,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 63
+    },
+    {
+      "mission": 1,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 16
+    },
+    {
+      "mission": 2,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 12
+    },
+    {
+      "mission": 3,
+      "bases": 12,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 11
+    },
+    {
+      "mission": 4,
+      "bases": 13,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 5,
+      "bases": 13,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 6,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 7,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 8,
+      "bases": 14,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 9,
+      "bases": 15,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 13
+    },
+    {
+      "mission": 10,
+      "bases": 15,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 11,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 14
+    },
+    {
+      "mission": 12,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 0,
+      "units": 10
+    },
+    {
+      "mission": 13,
+      "bases": 16,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 12
+    },
+    {
+      "mission": 14,
+      "bases": 17,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 13
+    },
+    {
+      "mission": 15,
+      "bases": 17,
+      "own": 2,
+      "enemy": 2,
+      "forts": 1,
+      "units": 14
+    },
+    {
+      "mission": 16,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 21
+    },
+    {
+      "mission": 17,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 27
+    },
+    {
+      "mission": 18,
+      "bases": 18,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 24
+    },
+    {
+      "mission": 19,
+      "bases": 19,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 30
+    },
+    {
+      "mission": 20,
+      "bases": 19,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 23
+    },
+    {
+      "mission": 21,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 20
+    },
+    {
+      "mission": 22,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 23
+    },
+    {
+      "mission": 23,
+      "bases": 20,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 25
+    },
+    {
+      "mission": 24,
+      "bases": 21,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 32
+    },
+    {
+      "mission": 25,
+      "bases": 21,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 26,
+      "bases": 22,
+      "own": 2,
+      "enemy": 4,
+      "forts": 1,
+      "units": 24
+    },
+    {
+      "mission": 27,
+      "bases": 22,
+      "own": 2,
+      "enemy": 4,
+      "forts": 4,
+      "units": 38
+    },
+    {
+      "mission": 28,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 4,
+      "units": 34
+    },
+    {
+      "mission": 29,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 27
+    },
+    {
+      "mission": 30,
+      "bases": 23,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 31,
+      "bases": 24,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 29
+    },
+    {
+      "mission": 32,
+      "bases": 24,
+      "own": 2,
+      "enemy": 4,
+      "forts": 2,
+      "units": 33
+    },
+    {
+      "mission": 33,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 34
+    },
+    {
+      "mission": 34,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 3,
+      "units": 32
+    },
+    {
+      "mission": 35,
+      "bases": 25,
+      "own": 2,
+      "enemy": 4,
+      "forts": 0,
+      "units": 23
+    },
+    {
+      "mission": 36,
+      "bases": 26,
+      "own": 2,
+      "enemy": 6,
+      "forts": 0,
+      "units": 35
+    },
+    {
+      "mission": 37,
+      "bases": 26,
+      "own": 2,
+      "enemy": 6,
+      "forts": 4,
+      "units": 47
+    },
+    {
+      "mission": 38,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 4,
+      "units": 49
+    },
+    {
+      "mission": 39,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 58
+    },
+    {
+      "mission": 40,
+      "bases": 27,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 46
+    },
+    {
+      "mission": 41,
+      "bases": 28,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 45
+    },
+    {
+      "mission": 42,
+      "bases": 28,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 36
+    },
+    {
+      "mission": 43,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 48
+    },
+    {
+      "mission": 44,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 52
+    },
+    {
+      "mission": 45,
+      "bases": 29,
+      "own": 2,
+      "enemy": 6,
+      "forts": 2,
+      "units": 42
+    },
+    {
+      "mission": 46,
+      "bases": 30,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 40
+    },
+    {
+      "mission": 47,
+      "bases": 30,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 60
+    },
+    {
+      "mission": 48,
+      "bases": 31,
+      "own": 2,
+      "enemy": 6,
+      "forts": 1,
+      "units": 43
+    },
+    {
+      "mission": 49,
+      "bases": 31,
+      "own": 2,
+      "enemy": 6,
+      "forts": 3,
+      "units": 51
+    },
+    {
+      "mission": 50,
+      "bases": 32,
+      "own": 2,
+      "enemy": 6,
+      "forts": 6,
+      "units": 63
+    }
+  ]
+}

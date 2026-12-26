@@ -1,0 +1,12 @@
+{
+  "version": 30,
+  "cell": 1280,
+  "angles": 16,
+  "span": 17,
+  "cameraElevation": 60,
+  "samples": 40,
+  "denoising": true,
+  "renderer": "4.5.4 LTS",
+  "originalGeometry": true,
+  "mainRotorBladesBaked": false
+}

@@ -1,0 +1,29 @@
+{
+  "version": "40.0.0",
+  "bundleSha256": "a6cdff588a9a655062503161098692c684003c8cc908e2ed28582f1fc179acc2",
+  "passed": 3,
+  "results": [
+    {
+      "name": "cropped and uncropped native units retain the same visible image and parking opacity",
+      "status": "passed",
+      "cases": 300,
+      "totalChannels": 176947200,
+      "differentChannels": 619,
+      "maxDifference": 63,
+      "maxAlphaDifference": 1,
+      "maxPremultipliedDifference": 1.8901960784313725
+    },
+    {
+      "name": "all 34 platform metadata envelopes use conservative integer grids with substantially less transparent raster area",
+      "status": "passed",
+      "cases": 6272,
+      "pixels": 110525696,
+      "uncroppedPixels": 1206624256,
+      "ratio": 0.09159910009301189
+    },
+    {
+      "name": "rectangular view caching stays within the original memory budget",
+      "status": "passed"
+    }
+  ]
+}

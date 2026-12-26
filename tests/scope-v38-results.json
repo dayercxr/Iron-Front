@@ -1,0 +1,14 @@
+{
+  "version": "38.0.0",
+  "bundleSha256": "fc5b1bbeb046bd67c4a7097a465a7dfaf3eb78c9ee47a73122c7a70cd747f3a3",
+  "baselineBundleSha256": "bdf535cd194ed0c3d997106867e3d7de1201c3d86ae083bd3a3cb00277070c6f",
+  "passed": true,
+  "changedSourceModules": [
+    "src/assembled-game.js",
+    "src/index.html",
+    "src/presentation-v30.js"
+  ],
+  "unchangedAssetFontArtSourceFiles": 391,
+  "unchangedStylesheets": 20,
+  "note": "Only the active tank multi-view transition and parking fade gains a destination-pixel native blend layer. Removing that one branch restores the entire v37 presentation module byte-for-byte, including settled opaque direct tank drawing, aircraft, camera, terrain, filtering and oversampling policies. Every other source module remains exact apart from generated assembly/release markers. Motion, paths, speeds/yaw, counts/spacing, collapse, center parking/fades, depth ordering, ownership, combat, supply/rewards, AI, balance, generation, UI, art/fonts, source resolution, DPR, loaders/workers and all cache budgets remain byte-exact. Layers retain physical output resolution, repaint current positions/headings/weights and copy 1:1 without a second sampling transform; existing 20 Mi-pixel view caching and backing-store reuse remain exact."
+}

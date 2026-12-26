@@ -1,0 +1,5554 @@
+{
+  "version": "42.0.0",
+  "bundleSha256": "40889187d01762c7d9a4c39e99697651d821edbbe2965f2c43c8b2780c52513b",
+  "passed": 9,
+  "results": [
+    {
+      "name": "departure and approach spacing account for route length, platform speed and remaining travel time",
+      "status": "passed"
+    },
+    {
+      "name": "the leader keeps exactly the same movement for a single unit and a full column, at every quality",
+      "status": "passed"
+    },
+    {
+      "name": "all 34 platforms keep smooth, monotonic road-distance approaches without a center pull or route shortcut",
+      "status": "passed",
+      "cases": 612
+    },
+    {
+      "name": "approach position and velocity are continuous at the start of compression and at cosmetic docking",
+      "status": "passed"
+    },
+    {
+      "name": "moving arrivals coast and brake without any new acceleration, scale change or early turn/fade",
+      "status": "passed"
+    },
+    {
+      "name": "parking starts at the leader center immediately and plays a brisk ordered harp-like domino",
+      "status": "passed"
+    },
+    {
+      "name": "populated formations integrate identically at 30/60/120Hz on straight and turning roads",
+      "status": "passed"
+    },
+    {
+      "name": "helicopter landing retains flying height and settles continuously while full-size models park",
+      "status": "passed"
+    },
+    {
+      "name": "arrival movement, turns and fades use the simulation clock at 1x/2x and freeze during Pause",
+      "status": "passed"
+    }
+  ],
+  "samples": [
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.8416666666666592,
+      "maxApproachCruiseRatio": 0.6928446568138583,
+      "maxPer120HzSpeedChange": 0.3730986372536904
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.35833333333334,
+      "maxApproachCruiseRatio": 0.5307162216534274,
+      "maxPer120HzSpeedChange": 0.5074591886591406
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.7249999999999894,
+      "maxApproachCruiseRatio": 0.8805021318116842,
+      "maxPer120HzSpeedChange": 0.31648279515366085
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.725000000000074,
+      "maxApproachCruiseRatio": 0.7247189814471943,
+      "maxPer120HzSpeedChange": 0.4888250886011747
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.433333333333393,
+      "maxApproachCruiseRatio": 1.1466215533459487,
+      "maxPer120HzSpeedChange": 0.34981257414074207
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.958333333333469,
+      "maxApproachCruiseRatio": 1.1438654845233582,
+      "maxPer120HzSpeedChange": 0.6284866991830995
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 7.05000000000014,
+      "maxApproachCruiseRatio": 1.2703384167084661,
+      "maxPer120HzSpeedChange": 0.3732306148867792
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.625000000000151,
+      "maxApproachCruiseRatio": 1.288855534513283,
+      "maxPer120HzSpeedChange": 0.5579795678488608
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 9.46666666666677,
+      "maxApproachCruiseRatio": 1.3893913413195855,
+      "maxPer120HzSpeedChange": 0.3965625477371759
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 11.083333333333345,
+      "maxApproachCruiseRatio": 1.382889639502566,
+      "maxPer120HzSpeedChange": 0.3928757928451887
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 11.883333333333299,
+      "maxApproachCruiseRatio": 1.44967232465521,
+      "maxPer120HzSpeedChange": 0.4313206044434992
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 13.499999999999874,
+      "maxApproachCruiseRatio": 1.447143917211208,
+      "maxPer120HzSpeedChange": 0.42996834209361623
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 16.724999999999692,
+      "maxApproachCruiseRatio": 1.4372524699792262,
+      "maxPer120HzSpeedChange": 0.3953386866214714
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 18.341666666666267,
+      "maxApproachCruiseRatio": 1.4417448809177262,
+      "maxPer120HzSpeedChange": 0.39890372609534097
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 26.399999999999142,
+      "maxApproachCruiseRatio": 1.3699651056223898,
+      "maxPer120HzSpeedChange": 0.34721037904091645
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 28.016666666665717,
+      "maxApproachCruiseRatio": 1.369965105720527,
+      "maxPer120HzSpeedChange": 0.3473673576263536
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 50.59166666666444,
+      "maxApproachCruiseRatio": 1.3699650308157172,
+      "maxPer120HzSpeedChange": 0.3460748533689184
+    },
+    {
+      "id": "abrams",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 52.216666666664345,
+      "maxApproachCruiseRatio": 1.3699649107976226,
+      "maxPer120HzSpeedChange": 0.34589585340654594
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.8416666666666592,
+      "maxApproachCruiseRatio": 0.4971200988569706,
+      "maxPer120HzSpeedChange": 0.3730986372536904
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.35833333333334,
+      "maxApproachCruiseRatio": 0.3745041865225728,
+      "maxPer120HzSpeedChange": 0.4791402509653153
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.7249999999999894,
+      "maxApproachCruiseRatio": 0.6257127192113292,
+      "maxPer120HzSpeedChange": 0.31648279515366085
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.725000000000074,
+      "maxApproachCruiseRatio": 0.504807276297826,
+      "maxPer120HzSpeedChange": 0.4592239286267841
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.366666666666723,
+      "maxApproachCruiseRatio": 0.9050357098246,
+      "maxPer120HzSpeedChange": 0.3073887237803774
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.958333333333469,
+      "maxApproachCruiseRatio": 0.7778842370111051,
+      "maxPer120HzSpeedChange": 0.4556240286092361
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 6.6416666666667865,
+      "maxApproachCruiseRatio": 1.1175800165593304,
+      "maxPer120HzSpeedChange": 0.3349997191980947
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.625000000000151,
+      "maxApproachCruiseRatio": 1.0315172468659808,
+      "maxPer120HzSpeedChange": 0.4959070091479134
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 8.450000000000161,
+      "maxApproachCruiseRatio": 1.2947536693805142,
+      "maxPer120HzSpeedChange": 0.35098130319966003
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 10.850000000000025,
+      "maxApproachCruiseRatio": 1.3097926111843838,
+      "maxPer120HzSpeedChange": 0.6392137776708751
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 10.258333333333391,
+      "maxApproachCruiseRatio": 1.387951453432187,
+      "maxPer120HzSpeedChange": 0.3910935222666012
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 12.741666666666584,
+      "maxApproachCruiseRatio": 1.383339860997157,
+      "maxPer120HzSpeedChange": 0.39602540450914603
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 13.874999999999853,
+      "maxApproachCruiseRatio": 1.4787389208112725,
+      "maxPer120HzSpeedChange": 0.4437871537083993
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 16.349999999999714,
+      "maxApproachCruiseRatio": 1.4770691395162694,
+      "maxPer120HzSpeedChange": 0.44272404657476727
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 21.099999999999444,
+      "maxApproachCruiseRatio": 1.3378505873431303,
+      "maxPer120HzSpeedChange": 0.36105496127674996
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 23.583333333332636,
+      "maxApproachCruiseRatio": 1.3378505863526577,
+      "maxPer120HzSpeedChange": 0.3610580523763929
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 39.17499999999842,
+      "maxApproachCruiseRatio": 1.3378504614755287,
+      "maxPer120HzSpeedChange": 0.36100084509598673
+    },
+    {
+      "id": "lancer",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 41.64999999999828,
+      "maxApproachCruiseRatio": 1.3378503110624183,
+      "maxPer120HzSpeedChange": 0.3611287000057928
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.8416666666666592,
+      "maxApproachCruiseRatio": 0.7640218236845442,
+      "maxPer120HzSpeedChange": 0.3730986372536904
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.35833333333334,
+      "maxApproachCruiseRatio": 0.5885381103572148,
+      "maxPer120HzSpeedChange": 0.5174890027439005
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.7249999999999894,
+      "maxApproachCruiseRatio": 0.974063238096984,
+      "maxPer120HzSpeedChange": 0.31648279515366085
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.725000000000074,
+      "maxApproachCruiseRatio": 0.8071334735708253,
+      "maxPer120HzSpeedChange": 0.49930188603354964
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.525000000000064,
+      "maxApproachCruiseRatio": 1.1917072239166853,
+      "maxPer120HzSpeedChange": 0.3630314241195265
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.958333333333469,
+      "maxApproachCruiseRatio": 1.2513566870620707,
+      "maxPer120HzSpeedChange": 0.5956283615830671
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 7.275000000000151,
+      "maxApproachCruiseRatio": 1.2908328825605957,
+      "maxPer120HzSpeedChange": 0.3895878662456198
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.675000000000148,
+      "maxApproachCruiseRatio": 1.2826248155679303,
+      "maxPer120HzSpeedChange": 0.3912157206673328
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 9.908333333333411,
+      "maxApproachCruiseRatio": 1.399965927766492,
+      "maxPer120HzSpeedChange": 0.4049176822559275
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 11.308333333333332,
+      "maxApproachCruiseRatio": 1.3944324817766516,
+      "maxPer120HzSpeedChange": 0.4018385889798992
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 12.541666666666595,
+      "maxApproachCruiseRatio": 1.4498455814691624,
+      "maxPer120HzSpeedChange": 0.4259347618381071
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 13.941666666666515,
+      "maxApproachCruiseRatio": 1.445595065930966,
+      "maxPer120HzSpeedChange": 0.42539354829841614
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 17.79999999999963,
+      "maxApproachCruiseRatio": 1.4250935922408596,
+      "maxPer120HzSpeedChange": 0.37006661054419965
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 19.19999999999955,
+      "maxApproachCruiseRatio": 1.429571283693373,
+      "maxPer120HzSpeedChange": 0.37345251368606114
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 28.333333333332366,
+      "maxApproachCruiseRatio": 1.3772972742347185,
+      "maxPer120HzSpeedChange": 0.3540479759521986
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 29.724999999998953,
+      "maxApproachCruiseRatio": 1.3772973507821007,
+      "maxPer120HzSpeedChange": 0.3556475501136447
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 54.64999999999754,
+      "maxApproachCruiseRatio": 1.3772971547328587,
+      "maxPer120HzSpeedChange": 0.35459427104797214
+    },
+    {
+      "id": "sep",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 56.04166666666413,
+      "maxApproachCruiseRatio": 1.3772974025108085,
+      "maxPer120HzSpeedChange": 0.35606534029284376
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.8416666666666592,
+      "maxApproachCruiseRatio": 0.9134187998132366,
+      "maxPer120HzSpeedChange": 0.3730986372536904
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.35833333333334,
+      "maxApproachCruiseRatio": 0.7115313800369217,
+      "maxPer120HzSpeedChange": 0.5381278700144776
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.7499999999999893,
+      "maxApproachCruiseRatio": 1.1004956515008864,
+      "maxPer120HzSpeedChange": 0.3251233203377524
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.725000000000074,
+      "maxApproachCruiseRatio": 0.9857799360917495,
+      "maxPer120HzSpeedChange": 0.5210449218350277
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.7833333333334105,
+      "maxApproachCruiseRatio": 1.2510319341781353,
+      "maxPer120HzSpeedChange": 0.3961004325867634
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.958333333333469,
+      "maxApproachCruiseRatio": 1.2764143999952096,
+      "maxPer120HzSpeedChange": 0.5362944483840693
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 7.825000000000179,
+      "maxApproachCruiseRatio": 1.3271583144643158,
+      "maxPer120HzSpeedChange": 0.41129968373979864
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.858333333333471,
+      "maxApproachCruiseRatio": 1.3210377219153848,
+      "maxPer120HzSpeedChange": 0.4126726689946736
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 10.891666666666689,
+      "maxApproachCruiseRatio": 1.407884611042354,
+      "maxPer120HzSpeedChange": 0.4065313376463564
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 11.91666666666663,
+      "maxApproachCruiseRatio": 1.4012715124782722,
+      "maxPer120HzSpeedChange": 0.4080043838757774
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 13.949999999999848,
+      "maxApproachCruiseRatio": 1.4793193439171013,
+      "maxPer120HzSpeedChange": 0.40392899889866385
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 14.983333333333123,
+      "maxApproachCruiseRatio": 1.4753089407483866,
+      "maxPer120HzSpeedChange": 0.40460893697400024
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 20.074999999999502,
+      "maxApproachCruiseRatio": 1.4039655386911865,
+      "maxPer120HzSpeedChange": 0.3693605886928708
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 21.099999999999444,
+      "maxApproachCruiseRatio": 1.4083768289017418,
+      "maxPer120HzSpeedChange": 0.3718660208323854
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 32.316666666665476,
+      "maxApproachCruiseRatio": 1.3894546614325491,
+      "maxPer120HzSpeedChange": 0.36977588200898026
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 33.34999999999875,
+      "maxApproachCruiseRatio": 1.3894546383840973,
+      "maxPer120HzSpeedChange": 0.37037768243862956
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 62.9333333333304,
+      "maxApproachCruiseRatio": 1.389454442279592,
+      "maxPer120HzSpeedChange": 0.36702807532492443
+    },
+    {
+      "id": "vanguard",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 63.96666666666368,
+      "maxApproachCruiseRatio": 1.3894544327499438,
+      "maxPer120HzSpeedChange": 0.36697646926768357
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.4576212577371203,
+      "maxPer120HzSpeedChange": 0.6985965176275499
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.4481322693234359,
+      "maxPer120HzSpeedChange": 0.7059163904932575
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.5870025481701587,
+      "maxPer120HzSpeedChange": 0.6556748702439563
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.724999999999993,
+      "maxApproachCruiseRatio": 0.5703197291904033,
+      "maxPer120HzSpeedChange": 0.6429650592866665
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.041666666666657,
+      "maxApproachCruiseRatio": 0.8071637849372115,
+      "maxPer120HzSpeedChange": 0.5041294273621588
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.9416666666666553,
+      "maxApproachCruiseRatio": 0.7872581132912067,
+      "maxPer120HzSpeedChange": 0.5005484086746037
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.000000000000038,
+      "maxApproachCruiseRatio": 1.0079217301366967,
+      "maxPer120HzSpeedChange": 0.5370351131637108
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.908333333333367,
+      "maxApproachCruiseRatio": 0.9888971678837893,
+      "maxPer120HzSpeedChange": 0.5345886185659765
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.2500000000001,
+      "maxApproachCruiseRatio": 1.138843657971415,
+      "maxPer120HzSpeedChange": 0.6009865012174487
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.166666666666763,
+      "maxApproachCruiseRatio": 1.132819237314726,
+      "maxPer120HzSpeedChange": 0.5996455661420441
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.483333333333495,
+      "maxApproachCruiseRatio": 1.2499853595245702,
+      "maxPer120HzSpeedChange": 0.6251570715221533
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.391666666666824,
+      "maxApproachCruiseRatio": 1.2442025839991067,
+      "maxPer120HzSpeedChange": 0.6224161047384769
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.941666666666743,
+      "maxApproachCruiseRatio": 1.3772689081857143,
+      "maxPer120HzSpeedChange": 0.6649932820073445
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.850000000000081,
+      "maxApproachCruiseRatio": 1.3739926243295217,
+      "maxPer120HzSpeedChange": 0.6618839115344599
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 14.85833333333313,
+      "maxApproachCruiseRatio": 1.3361878828447038,
+      "maxPer120HzSpeedChange": 0.6196680876473692
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 14.774999999999801,
+      "maxApproachCruiseRatio": 1.336278027786305,
+      "maxPer120HzSpeedChange": 0.6196165695837408
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 27.158333333332433,
+      "maxApproachCruiseRatio": 1.336248013468157,
+      "maxPer120HzSpeedChange": 0.6196002206161211
+    },
+    {
+      "id": "huey",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 27.06666666666577,
+      "maxApproachCruiseRatio": 1.3361837201347178,
+      "maxPer120HzSpeedChange": 0.6196637538596406
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.43392896201937425,
+      "maxPer120HzSpeedChange": 0.6971452278708057
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.4250015997779433,
+      "maxPer120HzSpeedChange": 0.704257548866849
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.5559013294108794,
+      "maxPer120HzSpeedChange": 0.6556748702439563
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.724999999999993,
+      "maxApproachCruiseRatio": 0.540147938152149,
+      "maxPer120HzSpeedChange": 0.6429650592866665
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.041666666666657,
+      "maxApproachCruiseRatio": 0.7627098777591179,
+      "maxPer120HzSpeedChange": 0.49799914528989575
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.9416666666666553,
+      "maxApproachCruiseRatio": 0.7439915062415547,
+      "maxPer120HzSpeedChange": 0.49459699161729986
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.000000000000038,
+      "maxApproachCruiseRatio": 0.9508319359325323,
+      "maxPer120HzSpeedChange": 0.5290769042358079
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.908333333333367,
+      "maxApproachCruiseRatio": 0.9330911222298255,
+      "maxPer120HzSpeedChange": 0.5267940414000805
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.216666666666765,
+      "maxApproachCruiseRatio": 1.111716248518686,
+      "maxPer120HzSpeedChange": 0.5890592633159031
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.133333333333428,
+      "maxApproachCruiseRatio": 1.1051807080746823,
+      "maxPer120HzSpeedChange": 0.5844672189527955
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.391666666666824,
+      "maxApproachCruiseRatio": 1.2250309456462105,
+      "maxPer120HzSpeedChange": 0.6192867080790165
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.308333333333486,
+      "maxApproachCruiseRatio": 1.2182592315878615,
+      "maxPer120HzSpeedChange": 0.6186251833696588
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.733333333333421,
+      "maxApproachCruiseRatio": 1.3603453951309064,
+      "maxPer120HzSpeedChange": 0.6477170005655353
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.650000000000093,
+      "maxApproachCruiseRatio": 1.357017488229495,
+      "maxPer120HzSpeedChange": 0.6445809934029967
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 14.416666666666488,
+      "maxApproachCruiseRatio": 1.3318299742178397,
+      "maxPer120HzSpeedChange": 0.6128279984295659
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 14.33333333333316,
+      "maxApproachCruiseRatio": 1.3318327733530566,
+      "maxPer120HzSpeedChange": 0.6128278589221736
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 26.141666666665824,
+      "maxApproachCruiseRatio": 1.331850662923415,
+      "maxPer120HzSpeedChange": 0.6128284555052232
+    },
+    {
+      "id": "cobra",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 26.058333333332495,
+      "maxApproachCruiseRatio": 1.3318545225922662,
+      "maxPer120HzSpeedChange": 0.6128285600607342
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.5084502977345051,
+      "maxPer120HzSpeedChange": 0.7016307735921146
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.4977346689652622,
+      "maxPer120HzSpeedChange": 0.7093959089692703
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.6539429847329782,
+      "maxPer120HzSpeedChange": 0.6556748702439563
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.724999999999993,
+      "maxApproachCruiseRatio": 0.6352465732584355,
+      "maxPer120HzSpeedChange": 0.6429650592866665
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.041666666666657,
+      "maxApproachCruiseRatio": 0.9033521409763408,
+      "maxPer120HzSpeedChange": 0.5172867890655652
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.9416666666666553,
+      "maxApproachCruiseRatio": 0.8808517093143411,
+      "maxPer120HzSpeedChange": 0.5133196051167488
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.016666666666706,
+      "maxApproachCruiseRatio": 1.0866417171637048,
+      "maxPer120HzSpeedChange": 0.5611455435246171
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.916666666666701,
+      "maxApproachCruiseRatio": 1.077282331141858,
+      "maxPer120HzSpeedChange": 0.5547828398584898
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.366666666666773,
+      "maxApproachCruiseRatio": 1.1897661260375547,
+      "maxPer120HzSpeedChange": 0.6328952800890875
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.275000000000102,
+      "maxApproachCruiseRatio": 1.1843614049045041,
+      "maxPer120HzSpeedChange": 0.6315295159993184
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.71666666666684,
+      "maxApproachCruiseRatio": 1.275113046857449,
+      "maxPer120HzSpeedChange": 0.6546139271631546
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.625000000000169,
+      "maxApproachCruiseRatio": 1.270978839370769,
+      "maxPer120HzSpeedChange": 0.6587056320086049
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 10.425000000000049,
+      "maxApproachCruiseRatio": 1.3901897602790012,
+      "maxPer120HzSpeedChange": 0.6807459055653453
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 10.325000000000054,
+      "maxApproachCruiseRatio": 1.3871061895201204,
+      "maxPer120HzSpeedChange": 0.6775888133461194
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 15.824999999999742,
+      "maxApproachCruiseRatio": 1.3393837370101727,
+      "maxPer120HzSpeedChange": 0.631893628369653
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 15.73333333333308,
+      "maxApproachCruiseRatio": 1.339278247349137,
+      "maxPer120HzSpeedChange": 0.6359357389646902
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 29.341666666665642,
+      "maxApproachCruiseRatio": 1.3393065560356607,
+      "maxPer120HzSpeedChange": 0.6350424845913949
+    },
+    {
+      "id": "apache",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 29.241666666665648,
+      "maxApproachCruiseRatio": 1.3392858686844142,
+      "maxPer120HzSpeedChange": 0.6338907644931169
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.36197098968036573,
+      "maxPer120HzSpeedChange": 0.6925849851734256
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.35470806311856085,
+      "maxPer120HzSpeedChange": 0.6990669694633311
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.4618540414090872,
+      "maxPer120HzSpeedChange": 0.6556748702439563
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.724999999999993,
+      "maxApproachCruiseRatio": 0.44888587126698154,
+      "maxPer120HzSpeedChange": 0.6429650592866665
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.041666666666657,
+      "maxApproachCruiseRatio": 0.6292524148272232,
+      "maxPer120HzSpeedChange": 0.4793930388359513
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.9416666666666553,
+      "maxApproachCruiseRatio": 0.6140492724585748,
+      "maxPer120HzSpeedChange": 0.4765293874118015
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.000000000000038,
+      "maxApproachCruiseRatio": 0.7803227639823526,
+      "maxPer120HzSpeedChange": 0.5049810247646747
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.908333333333367,
+      "maxApproachCruiseRatio": 0.7663010405648243,
+      "maxPer120HzSpeedChange": 0.5031861554925854
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.175000000000097,
+      "maxApproachCruiseRatio": 0.9861129348454196,
+      "maxPer120HzSpeedChange": 0.5465865457540531
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.100000000000093,
+      "maxApproachCruiseRatio": 0.9723422006298668,
+      "maxPer120HzSpeedChange": 0.5415087378378303
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.200000000000148,
+      "maxApproachCruiseRatio": 1.117746170306861,
+      "maxPer120HzSpeedChange": 0.5836299231759767
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.133333333333478,
+      "maxApproachCruiseRatio": 1.1088251648780199,
+      "maxPer120HzSpeedChange": 0.5851431858354772
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.183333333333453,
+      "maxApproachCruiseRatio": 1.293057326709772,
+      "maxPer120HzSpeedChange": 0.6070604274736979
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.11666666666679,
+      "maxApproachCruiseRatio": 1.288569925981699,
+      "maxPer120HzSpeedChange": 0.6094469475692676
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 13.158333333333227,
+      "maxApproachCruiseRatio": 1.3074623289061407,
+      "maxPer120HzSpeedChange": 0.5855006857927947
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 13.091666666666564,
+      "maxApproachCruiseRatio": 1.3074622480571814,
+      "maxPer120HzSpeedChange": 0.5873234400223737
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 23.091666666665997,
+      "maxApproachCruiseRatio": 1.307462406475679,
+      "maxPer120HzSpeedChange": 0.5855005587545747
+    },
+    {
+      "id": "comanche",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 23.024999999999334,
+      "maxApproachCruiseRatio": 1.3074622163802037,
+      "maxPer120HzSpeedChange": 0.5869386682388722
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.891666666666659,
+      "maxApproachCruiseRatio": 0.7755691986312147,
+      "maxPer120HzSpeedChange": 0.35906249999982265
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.575000000000017,
+      "maxApproachCruiseRatio": 0.5974077860586765,
+      "maxPer120HzSpeedChange": 0.5000945630879983
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.799999999999989,
+      "maxApproachCruiseRatio": 0.9906979625850454,
+      "maxPer120HzSpeedChange": 0.296273790432906
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 6.000000000000088,
+      "maxApproachCruiseRatio": 0.8211258732839352,
+      "maxPer120HzSpeedChange": 0.4819575060673742
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.6500000000000705,
+      "maxApproachCruiseRatio": 1.1991897019425282,
+      "maxPer120HzSpeedChange": 0.3549737902949346
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 7.175000000000146,
+      "maxApproachCruiseRatio": 1.250633907518239,
+      "maxPer120HzSpeedChange": 0.5699078982047467
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 7.4666666666668275,
+      "maxApproachCruiseRatio": 1.2907516439015374,
+      "maxPer120HzSpeedChange": 0.3808053223110619
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.875000000000137,
+      "maxApproachCruiseRatio": 1.2822401002273305,
+      "maxPer120HzSpeedChange": 0.3813308470398624
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 10.191666666666729,
+      "maxApproachCruiseRatio": 1.3950174062134797,
+      "maxPer120HzSpeedChange": 0.3882019619527455
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 11.608333333333315,
+      "maxApproachCruiseRatio": 1.3897722508944008,
+      "maxPer120HzSpeedChange": 0.3855528094436522
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 12.924999999999907,
+      "maxApproachCruiseRatio": 1.4496345899983267,
+      "maxPer120HzSpeedChange": 0.4060415212097723
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 14.33333333333316,
+      "maxApproachCruiseRatio": 1.4453475449878914,
+      "maxPer120HzSpeedChange": 0.4056535125573646
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 18.3749999999996,
+      "maxApproachCruiseRatio": 1.4152119451846374,
+      "maxPer120HzSpeedChange": 0.35451070176804933
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 19.783333333332852,
+      "maxApproachCruiseRatio": 1.4196093438494328,
+      "maxPer120HzSpeedChange": 0.35645795274376724
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 29.283333333332312,
+      "maxApproachCruiseRatio": 1.3779567373678054,
+      "maxPer120HzSpeedChange": 0.34608278138875903
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 30.691666666665565,
+      "maxApproachCruiseRatio": 1.3779567443279204,
+      "maxPer120HzSpeedChange": 0.34586711829433625
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 56.558333333330765,
+      "maxApproachCruiseRatio": 1.3779569753318024,
+      "maxPer120HzSpeedChange": 0.34750116799841635
+    },
+    {
+      "id": "aegis",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 57.96666666666402,
+      "maxApproachCruiseRatio": 1.3779570234354734,
+      "maxPer120HzSpeedChange": 0.34741006429612753
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 3.274999999999991,
+      "maxApproachCruiseRatio": 0.8268180459199641,
+      "maxPer120HzSpeedChange": 0.28086239474220065
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 5.191666666666714,
+      "maxApproachCruiseRatio": 0.6484669721617138,
+      "maxPer120HzSpeedChange": 0.38246379188223045
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 4.308333333333337,
+      "maxApproachCruiseRatio": 1.0656903240941347,
+      "maxPer120HzSpeedChange": 0.23095564638310861
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 6.933333333333468,
+      "maxApproachCruiseRatio": 0.8993695284214785,
+      "maxPer120HzSpeedChange": 0.37931246001562613
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 6.5416666666667815,
+      "maxApproachCruiseRatio": 1.21807042075352,
+      "maxPer120HzSpeedChange": 0.2787728682085344
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 8.27500000000017,
+      "maxApproachCruiseRatio": 1.24287339946333,
+      "maxPer120HzSpeedChange": 0.4253508896090352
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 8.76666666666681,
+      "maxApproachCruiseRatio": 1.3083253706432363,
+      "maxPer120HzSpeedChange": 0.2872119035009746
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 10.266666666666724,
+      "maxApproachCruiseRatio": 1.301128709580477,
+      "maxPer120HzSpeedChange": 0.28705648481718526
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 12.099999999999953,
+      "maxApproachCruiseRatio": 1.4106974357153679,
+      "maxPer120HzSpeedChange": 0.308256932828499
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 13.599999999999868,
+      "maxApproachCruiseRatio": 1.4042305326806854,
+      "maxPer120HzSpeedChange": 0.3074534634333759
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 15.433333333333097,
+      "maxApproachCruiseRatio": 1.480780669156502,
+      "maxPer120HzSpeedChange": 0.31147020226399036
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 16.933333333333014,
+      "maxApproachCruiseRatio": 1.4768353595142496,
+      "maxPer120HzSpeedChange": 0.311700885990831
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 22.099999999999387,
+      "maxApproachCruiseRatio": 1.3840793411403258,
+      "maxPer120HzSpeedChange": 0.2610091167207429
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 23.5999999999993,
+      "maxApproachCruiseRatio": 1.3882430785761244,
+      "maxPer120HzSpeedChange": 0.26063762895773834
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 35.433333333331966,
+      "maxApproachCruiseRatio": 1.382555019676147,
+      "maxPer120HzSpeedChange": 0.26076546322656213
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 36.93333333333188,
+      "maxApproachCruiseRatio": 1.3825550459835843,
+      "maxPer120HzSpeedChange": 0.25972808208280185
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 68.76666666666746,
+      "maxApproachCruiseRatio": 1.3825550196767533,
+      "maxPer120HzSpeedChange": 0.26076546311742277
+    },
+    {
+      "id": "bastion",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 70.26666666666866,
+      "maxApproachCruiseRatio": 1.382555045982978,
+      "maxPer120HzSpeedChange": 0.25972808194637764
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 3.133333333333325,
+      "maxApproachCruiseRatio": 0.8134016859926785,
+      "maxPer120HzSpeedChange": 0.3045113183935655
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 5.016666666666706,
+      "maxApproachCruiseRatio": 0.6379254707750626,
+      "maxPer120HzSpeedChange": 0.4281997192092035
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 4.116666666666661,
+      "maxApproachCruiseRatio": 1.0478392306433726,
+      "maxPer120HzSpeedChange": 0.2528234648622174
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 6.633333333333453,
+      "maxApproachCruiseRatio": 0.8792810176847965,
+      "maxPer120HzSpeedChange": 0.41335015797926644
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 6.216666666666765,
+      "maxApproachCruiseRatio": 1.2163000406808067,
+      "maxPer120HzSpeedChange": 0.30449938906713214
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 7.85000000000018,
+      "maxApproachCruiseRatio": 1.2455632508727632,
+      "maxPer120HzSpeedChange": 0.4719307042307719
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 8.30000000000017,
+      "maxApproachCruiseRatio": 1.3027407417231274,
+      "maxPer120HzSpeedChange": 0.3197607354059073
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 9.733333333333421,
+      "maxApproachCruiseRatio": 1.294814978531491,
+      "maxPer120HzSpeedChange": 0.3220663611182317
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 11.424999999999992,
+      "maxApproachCruiseRatio": 1.3994165125231461,
+      "maxPer120HzSpeedChange": 0.3342601495501185
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 12.858333333333244,
+      "maxApproachCruiseRatio": 1.3954200016708285,
+      "maxPer120HzSpeedChange": 0.3327847152559116
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 14.549999999999814,
+      "maxApproachCruiseRatio": 1.468735758148938,
+      "maxPer120HzSpeedChange": 0.3413467374502943
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 15.983333333333066,
+      "maxApproachCruiseRatio": 1.4646387287723428,
+      "maxPer120HzSpeedChange": 0.3416308097939691
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 20.79999999999946,
+      "maxApproachCruiseRatio": 1.3923229903639367,
+      "maxPer120HzSpeedChange": 0.2921976604602605
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 22.233333333332713,
+      "maxApproachCruiseRatio": 1.3965496866293847,
+      "maxPer120HzSpeedChange": 0.29415668588171684
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 33.299999999998754,
+      "maxApproachCruiseRatio": 1.3813150420941156,
+      "maxPer120HzSpeedChange": 0.29024965608186903
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 34.733333333332006,
+      "maxApproachCruiseRatio": 1.3813151154516845,
+      "maxPer120HzSpeedChange": 0.2914265759955015
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 64.54999999999744,
+      "maxApproachCruiseRatio": 1.381315042094684,
+      "maxPer120HzSpeedChange": 0.2902496561364387
+    },
+    {
+      "id": "obsidian",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 65.98333333333191,
+      "maxApproachCruiseRatio": 1.381315115451116,
+      "maxPer120HzSpeedChange": 0.291426576077356
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.34936040282812103,
+      "maxPer120HzSpeedChange": 0.6917611712339067
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.3423825393364301,
+      "maxPer120HzSpeedChange": 0.6981327035558138
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.44543872996171147,
+      "maxPer120HzSpeedChange": 0.6556748702439563
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.724999999999993,
+      "maxApproachCruiseRatio": 0.43295259340578807,
+      "maxPer120HzSpeedChange": 0.6429650592866665
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.041666666666657,
+      "maxApproachCruiseRatio": 0.6061141879226393,
+      "maxPer120HzSpeedChange": 0.4761346290149504
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.9416666666666553,
+      "maxApproachCruiseRatio": 0.5915124696978598,
+      "maxPer120HzSpeedChange": 0.47469689345405186
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.000000000000038,
+      "maxApproachCruiseRatio": 0.7509035243938911,
+      "maxPer120HzSpeedChange": 0.5007706491073805
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.908333333333367,
+      "maxApproachCruiseRatio": 0.737504898378216,
+      "maxPer120HzSpeedChange": 0.49905983803910203
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.175000000000097,
+      "maxApproachCruiseRatio": 0.9479294120489848,
+      "maxPer120HzSpeedChange": 0.5408554130963239
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.100000000000093,
+      "maxApproachCruiseRatio": 0.9347539463475895,
+      "maxPer120HzSpeedChange": 0.5359543539861988
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.18333333333348,
+      "maxApproachCruiseRatio": 1.0792778893199704,
+      "maxPer120HzSpeedChange": 0.5834092912527922
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.11666666666681,
+      "maxApproachCruiseRatio": 1.07001225914001,
+      "maxPer120HzSpeedChange": 0.5801691407441467
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.108333333333457,
+      "maxApproachCruiseRatio": 1.264359730233589,
+      "maxPer120HzSpeedChange": 0.6083510466214648
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.041666666666794,
+      "maxApproachCruiseRatio": 1.2594389863323403,
+      "maxPer120HzSpeedChange": 0.6089356198799578
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 12.958333333333238,
+      "maxApproachCruiseRatio": 1.2992394067553574,
+      "maxPer120HzSpeedChange": 0.5934457304738316
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 12.891666666666575,
+      "maxApproachCruiseRatio": 1.2992393667753697,
+      "maxPer120HzSpeedChange": 0.5947986935188965
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 22.57499999999936,
+      "maxApproachCruiseRatio": 1.299239328807114,
+      "maxPer120HzSpeedChange": 0.5946597569527512
+    },
+    {
+      "id": "kestrel",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 22.499999999999364,
+      "maxApproachCruiseRatio": 1.2992396087201996,
+      "maxPer120HzSpeedChange": 0.5904735452349996
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.258333333333328,
+      "maxApproachCruiseRatio": 0.3811705602946898,
+      "maxPer120HzSpeedChange": 0.5947255746886526
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.208333333333328,
+      "maxApproachCruiseRatio": 0.3719608274838239,
+      "maxPer120HzSpeedChange": 0.589625121424433
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.9916666666666587,
+      "maxApproachCruiseRatio": 0.4798402731264364,
+      "maxPer120HzSpeedChange": 0.5585416666673382
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.916666666666659,
+      "maxApproachCruiseRatio": 0.4703850255373657,
+      "maxPer120HzSpeedChange": 0.5585416666673382
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.325000000000005,
+      "maxApproachCruiseRatio": 0.6624689669350817,
+      "maxPer120HzSpeedChange": 0.41735041042556986
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 4.216666666666666,
+      "maxApproachCruiseRatio": 0.6472326238187944,
+      "maxPer120HzSpeedChange": 0.41669276276252276
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.350000000000056,
+      "maxApproachCruiseRatio": 0.8294226528965455,
+      "maxPer120HzSpeedChange": 0.4422223802566805
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 5.250000000000051,
+      "maxApproachCruiseRatio": 0.8115666198134884,
+      "maxPer120HzSpeedChange": 0.44082610887016926
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.6083333333334515,
+      "maxApproachCruiseRatio": 1.0436437567203491,
+      "maxPer120HzSpeedChange": 0.4824141640824564
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.525000000000114,
+      "maxApproachCruiseRatio": 1.0308137144773748,
+      "maxPer120HzSpeedChange": 0.4775528752952596
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.741666666666841,
+      "maxApproachCruiseRatio": 1.1414671321923453,
+      "maxPer120HzSpeedChange": 0.5158688319124849
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.658333333333504,
+      "maxApproachCruiseRatio": 1.1324268165457967,
+      "maxPer120HzSpeedChange": 0.51774122578081
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.975000000000074,
+      "maxApproachCruiseRatio": 1.307656779365414,
+      "maxPer120HzSpeedChange": 0.5380539865836909
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.900000000000079,
+      "maxApproachCruiseRatio": 1.3036357959961933,
+      "maxPer120HzSpeedChange": 0.5379202276435535
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 14.458333333333153,
+      "maxApproachCruiseRatio": 1.3067316435708156,
+      "maxPer120HzSpeedChange": 0.5164256204716366
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 14.374999999999824,
+      "maxApproachCruiseRatio": 1.3067317925468622,
+      "maxPer120HzSpeedChange": 0.5191009204463626
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 25.649999999999185,
+      "maxApproachCruiseRatio": 1.3067318770573813,
+      "maxPer120HzSpeedChange": 0.5201728909378289
+    },
+    {
+      "id": "valkyrie",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 25.566666666665856,
+      "maxApproachCruiseRatio": 1.3067312495268062,
+      "maxPer120HzSpeedChange": 0.5175942220557772
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 1.8999999999999957,
+      "maxApproachCruiseRatio": 0.3402340291465173,
+      "maxPer120HzSpeedChange": 0.8675220130476191
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 1.8499999999999959,
+      "maxApproachCruiseRatio": 0.33550079375045916,
+      "maxPer120HzSpeedChange": 0.9244701314767667
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.508333333333327,
+      "maxApproachCruiseRatio": 0.43613100814454164,
+      "maxPer120HzSpeedChange": 0.8189360167449422
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.449999999999994,
+      "maxApproachCruiseRatio": 0.4244166203066225,
+      "maxPer120HzSpeedChange": 0.8010985058623987
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.633333333333323,
+      "maxApproachCruiseRatio": 0.594590248303652,
+      "maxPer120HzSpeedChange": 0.7305831273276908
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.54999999999999,
+      "maxApproachCruiseRatio": 0.580749027082561,
+      "maxPer120HzSpeedChange": 0.731650040901286
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.500000000000013,
+      "maxApproachCruiseRatio": 0.7267793229431703,
+      "maxPer120HzSpeedChange": 0.625181867160336
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.416666666666676,
+      "maxApproachCruiseRatio": 0.7139992184446002,
+      "maxPer120HzSpeedChange": 0.6227392679375043
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 5.566666666666733,
+      "maxApproachCruiseRatio": 0.9120980564508835,
+      "maxPer120HzSpeedChange": 0.6671330985386703
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.500000000000063,
+      "maxApproachCruiseRatio": 0.9002965650573863,
+      "maxPer120HzSpeedChange": 0.6654729643150858
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 6.466666666666778,
+      "maxApproachCruiseRatio": 1.057149860676103,
+      "maxPer120HzSpeedChange": 0.7193030793314392
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 6.400000000000108,
+      "maxApproachCruiseRatio": 1.0527560520076753,
+      "maxPer120HzSpeedChange": 0.7198569820957346
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 8.150000000000178,
+      "maxApproachCruiseRatio": 1.238648544820855,
+      "maxPer120HzSpeedChange": 0.7582393823895472
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 8.083333333333515,
+      "maxApproachCruiseRatio": 1.2339151571630322,
+      "maxPer120HzSpeedChange": 0.7589549844669818
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 11.499999999999988,
+      "maxApproachCruiseRatio": 1.2955650457810122,
+      "maxPer120HzSpeedChange": 0.7385810936011694
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 11.441666666666658,
+      "maxApproachCruiseRatio": 1.2955669924541229,
+      "maxPer120HzSpeedChange": 0.740233285650902
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 19.874999999999513,
+      "maxApproachCruiseRatio": 1.2955712310253777,
+      "maxPer120HzSpeedChange": 0.744199663240579
+    },
+    {
+      "id": "wraith",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 19.816666666666183,
+      "maxApproachCruiseRatio": 1.2955728478363449,
+      "maxPer120HzSpeedChange": 0.745872394691105
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.6916666666666598,
+      "maxApproachCruiseRatio": 0.660146859928323,
+      "maxPer120HzSpeedChange": 0.42732638888935526
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.09166666666666,
+      "maxApproachCruiseRatio": 0.49863059740520455,
+      "maxPer120HzSpeedChange": 0.5610432979057123
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.5416666666666567,
+      "maxApproachCruiseRatio": 0.8357054592962591,
+      "maxPer120HzSpeedChange": 0.4008100090118205
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.391666666666724,
+      "maxApproachCruiseRatio": 0.6777983554474818,
+      "maxPer120HzSpeedChange": 0.5478898021794976
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.125000000000044,
+      "maxApproachCruiseRatio": 1.116153062036979,
+      "maxPer120HzSpeedChange": 0.3780789203153745
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.591666666666784,
+      "maxApproachCruiseRatio": 1.0647790907956565,
+      "maxPer120HzSpeedChange": 0.6033560910231017
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 6.5750000000001165,
+      "maxApproachCruiseRatio": 1.2337110904137143,
+      "maxPer120HzSpeedChange": 0.421298412240958
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.200000000000175,
+      "maxApproachCruiseRatio": 1.2469640673741058,
+      "maxPer120HzSpeedChange": 0.6390889649014753
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 8.750000000000144,
+      "maxApproachCruiseRatio": 1.3552763242217265,
+      "maxPer120HzSpeedChange": 0.42937916336541093
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 10.433333333333382,
+      "maxApproachCruiseRatio": 1.3482242397352544,
+      "maxPer120HzSpeedChange": 0.42725154995878256
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 10.92500000000002,
+      "maxApproachCruiseRatio": 1.4290035503934277,
+      "maxPer120HzSpeedChange": 0.4624293692586434
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 12.61666666666659,
+      "maxApproachCruiseRatio": 1.425342895965079,
+      "maxPer120HzSpeedChange": 0.45999129807114514
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 15.274999999999773,
+      "maxApproachCruiseRatio": 1.4431487155570721,
+      "maxPer120HzSpeedChange": 0.45417544182782876
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 16.958333333333012,
+      "maxApproachCruiseRatio": 1.4476065304856804,
+      "maxPer120HzSpeedChange": 0.45813993215233495
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 23.966666666665947,
+      "maxApproachCruiseRatio": 1.3642488386559979,
+      "maxPer120HzSpeedChange": 0.3941888141162053
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 25.649999999999185,
+      "maxApproachCruiseRatio": 1.3642490941037977,
+      "maxPer120HzSpeedChange": 0.3924625049239694
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 45.70833333333138,
+      "maxApproachCruiseRatio": 1.3642491021140735,
+      "maxPer120HzSpeedChange": 0.3963470568851335
+    },
+    {
+      "id": "leopard",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 47.39166666666462,
+      "maxApproachCruiseRatio": 1.3642490968832925,
+      "maxPer120HzSpeedChange": 0.39243320523382863
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 3.1999999999999913,
+      "maxApproachCruiseRatio": 0.8499487426945223,
+      "maxPer120HzSpeedChange": 0.29023780645871966
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 5.100000000000043,
+      "maxApproachCruiseRatio": 0.6717668630579965,
+      "maxPer120HzSpeedChange": 0.4182728549233161
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 4.208333333333332,
+      "maxApproachCruiseRatio": 1.0824136439321894,
+      "maxPer120HzSpeedChange": 0.2449349207688556
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 6.800000000000128,
+      "maxApproachCruiseRatio": 0.9278325808112413,
+      "maxPer120HzSpeedChange": 0.39995854272490305
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 6.441666666666777,
+      "maxApproachCruiseRatio": 1.2271437242770844,
+      "maxPer120HzSpeedChange": 0.2966020472138098
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 8.075000000000182,
+      "maxApproachCruiseRatio": 1.2478885168660554,
+      "maxPer120HzSpeedChange": 0.43957395088625617
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 8.666666666666815,
+      "maxApproachCruiseRatio": 1.3145645667880974,
+      "maxPer120HzSpeedChange": 0.30460091636314246
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 10.058333333333403,
+      "maxApproachCruiseRatio": 1.3079321511982016,
+      "maxPer120HzSpeedChange": 0.3050524671880339
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 11.99999999999996,
+      "maxApproachCruiseRatio": 1.4138491038605328,
+      "maxPer120HzSpeedChange": 0.3215228011981708
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 13.391666666666547,
+      "maxApproachCruiseRatio": 1.4073947532427458,
+      "maxPer120HzSpeedChange": 0.32033924383767953
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 15.333333333333103,
+      "maxApproachCruiseRatio": 1.4836637723286306,
+      "maxPer120HzSpeedChange": 0.32310338211573253
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 16.724999999999692,
+      "maxApproachCruiseRatio": 1.4797393967104047,
+      "maxPer120HzSpeedChange": 0.32314613544258464
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 21.999999999999392,
+      "maxApproachCruiseRatio": 1.3856819955393196,
+      "maxPer120HzSpeedChange": 0.2755449248252262
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 23.39166666666598,
+      "maxApproachCruiseRatio": 1.3898806034433921,
+      "maxPer120HzSpeedChange": 0.27569654447688663
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 35.33333333333197,
+      "maxApproachCruiseRatio": 1.3848796294939045,
+      "maxPer120HzSpeedChange": 0.2754101135087694
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 36.72499999999856,
+      "maxApproachCruiseRatio": 1.3848795336640858,
+      "maxPer120HzSpeedChange": 0.27486579023388913
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 68.66666666666738,
+      "maxApproachCruiseRatio": 1.3848796294939045,
+      "maxPer120HzSpeedChange": 0.27541011359062395
+    },
+    {
+      "id": "challenger",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 70.05833333333516,
+      "maxApproachCruiseRatio": 1.384879533664692,
+      "maxPer120HzSpeedChange": 0.27486579023388913
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.4583333333333273,
+      "maxApproachCruiseRatio": 0.648346154367553,
+      "maxPer120HzSpeedChange": 0.497356661248034
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 3.6416666666666564,
+      "maxApproachCruiseRatio": 0.48887004882986174,
+      "maxPer120HzSpeedChange": 0.6752906659107794
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.2333333333333245,
+      "maxApproachCruiseRatio": 0.8249840393351368,
+      "maxPer120HzSpeedChange": 0.4828849778022004
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 4.8583333333333645,
+      "maxApproachCruiseRatio": 0.6620960444899919,
+      "maxPer120HzSpeedChange": 0.6530926394708558
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 4.683333333333356,
+      "maxApproachCruiseRatio": 1.1063088079238212,
+      "maxPer120HzSpeedChange": 0.45368904172619295
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.000000000000088,
+      "maxApproachCruiseRatio": 1.03327786188099,
+      "maxPer120HzSpeedChange": 0.6568555651278984
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 5.975000000000087,
+      "maxApproachCruiseRatio": 1.2330631739291085,
+      "maxPer120HzSpeedChange": 0.5025414730334887
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 7.5000000000001625,
+      "maxApproachCruiseRatio": 1.2700486341664117,
+      "maxPer120HzSpeedChange": 0.7742711406388025
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 7.925000000000184,
+      "maxApproachCruiseRatio": 1.3599410328590074,
+      "maxPer120HzSpeedChange": 0.5093162910588944
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 9.533333333333433,
+      "maxApproachCruiseRatio": 1.353082736942925,
+      "maxPer120HzSpeedChange": 0.5114083555577054
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 9.87500000000008,
+      "maxApproachCruiseRatio": 1.433566506498239,
+      "maxPer120HzSpeedChange": 0.5519588967422351
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 11.474999999999989,
+      "maxApproachCruiseRatio": 1.4296371727622996,
+      "maxPer120HzSpeedChange": 0.5487645932453233
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 13.766666666666525,
+      "maxApproachCruiseRatio": 1.4718921072292912,
+      "maxPer120HzSpeedChange": 0.571653593051451
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 15.374999999999767,
+      "maxApproachCruiseRatio": 1.4765846414542607,
+      "maxPer120HzSpeedChange": 0.5767659544972048
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 21.566666666666084,
+      "maxApproachCruiseRatio": 1.3653878628887375,
+      "maxPer120HzSpeedChange": 0.4683338716313301
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 23.166666666665993,
+      "maxApproachCruiseRatio": 1.3653876427624354,
+      "maxPer120HzSpeedChange": 0.46413937912802794
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 41.04166666666498,
+      "maxApproachCruiseRatio": 1.365387666542769,
+      "maxPer120HzSpeedChange": 0.4667862636051723
+    },
+    {
+      "id": "leclerc",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 42.64999999999822,
+      "maxApproachCruiseRatio": 1.365387863032603,
+      "maxPer120HzSpeedChange": 0.4679085476709588
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.2999999999999945,
+      "maxApproachCruiseRatio": 0.624100183046234,
+      "maxPer120HzSpeedChange": 0.5970815359583526
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 3.2583333333333244,
+      "maxApproachCruiseRatio": 0.46763493154859914,
+      "maxPer120HzSpeedChange": 0.7729767402230436
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.024999999999992,
+      "maxApproachCruiseRatio": 0.7957542671558554,
+      "maxPer120HzSpeedChange": 0.5585416666673382
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 4.383333333333341,
+      "maxApproachCruiseRatio": 0.6287922119221162,
+      "maxPer120HzSpeedChange": 0.7536313627622349
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 4.375000000000007,
+      "maxApproachCruiseRatio": 1.0801399101836817,
+      "maxPer120HzSpeedChange": 0.49947322413800066
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 5.625000000000069,
+      "maxApproachCruiseRatio": 0.9720086086525792,
+      "maxPer120HzSpeedChange": 0.7323048315652159
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 5.541666666666732,
+      "maxApproachCruiseRatio": 1.194081758452816,
+      "maxPer120HzSpeedChange": 0.558002490229228
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 7.033333333333473,
+      "maxApproachCruiseRatio": 1.2477816302619822,
+      "maxPer120HzSpeedChange": 0.8924246783317358
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 7.283333333333485,
+      "maxApproachCruiseRatio": 1.3381365310899425,
+      "maxPer120HzSpeedChange": 0.5729002643761305
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 8.900000000000135,
+      "maxApproachCruiseRatio": 1.3311293741341435,
+      "maxPer120HzSpeedChange": 0.574901496329403
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 9.025000000000128,
+      "maxApproachCruiseRatio": 1.4158673833723834,
+      "maxPer120HzSpeedChange": 0.6065628613646368
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 10.650000000000036,
+      "maxApproachCruiseRatio": 1.4114864940802891,
+      "maxPer120HzSpeedChange": 0.6025887687951581
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 12.516666666666596,
+      "maxApproachCruiseRatio": 1.479161762073926,
+      "maxPer120HzSpeedChange": 0.6641080383269582
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 14.133333333333171,
+      "maxApproachCruiseRatio": 1.4790921302459918,
+      "maxPer120HzSpeedChange": 0.6637281910616366
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 19.4916666666662,
+      "maxApproachCruiseRatio": 1.3597863880115553,
+      "maxPer120HzSpeedChange": 0.5333359231917711
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 21.11666666666611,
+      "maxApproachCruiseRatio": 1.3597860129623789,
+      "maxPer120HzSpeedChange": 0.5322796541986463
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 36.93333333333188,
+      "maxApproachCruiseRatio": 1.35978640085637,
+      "maxPer120HzSpeedChange": 0.5342066679259005
+    },
+    {
+      "id": "k2",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 38.549999999998455,
+      "maxApproachCruiseRatio": 1.359786369311921,
+      "maxPer120HzSpeedChange": 0.5321005395853717
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 1.991666666666662,
+      "maxApproachCruiseRatio": 0.4050453637778746,
+      "maxPer120HzSpeedChange": 0.8111350887040203
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 1.9416666666666622,
+      "maxApproachCruiseRatio": 0.39465746927289097,
+      "maxPer120HzSpeedChange": 0.8115315410682911
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.6333333333333266,
+      "maxApproachCruiseRatio": 0.513780207336998,
+      "maxPer120HzSpeedChange": 0.719900876099473
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.56666666666666,
+      "maxApproachCruiseRatio": 0.5084825063975302,
+      "maxPer120HzSpeedChange": 0.7511279252085501
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.8083333333333225,
+      "maxApproachCruiseRatio": 0.7073112122092174,
+      "maxPer120HzSpeedChange": 0.5818550882179352
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.716666666666656,
+      "maxApproachCruiseRatio": 0.6912894354026008,
+      "maxPer120HzSpeedChange": 0.6110792605369397
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.708333333333357,
+      "maxApproachCruiseRatio": 0.8750410980732798,
+      "maxPer120HzSpeedChange": 0.5903580981407686
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.6250000000000195,
+      "maxApproachCruiseRatio": 0.8577604134035177,
+      "maxPer120HzSpeedChange": 0.5904096916060553
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 5.833333333333413,
+      "maxApproachCruiseRatio": 1.0712504620820855,
+      "maxPer120HzSpeedChange": 0.6505427253068774
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.7500000000000755,
+      "maxApproachCruiseRatio": 1.0651655300290874,
+      "maxPer120HzSpeedChange": 0.6409199984977931
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 6.858333333333464,
+      "maxApproachCruiseRatio": 1.1781926278963075,
+      "maxPer120HzSpeedChange": 0.6898428320346284
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 6.78333333333346,
+      "maxApproachCruiseRatio": 1.1694266254905465,
+      "maxPer120HzSpeedChange": 0.6861923154701799
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 8.916666666666801,
+      "maxApproachCruiseRatio": 1.3338981578645521,
+      "maxPer120HzSpeedChange": 0.7143701867380514
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 8.841666666666805,
+      "maxApproachCruiseRatio": 1.3302302603770928,
+      "maxPer120HzSpeedChange": 0.7158697914792356
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 13.0249999999999,
+      "maxApproachCruiseRatio": 1.3272762685185264,
+      "maxPer120HzSpeedChange": 0.6857800783564016
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 12.949999999999905,
+      "maxApproachCruiseRatio": 1.327284564936796,
+      "maxPer120HzSpeedChange": 0.6829073508379224
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 23.29999999999932,
+      "maxApproachCruiseRatio": 1.327273358843267,
+      "maxPer120HzSpeedChange": 0.6840049371567147
+    },
+    {
+      "id": "tiger",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 23.224999999999323,
+      "maxApproachCruiseRatio": 1.3272805481237935,
+      "maxPer120HzSpeedChange": 0.6842145107657416
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.341666666666661,
+      "maxApproachCruiseRatio": 0.4883765319716857,
+      "maxPer120HzSpeedChange": 0.5572146679128309
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.291666666666661,
+      "maxApproachCruiseRatio": 0.47441405206913934,
+      "maxPer120HzSpeedChange": 0.5370441926311287
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 3.0999999999999917,
+      "maxApproachCruiseRatio": 0.6145584176465739,
+      "maxPer120HzSpeedChange": 0.5177757678396233
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 3.024999999999992,
+      "maxApproachCruiseRatio": 0.5994082094618591,
+      "maxPer120HzSpeedChange": 0.5120121900765184
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.483333333333346,
+      "maxApproachCruiseRatio": 0.8631405270680217,
+      "maxPer120HzSpeedChange": 0.4083919222568966
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 4.375000000000007,
+      "maxApproachCruiseRatio": 0.8412908798759174,
+      "maxPer120HzSpeedChange": 0.4061016265973194
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.5500000000000655,
+      "maxApproachCruiseRatio": 1.067847058435761,
+      "maxPer120HzSpeedChange": 0.43890113001907594
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 5.450000000000061,
+      "maxApproachCruiseRatio": 1.060060334874805,
+      "maxPer120HzSpeedChange": 0.4341486320390686
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 7.016666666666805,
+      "maxApproachCruiseRatio": 1.1703560448205341,
+      "maxPer120HzSpeedChange": 0.4960246889913833
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.9166666666668,
+      "maxApproachCruiseRatio": 1.1648383813165364,
+      "maxPer120HzSpeedChange": 0.4908128951865365
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 8.47500000000016,
+      "maxApproachCruiseRatio": 1.2647702596584909,
+      "maxPer120HzSpeedChange": 0.5099922152203362
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 8.375000000000165,
+      "maxApproachCruiseRatio": 1.2605952791097295,
+      "maxPer120HzSpeedChange": 0.5075839832261408
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 11.383333333333328,
+      "maxApproachCruiseRatio": 1.3883538183089628,
+      "maxPer120HzSpeedChange": 0.5548875974409384
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 11.283333333333333,
+      "maxApproachCruiseRatio": 1.3851167069124042,
+      "maxPer120HzSpeedChange": 0.5523750461952659
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 17.208333333332998,
+      "maxApproachCruiseRatio": 1.332478138376281,
+      "maxPer120HzSpeedChange": 0.5058753532466653
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 17.108333333333004,
+      "maxApproachCruiseRatio": 1.332451225084829,
+      "maxPer120HzSpeedChange": 0.5058163122066617
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 31.774999999998837,
+      "maxApproachCruiseRatio": 1.3324415458958099,
+      "maxPer120HzSpeedChange": 0.505808254256408
+    },
+    {
+      "id": "rooivalk",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 31.674999999998843,
+      "maxApproachCruiseRatio": 1.3323935964491258,
+      "maxPer120HzSpeedChange": 0.5059067132970085
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.4416666666666607,
+      "maxApproachCruiseRatio": 0.4808799393659962,
+      "maxPer120HzSpeedChange": 0.4809696672415953
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.3749999999999942,
+      "maxApproachCruiseRatio": 0.47178765753485685,
+      "maxPer120HzSpeedChange": 0.49372223799821313
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 3.224999999999991,
+      "maxApproachCruiseRatio": 0.6080484643873798,
+      "maxPer120HzSpeedChange": 0.4750307813904442
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 3.141666666666658,
+      "maxApproachCruiseRatio": 0.5995011958513153,
+      "maxPer120HzSpeedChange": 0.48174448278388127
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.666666666666688,
+      "maxApproachCruiseRatio": 0.8591479254794125,
+      "maxPer120HzSpeedChange": 0.3730137365869268
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 4.550000000000016,
+      "maxApproachCruiseRatio": 0.8383975458169193,
+      "maxPer120HzSpeedChange": 0.371555883880319
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.775000000000077,
+      "maxApproachCruiseRatio": 1.0665772376813203,
+      "maxPer120HzSpeedChange": 0.40202362832587824
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 5.666666666666738,
+      "maxApproachCruiseRatio": 1.0581473962508536,
+      "maxPer120HzSpeedChange": 0.39854316069295237
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 7.300000000000153,
+      "maxApproachCruiseRatio": 1.168157177179582,
+      "maxPer120HzSpeedChange": 0.4539318871798059
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 7.191666666666814,
+      "maxApproachCruiseRatio": 1.1627894796731308,
+      "maxPer120HzSpeedChange": 0.45004261282656444
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 8.816666666666807,
+      "maxApproachCruiseRatio": 1.2582407627347825,
+      "maxPer120HzSpeedChange": 0.4672142618073849
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 8.70833333333348,
+      "maxApproachCruiseRatio": 1.2538595457617978,
+      "maxPer120HzSpeedChange": 0.4698691649991815
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 11.849999999999968,
+      "maxApproachCruiseRatio": 1.3809907376249115,
+      "maxPer120HzSpeedChange": 0.508571414106882
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 11.74166666666664,
+      "maxApproachCruiseRatio": 1.3776890513923772,
+      "maxPer120HzSpeedChange": 0.5062241935274869
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 17.90833333333296,
+      "maxApproachCruiseRatio": 1.3289949552819798,
+      "maxPer120HzSpeedChange": 0.4660018255981413
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 17.79999999999963,
+      "maxApproachCruiseRatio": 1.3289459235423264,
+      "maxPer120HzSpeedChange": 0.4660158148089977
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 33.0583333333321,
+      "maxApproachCruiseRatio": 1.3289275378365621,
+      "maxPer120HzSpeedChange": 0.4660222979327955
+    },
+    {
+      "id": "havoc",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 32.949999999998774,
+      "maxApproachCruiseRatio": 1.3289130922236259,
+      "maxPer120HzSpeedChange": 0.4660359699300898
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.0499999999999954,
+      "maxApproachCruiseRatio": 0.4120889260980302,
+      "maxPer120HzSpeedChange": 0.7482079168096334
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 1.9999999999999953,
+      "maxApproachCruiseRatio": 0.40219349454003384,
+      "maxPer120HzSpeedChange": 0.7521277249804825
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7083333333333264,
+      "maxApproachCruiseRatio": 0.5281309817819759,
+      "maxPer120HzSpeedChange": 0.7030208333338805
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.64166666666666,
+      "maxApproachCruiseRatio": 0.5127575346106861,
+      "maxPer120HzSpeedChange": 0.686019809375864
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.9166666666666554,
+      "maxApproachCruiseRatio": 0.7193218469244862,
+      "maxPer120HzSpeedChange": 0.526975958858884
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.824999999999989,
+      "maxApproachCruiseRatio": 0.7020982712768448,
+      "maxPer120HzSpeedChange": 0.5220112324991533
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.850000000000031,
+      "maxApproachCruiseRatio": 0.8962920801628479,
+      "maxPer120HzSpeedChange": 0.5562784171934254
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.7583333333333595,
+      "maxApproachCruiseRatio": 0.8781831784450405,
+      "maxPer120HzSpeedChange": 0.5570228733108706
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.008333333333422,
+      "maxApproachCruiseRatio": 1.0824584327455056,
+      "maxPer120HzSpeedChange": 0.6111674739986483
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.933333333333418,
+      "maxApproachCruiseRatio": 1.0761245077838817,
+      "maxPer120HzSpeedChange": 0.6082471438116954
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.083333333333475,
+      "maxApproachCruiseRatio": 1.1912427310271139,
+      "maxPer120HzSpeedChange": 0.6528886687101476
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.008333333333471,
+      "maxApproachCruiseRatio": 1.1830846163293867,
+      "maxPer120HzSpeedChange": 0.6537982403460774
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.241666666666783,
+      "maxApproachCruiseRatio": 1.340458504363786,
+      "maxPer120HzSpeedChange": 0.6756747130702934
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.166666666666787,
+      "maxApproachCruiseRatio": 1.3370003740887795,
+      "maxPer120HzSpeedChange": 0.6767482999021013
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 13.558333333333204,
+      "maxApproachCruiseRatio": 1.3275181312528468,
+      "maxPer120HzSpeedChange": 0.6449391507885593
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 13.483333333333208,
+      "maxApproachCruiseRatio": 1.327536988307637,
+      "maxPer120HzSpeedChange": 0.6465519482753734
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 24.34999999999926,
+      "maxApproachCruiseRatio": 1.3275216607782712,
+      "maxPer120HzSpeedChange": 0.6452763836750819
+    },
+    {
+      "id": "z10",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 24.274999999999263,
+      "maxApproachCruiseRatio": 1.3275402075088232,
+      "maxPer120HzSpeedChange": 0.6468933635733265
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 1.933333333333329,
+      "maxApproachCruiseRatio": 0.38207747182293816,
+      "maxPer120HzSpeedChange": 0.8355399399144403
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 1.883333333333329,
+      "maxApproachCruiseRatio": 0.37693071330342737,
+      "maxPer120HzSpeedChange": 0.8963440548896529
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.558333333333327,
+      "maxApproachCruiseRatio": 0.48802873122027707,
+      "maxPer120HzSpeedChange": 0.7691873705175567
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.4916666666666605,
+      "maxApproachCruiseRatio": 0.48031158334597845,
+      "maxPer120HzSpeedChange": 0.8029465556353443
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.708333333333323,
+      "maxApproachCruiseRatio": 0.6683619117021391,
+      "maxPer120HzSpeedChange": 0.6346461495638778
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.6166666666666565,
+      "maxApproachCruiseRatio": 0.6537666054636574,
+      "maxPer120HzSpeedChange": 0.6629784807500982
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.583333333333351,
+      "maxApproachCruiseRatio": 0.8249638019127286,
+      "maxPer120HzSpeedChange": 0.619119661298555
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.500000000000013,
+      "maxApproachCruiseRatio": 0.8069661509689842,
+      "maxPer120HzSpeedChange": 0.6175225749689162
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 5.666666666666738,
+      "maxApproachCruiseRatio": 1.0335968828571045,
+      "maxPer120HzSpeedChange": 0.6721793259157494
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.591666666666734,
+      "maxApproachCruiseRatio": 1.020519231737812,
+      "maxPer120HzSpeedChange": 0.6649833546021
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 6.625000000000119,
+      "maxApproachCruiseRatio": 1.1427446253774725,
+      "maxPer120HzSpeedChange": 0.7171512500826793
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 6.558333333333449,
+      "maxApproachCruiseRatio": 1.1334748472097975,
+      "maxPer120HzSpeedChange": 0.7168719617538954
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 8.525000000000157,
+      "maxApproachCruiseRatio": 1.3126408844565751,
+      "maxPer120HzSpeedChange": 0.7478122071097459
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 8.458333333333494,
+      "maxApproachCruiseRatio": 1.3083184777517805,
+      "maxPer120HzSpeedChange": 0.7480202012948212
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 12.32499999999994,
+      "maxApproachCruiseRatio": 1.3221374100019119,
+      "maxPer120HzSpeedChange": 0.7177924544066627
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 12.258333333333278,
+      "maxApproachCruiseRatio": 1.3229531360946543,
+      "maxPer120HzSpeedChange": 0.7151513727603742
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 21.81666666666607,
+      "maxApproachCruiseRatio": 1.3221404037373263,
+      "maxPer120HzSpeedChange": 0.7178302199281461
+    },
+    {
+      "id": "prachand",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 21.749999999999407,
+      "maxApproachCruiseRatio": 1.3221397705839553,
+      "maxPer120HzSpeedChange": 0.7186628274939721
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.1333333333333284,
+      "maxApproachCruiseRatio": 0.42931143390033455,
+      "maxPer120HzSpeedChange": 0.6773658008273742
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0833333333333286,
+      "maxApproachCruiseRatio": 0.4187326004781855,
+      "maxPer120HzSpeedChange": 0.6815915400278527
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.8249999999999926,
+      "maxApproachCruiseRatio": 0.5441407945547017,
+      "maxPer120HzSpeedChange": 0.6208085508421846
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.749999999999993,
+      "maxApproachCruiseRatio": 0.5366317693643374,
+      "maxPer120HzSpeedChange": 0.6347563382843191
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.083333333333326,
+      "maxApproachCruiseRatio": 0.7539880829770684,
+      "maxPer120HzSpeedChange": 0.486997306769581
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.983333333333322,
+      "maxApproachCruiseRatio": 0.7324778533156895,
+      "maxPer120HzSpeedChange": 0.4831044892648606
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.058333333333374,
+      "maxApproachCruiseRatio": 0.9394544793574511,
+      "maxPer120HzSpeedChange": 0.5156926450990795
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.9583333333333695,
+      "maxApproachCruiseRatio": 0.9199895365181909,
+      "maxPer120HzSpeedChange": 0.5139679717217405
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.275000000000102,
+      "maxApproachCruiseRatio": 1.1054493522458841,
+      "maxPer120HzSpeedChange": 0.5744172179379348
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.191666666666764,
+      "maxApproachCruiseRatio": 1.0991574614867083,
+      "maxPer120HzSpeedChange": 0.5699416018524062
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.45000000000016,
+      "maxApproachCruiseRatio": 1.206364273877849,
+      "maxPer120HzSpeedChange": 0.6083310498070205
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.366666666666823,
+      "maxApproachCruiseRatio": 1.198426737628715,
+      "maxPer120HzSpeedChange": 0.6074264647895689
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.791666666666751,
+      "maxApproachCruiseRatio": 1.3436090335281747,
+      "maxPer120HzSpeedChange": 0.631255300495468
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.708333333333423,
+      "maxApproachCruiseRatio": 1.3401608823957645,
+      "maxPer120HzSpeedChange": 0.6305973737289605
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 14.474999999999818,
+      "maxApproachCruiseRatio": 1.327718839844536,
+      "maxPer120HzSpeedChange": 0.600844091604813
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 14.399999999999823,
+      "maxApproachCruiseRatio": 1.327721256985157,
+      "maxPer120HzSpeedChange": 0.600538154512833
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 26.199999999999154,
+      "maxApproachCruiseRatio": 1.327733372147577,
+      "maxPer120HzSpeedChange": 0.5990030161774484
+    },
+    {
+      "id": "aw249",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 26.116666666665825,
+      "maxApproachCruiseRatio": 1.327735737484943,
+      "maxPer120HzSpeedChange": 0.5987029347124917
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.208333333333328,
+      "maxApproachCruiseRatio": 0.4632593565447035,
+      "maxPer120HzSpeedChange": 0.6221016136271373
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.1583333333333283,
+      "maxApproachCruiseRatio": 0.4512791569313789,
+      "maxPer120HzSpeedChange": 0.6191242964166577
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.916666666666659,
+      "maxApproachCruiseRatio": 0.5889245448099082,
+      "maxPer120HzSpeedChange": 0.5851388888891051
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.8499999999999925,
+      "maxApproachCruiseRatio": 0.5771064396491283,
+      "maxPer120HzSpeedChange": 0.5858077559287267
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.225,
+      "maxApproachCruiseRatio": 0.8176305517659221,
+      "maxPer120HzSpeedChange": 0.4612015757697918
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 4.116666666666661,
+      "maxApproachCruiseRatio": 0.7978159207741011,
+      "maxPer120HzSpeedChange": 0.4563290252394836
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.225000000000049,
+      "maxApproachCruiseRatio": 1.0259285430427494,
+      "maxPer120HzSpeedChange": 0.49172667228276623
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 5.125000000000044,
+      "maxApproachCruiseRatio": 1.0055434182523226,
+      "maxPer120HzSpeedChange": 0.4869978911733597
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.550000000000115,
+      "maxApproachCruiseRatio": 1.1462672658483668,
+      "maxPer120HzSpeedChange": 0.5538837286508169
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.458333333333444,
+      "maxApproachCruiseRatio": 1.1403328557366283,
+      "maxPer120HzSpeedChange": 0.5468546314182277
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.85000000000018,
+      "maxApproachCruiseRatio": 1.2423156100898585,
+      "maxPer120HzSpeedChange": 0.5827381357585182
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.758333333333509,
+      "maxApproachCruiseRatio": 1.2361110636068233,
+      "maxPer120HzSpeedChange": 0.5830411309034389
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 10.45833333333338,
+      "maxApproachCruiseRatio": 1.3643667108850501,
+      "maxPer120HzSpeedChange": 0.6008178530146324
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 10.366666666666719,
+      "maxApproachCruiseRatio": 1.3609419095730275,
+      "maxPer120HzSpeedChange": 0.5978758474975621
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 15.67499999999975,
+      "maxApproachCruiseRatio": 1.3325876129934129,
+      "maxPer120HzSpeedChange": 0.5678996838560124
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 15.583333333333089,
+      "maxApproachCruiseRatio": 1.3326160082404228,
+      "maxPer120HzSpeedChange": 0.5684514002859942
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 28.716666666665677,
+      "maxApproachCruiseRatio": 1.3325382616709722,
+      "maxPer120HzSpeedChange": 0.5671957343292888
+    },
+    {
+      "id": "ka52",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 28.624999999999016,
+      "maxApproachCruiseRatio": 1.332548054398775,
+      "maxPer120HzSpeedChange": 0.5671888277720427
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 1.8333333333333293,
+      "maxApproachCruiseRatio": 0.3243839552921912,
+      "maxPer120HzSpeedChange": 0.9967339149591226
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 1.7833333333333294,
+      "maxApproachCruiseRatio": 0.3150910731736871,
+      "maxPer120HzSpeedChange": 0.9627271372960422
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.4333333333333274,
+      "maxApproachCruiseRatio": 0.41034895679847183,
+      "maxPer120HzSpeedChange": 0.8651679841372584
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.366666666666661,
+      "maxApproachCruiseRatio": 0.40264634826565715,
+      "maxPer120HzSpeedChange": 0.8860931514402637
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.516666666666657,
+      "maxApproachCruiseRatio": 0.5619059358180352,
+      "maxPer120HzSpeedChange": 0.8133514023074895
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.433333333333324,
+      "maxApproachCruiseRatio": 0.5467532790722875,
+      "maxPer120HzSpeedChange": 0.8034212149590303
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.35833333333334,
+      "maxApproachCruiseRatio": 0.681105005416614,
+      "maxPer120HzSpeedChange": 0.6607035212414303
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.275000000000002,
+      "maxApproachCruiseRatio": 0.6701796825026975,
+      "maxPer120HzSpeedChange": 0.6625449845364528
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 5.383333333333391,
+      "maxApproachCruiseRatio": 0.8532771002167672,
+      "maxPer120HzSpeedChange": 0.7068262658913227
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.316666666666721,
+      "maxApproachCruiseRatio": 0.8410147904232779,
+      "maxPer120HzSpeedChange": 0.7072628305786566
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 6.2500000000001,
+      "maxApproachCruiseRatio": 1.0042975520872348,
+      "maxPer120HzSpeedChange": 0.757679535281568
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 6.191666666666764,
+      "maxApproachCruiseRatio": 0.9942514725913052,
+      "maxPer120HzSpeedChange": 0.7514591248309443
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 7.8000000000001775,
+      "maxApproachCruiseRatio": 1.1876662273997523,
+      "maxPer120HzSpeedChange": 0.8145748109791384
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 7.741666666666841,
+      "maxApproachCruiseRatio": 1.1823155688930642,
+      "maxPer120HzSpeedChange": 0.8052049370826353
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 10.858333333333357,
+      "maxApproachCruiseRatio": 1.2734941540612008,
+      "maxPer120HzSpeedChange": 0.8041786350167968
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 10.80833333333336,
+      "maxApproachCruiseRatio": 1.2734924321576189,
+      "maxPer120HzSpeedChange": 0.8015948692445818
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 18.516666666666257,
+      "maxApproachCruiseRatio": 1.2734126833874495,
+      "maxPer120HzSpeedChange": 0.7979404489014996
+    },
+    {
+      "id": "peregrine",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 18.458333333332927,
+      "maxApproachCruiseRatio": 1.273523810406116,
+      "maxPer120HzSpeedChange": 0.806528665470978
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.3699813683901018,
+      "maxPer120HzSpeedChange": 0.6931043676829063
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.3625363187816327,
+      "maxPer120HzSpeedChange": 0.6996565152289236
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.47229173884051884,
+      "maxPer120HzSpeedChange": 0.6556748702439563
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.724999999999993,
+      "maxApproachCruiseRatio": 0.4590164116651185,
+      "maxPer120HzSpeedChange": 0.6429650592866665
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.041666666666657,
+      "maxApproachCruiseRatio": 0.6439896361358306,
+      "maxPer120HzSpeedChange": 0.4814632028092092
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.9416666666666553,
+      "maxApproachCruiseRatio": 0.6284021468761662,
+      "maxPer120HzSpeedChange": 0.4785399738534579
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.000000000000038,
+      "maxApproachCruiseRatio": 0.7990832794501781,
+      "maxPer120HzSpeedChange": 0.5076575025850616
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.908333333333367,
+      "maxApproachCruiseRatio": 0.7846612417530746,
+      "maxPer120HzSpeedChange": 0.5058090054899367
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.175000000000097,
+      "maxApproachCruiseRatio": 1.009133865240092,
+      "maxPer120HzSpeedChange": 0.5507280382585122
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.100000000000093,
+      "maxApproachCruiseRatio": 0.9963406870986322,
+      "maxPer120HzSpeedChange": 0.5450410540015582
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.208333333333481,
+      "maxApproachCruiseRatio": 1.1046818896772947,
+      "maxPer120HzSpeedChange": 0.5993815997317142
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.141666666666811,
+      "maxApproachCruiseRatio": 1.100031537782613,
+      "maxPer120HzSpeedChange": 0.5988983781298884
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.241666666666783,
+      "maxApproachCruiseRatio": 1.2815785862734494,
+      "maxPer120HzSpeedChange": 0.6285115148602927
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.166666666666787,
+      "maxApproachCruiseRatio": 1.277230040194059,
+      "maxPer120HzSpeedChange": 0.6248672992387583
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 13.291666666666552,
+      "maxApproachCruiseRatio": 1.3052913532587318,
+      "maxPer120HzSpeedChange": 0.6078080621045956
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 13.22499999999989,
+      "maxApproachCruiseRatio": 1.3052912323551764,
+      "maxPer120HzSpeedChange": 0.6118766806866915
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 23.42499999999931,
+      "maxApproachCruiseRatio": 1.3052912842076203,
+      "maxPer120HzSpeedChange": 0.6060528590569447
+    },
+    {
+      "id": "archangel",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 23.35833333333265,
+      "maxApproachCruiseRatio": 1.3052909900464305,
+      "maxPer120HzSpeedChange": 0.611031823536905
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.7916666666666594,
+      "maxApproachCruiseRatio": 0.7387384292703985,
+      "maxPer120HzSpeedChange": 0.387310786428543
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.325000000000005,
+      "maxApproachCruiseRatio": 0.5638150840176195,
+      "maxPer120HzSpeedChange": 0.5350528144293776
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.658333333333323,
+      "maxApproachCruiseRatio": 0.9356240020350555,
+      "maxPer120HzSpeedChange": 0.3301508731195213
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.675000000000072,
+      "maxApproachCruiseRatio": 0.7731830136143287,
+      "maxPer120HzSpeedChange": 0.5228154594135503
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.383333333333391,
+      "maxApproachCruiseRatio": 1.1753022867565903,
+      "maxPer120HzSpeedChange": 0.3728146820344591
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 6.858333333333464,
+      "maxApproachCruiseRatio": 1.224399020803304,
+      "maxPer120HzSpeedChange": 0.6334989655294976
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 7.05000000000014,
+      "maxApproachCruiseRatio": 1.2773109695041285,
+      "maxPer120HzSpeedChange": 0.40638205260847826
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.508333333333491,
+      "maxApproachCruiseRatio": 1.268358222888196,
+      "maxPer120HzSpeedChange": 0.43171146388431225
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 9.550000000000098,
+      "maxApproachCruiseRatio": 1.3861015878720764,
+      "maxPer120HzSpeedChange": 0.4099333437625319
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 11.016666666666682,
+      "maxApproachCruiseRatio": 1.3798362627967435,
+      "maxPer120HzSpeedChange": 0.407442297957914
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 12.049999999999956,
+      "maxApproachCruiseRatio": 1.4389489044009451,
+      "maxPer120HzSpeedChange": 0.4387443025916582
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 13.51666666666654,
+      "maxApproachCruiseRatio": 1.4367675452907633,
+      "maxPer120HzSpeedChange": 0.4379709125032605
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 17.049999999999674,
+      "maxApproachCruiseRatio": 1.4281746313226904,
+      "maxPer120HzSpeedChange": 0.3924133664395413
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 18.516666666666257,
+      "maxApproachCruiseRatio": 1.4326386811198972,
+      "maxPer120HzSpeedChange": 0.3962017306184862
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 27.049999999999105,
+      "maxApproachCruiseRatio": 1.3740491984663095,
+      "maxPer120HzSpeedChange": 0.372757607829044
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 28.51666666666569,
+      "maxApproachCruiseRatio": 1.3740490518857769,
+      "maxPer120HzSpeedChange": 0.37074353709613206
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 52.04999999999769,
+      "maxApproachCruiseRatio": 1.3740491984663095,
+      "maxPer120HzSpeedChange": 0.37275760780175915
+    },
+    {
+      "id": "leopard2sg",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 53.51666666666427,
+      "maxApproachCruiseRatio": 1.3740490518866864,
+      "maxPer120HzSpeedChange": 0.37074353709613206
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.391666666666661,
+      "maxApproachCruiseRatio": 0.6776164992023369,
+      "maxPer120HzSpeedChange": 0.5577553355783493
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 3.3499999999999908,
+      "maxApproachCruiseRatio": 0.5121068914329742,
+      "maxPer120HzSpeedChange": 0.7291837256707367
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.141666666666658,
+      "maxApproachCruiseRatio": 0.8605925864505801,
+      "maxPer120HzSpeedChange": 0.5177757678396233
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 4.475000000000012,
+      "maxApproachCruiseRatio": 0.6900407575095229,
+      "maxPer120HzSpeedChange": 0.703700347955305
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 4.566666666666683,
+      "maxApproachCruiseRatio": 1.1231624958085165,
+      "maxPer120HzSpeedChange": 0.48183676583335
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 5.841666666666747,
+      "maxApproachCruiseRatio": 1.0718540138144768,
+      "maxPer120HzSpeedChange": 0.7664474473347127
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 5.866666666666748,
+      "maxApproachCruiseRatio": 1.2464381956635715,
+      "maxPer120HzSpeedChange": 0.5326807510073195
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 7.300000000000153,
+      "maxApproachCruiseRatio": 1.2731510213048993,
+      "maxPer120HzSpeedChange": 0.7968749719805146
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 7.816666666666845,
+      "maxApproachCruiseRatio": 1.3666092564225047,
+      "maxPer120HzSpeedChange": 0.544917686752342
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 9.316666666666778,
+      "maxApproachCruiseRatio": 1.3597867461717155,
+      "maxPer120HzSpeedChange": 0.5385442002875607
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 9.75833333333342,
+      "maxApproachCruiseRatio": 1.4375253723177261,
+      "maxPer120HzSpeedChange": 0.5850978406397189
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 11.266666666666667,
+      "maxApproachCruiseRatio": 1.4339912645502775,
+      "maxPer120HzSpeedChange": 0.5822069925625328
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 13.658333333333198,
+      "maxApproachCruiseRatio": 1.4759351796300353,
+      "maxPer120HzSpeedChange": 0.5984710697021001
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 15.158333333333113,
+      "maxApproachCruiseRatio": 1.4807096353344558,
+      "maxPer120HzSpeedChange": 0.6034503199225583
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 21.449999999999424,
+      "maxApproachCruiseRatio": 1.3686350493857649,
+      "maxPer120HzSpeedChange": 0.4920094719454937
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 22.94999999999934,
+      "maxApproachCruiseRatio": 1.3686353735318026,
+      "maxPer120HzSpeedChange": 0.4974433590632543
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 40.93333333333165,
+      "maxApproachCruiseRatio": 1.3686353657924752,
+      "maxPer120HzSpeedChange": 0.49624456183664734
+    },
+    {
+      "id": "hunter",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 42.43333333333157,
+      "maxApproachCruiseRatio": 1.3686351845219131,
+      "maxPer120HzSpeedChange": 0.48993154712661635
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.891666666666659,
+      "maxApproachCruiseRatio": 0.7288894124515856,
+      "maxPer120HzSpeedChange": 0.35906249999982265
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.55833333333335,
+      "maxApproachCruiseRatio": 0.5594256863394055,
+      "maxPer120HzSpeedChange": 0.4850727104297903
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.799999999999989,
+      "maxApproachCruiseRatio": 0.9291642978146993,
+      "maxPer120HzSpeedChange": 0.29163044203357913
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 5.966666666666753,
+      "maxApproachCruiseRatio": 0.7680440520148726,
+      "maxPer120HzSpeedChange": 0.4839702047956962
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.5833333333334005,
+      "maxApproachCruiseRatio": 1.1722285009060167,
+      "maxPer120HzSpeedChange": 0.3435962945843585
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 7.166666666666813,
+      "maxApproachCruiseRatio": 1.2184074736843944,
+      "maxPer120HzSpeedChange": 0.5895518542985201
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 7.308333333333486,
+      "maxApproachCruiseRatio": 1.2746319491326756,
+      "maxPer120HzSpeedChange": 0.3718735702750564
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 8.833333333333472,
+      "maxApproachCruiseRatio": 1.2656281900693354,
+      "maxPer120HzSpeedChange": 0.40683250629626855
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 9.891666666666746,
+      "maxApproachCruiseRatio": 1.3856166589877814,
+      "maxPer120HzSpeedChange": 0.382433207394115
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 11.424999999999992,
+      "maxApproachCruiseRatio": 1.379312029324912,
+      "maxPer120HzSpeedChange": 0.3789507472583864
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 12.474999999999932,
+      "maxApproachCruiseRatio": 1.438263161216841,
+      "maxPer120HzSpeedChange": 0.4089366800189964
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 14.016666666666511,
+      "maxApproachCruiseRatio": 1.4364301499767862,
+      "maxPer120HzSpeedChange": 0.4080230526960804
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 17.64999999999964,
+      "maxApproachCruiseRatio": 1.420180300133952,
+      "maxPer120HzSpeedChange": 0.36150432259546506
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 19.19166666666622,
+      "maxApproachCruiseRatio": 1.4245653483218466,
+      "maxPer120HzSpeedChange": 0.3646183447790463
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 27.99166666666572,
+      "maxApproachCruiseRatio": 1.3730148289833182,
+      "maxPer120HzSpeedChange": 0.3422773543479707
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 29.533333333332298,
+      "maxApproachCruiseRatio": 1.3730149337773363,
+      "maxPer120HzSpeedChange": 0.3431647924662684
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 53.85833333333092,
+      "maxApproachCruiseRatio": 1.3730148864080296,
+      "maxPer120HzSpeedChange": 0.3450017461364041
+    },
+    {
+      "id": "leopard2a8",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 55.391666666664165,
+      "maxApproachCruiseRatio": 1.37301489734831,
+      "maxPer120HzSpeedChange": 0.3427631765771366
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.3583333333333276,
+      "maxApproachCruiseRatio": 0.6465018679174427,
+      "maxPer120HzSpeedChange": 0.5578828416565784
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 3.4249999999999905,
+      "maxApproachCruiseRatio": 0.48435831275252506,
+      "maxPer120HzSpeedChange": 0.7427360169552344
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 100,
+      "bend": false,
+      "time": 3.108333333333325,
+      "maxApproachCruiseRatio": 0.8247323106526968,
+      "maxPer120HzSpeedChange": 0.528581387337681
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 100,
+      "bend": true,
+      "time": 4.575000000000017,
+      "maxApproachCruiseRatio": 0.6562527135270102,
+      "maxPer120HzSpeedChange": 0.7189977754489973
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 4.49166666666668,
+      "maxApproachCruiseRatio": 1.1003058239821972,
+      "maxPer120HzSpeedChange": 0.4878274550435435
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 5.766666666666743,
+      "maxApproachCruiseRatio": 1.0191241441256378,
+      "maxPer120HzSpeedChange": 0.6979896691996146
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 300,
+      "bend": false,
+      "time": 5.725000000000074,
+      "maxApproachCruiseRatio": 1.223920861961679,
+      "maxPer120HzSpeedChange": 0.5382802076360349
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 300,
+      "bend": true,
+      "time": 7.208333333333481,
+      "maxApproachCruiseRatio": 1.2614550546305106,
+      "maxPer120HzSpeedChange": 0.8380049016011526
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 7.5833333333335,
+      "maxApproachCruiseRatio": 1.3546461046512883,
+      "maxPer120HzSpeedChange": 0.547694469603357
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 9.158333333333454,
+      "maxApproachCruiseRatio": 1.347755824151254,
+      "maxPer120HzSpeedChange": 0.5471069106397408
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 600,
+      "bend": false,
+      "time": 9.433333333333438,
+      "maxApproachCruiseRatio": 1.4294095689407456,
+      "maxPer120HzSpeedChange": 0.5913536090247362
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 600,
+      "bend": true,
+      "time": 11.008333333333349,
+      "maxApproachCruiseRatio": 1.4254016306808301,
+      "maxPer120HzSpeedChange": 0.5876703055423604
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 13.133333333333228,
+      "maxApproachCruiseRatio": 1.4811754036793867,
+      "maxPer120HzSpeedChange": 0.6299142392617796
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 14.708333333333139,
+      "maxApproachCruiseRatio": 1.4830369494964342,
+      "maxPer120HzSpeedChange": 0.6333223526462461
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 20.541666666666142,
+      "maxApproachCruiseRatio": 1.3651544716103,
+      "maxPer120HzSpeedChange": 0.5058320410716988
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 22.116666666666053,
+      "maxApproachCruiseRatio": 1.365154256606426,
+      "maxPer120HzSpeedChange": 0.5022915566041775
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 3000,
+      "bend": false,
+      "time": 39.05833333333176,
+      "maxApproachCruiseRatio": 1.3651543053189623,
+      "maxPer120HzSpeedChange": 0.5028409855003702
+    },
+    {
+      "id": "leclercs2",
+      "kind": "tank",
+      "L": 3000,
+      "bend": true,
+      "time": 40.641666666665,
+      "maxApproachCruiseRatio": 1.3651541468795956,
+      "maxPer120HzSpeedChange": 0.5013970077015983
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.0749999999999953,
+      "maxApproachCruiseRatio": 0.41233524556339307,
+      "maxPer120HzSpeedChange": 0.7232752906008955
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.016666666666662,
+      "maxApproachCruiseRatio": 0.40324434007424687,
+      "maxPer120HzSpeedChange": 0.7243228553750214
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.7416666666666596,
+      "maxApproachCruiseRatio": 0.5251413184373985,
+      "maxPer120HzSpeedChange": 0.6644968755159653
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.66666666666666,
+      "maxApproachCruiseRatio": 0.5167157073143774,
+      "maxPer120HzSpeedChange": 0.6886449159097197
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.958333333333322,
+      "maxApproachCruiseRatio": 0.7264031251013728,
+      "maxPer120HzSpeedChange": 0.5369895892027898
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.8666666666666556,
+      "maxApproachCruiseRatio": 0.7066327580965732,
+      "maxPer120HzSpeedChange": 0.5141934472703724
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.900000000000033,
+      "maxApproachCruiseRatio": 0.8990688809882842,
+      "maxPer120HzSpeedChange": 0.5475474939544256
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.808333333333362,
+      "maxApproachCruiseRatio": 0.8809234991678457,
+      "maxPer120HzSpeedChange": 0.5442932078858576
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.066666666666758,
+      "maxApproachCruiseRatio": 1.0847306722791015,
+      "maxPer120HzSpeedChange": 0.5999220746844003
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.991666666666754,
+      "maxApproachCruiseRatio": 1.078375487346183,
+      "maxPer120HzSpeedChange": 0.5980173213629314
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 7.166666666666813,
+      "maxApproachCruiseRatio": 1.1968842673621005,
+      "maxPer120HzSpeedChange": 0.6389184195904818
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.083333333333475,
+      "maxApproachCruiseRatio": 1.1890151319825448,
+      "maxPer120HzSpeedChange": 0.6324808186400332
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 9.35000000000011,
+      "maxApproachCruiseRatio": 1.344385012464981,
+      "maxPer120HzSpeedChange": 0.657442696756334
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 9.275000000000114,
+      "maxApproachCruiseRatio": 1.3410152962559265,
+      "maxPer120HzSpeedChange": 0.6575014264217316
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 13.733333333333194,
+      "maxApproachCruiseRatio": 1.32772844340418,
+      "maxPer120HzSpeedChange": 0.6314380650019302
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 13.658333333333198,
+      "maxApproachCruiseRatio": 1.3277133318206324,
+      "maxPer120HzSpeedChange": 0.6314380970889033
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 24.683333333332573,
+      "maxApproachCruiseRatio": 1.327721449904286,
+      "maxPer120HzSpeedChange": 0.6314381688207504
+    },
+    {
+      "id": "tigeruht",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 24.608333333332578,
+      "maxApproachCruiseRatio": 1.327707566039205,
+      "maxPer120HzSpeedChange": 0.6314378831484646
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.291666666666661,
+      "maxApproachCruiseRatio": 0.4308352725209832,
+      "maxPer120HzSpeedChange": 0.5710990280576311
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.233333333333328,
+      "maxApproachCruiseRatio": 0.42192410998435953,
+      "maxPer120HzSpeedChange": 0.5834465093158769
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 3.024999999999992,
+      "maxApproachCruiseRatio": 0.5463822207492243,
+      "maxPer120HzSpeedChange": 0.5449467979221367
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.949999999999992,
+      "maxApproachCruiseRatio": 0.535332767564904,
+      "maxPer120HzSpeedChange": 0.5452430555564547
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.375000000000007,
+      "maxApproachCruiseRatio": 0.7585085927386419,
+      "maxPer120HzSpeedChange": 0.4185079600495101
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 4.266666666666668,
+      "maxApproachCruiseRatio": 0.740058054129886,
+      "maxPer120HzSpeedChange": 0.41571691785406983
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 5.416666666666726,
+      "maxApproachCruiseRatio": 0.9507451061255752,
+      "maxPer120HzSpeedChange": 0.4460675114478363
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 5.316666666666721,
+      "maxApproachCruiseRatio": 0.9317313462357345,
+      "maxPer120HzSpeedChange": 0.44370932773745153
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.725000000000124,
+      "maxApproachCruiseRatio": 1.1113353282820237,
+      "maxPer120HzSpeedChange": 0.49497254243760835
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.6416666666667865,
+      "maxApproachCruiseRatio": 1.1049310438506375,
+      "maxPer120HzSpeedChange": 0.49235538519724287
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 8.000000000000187,
+      "maxApproachCruiseRatio": 1.2137925730604497,
+      "maxPer120HzSpeedChange": 0.5245371149067068
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 7.908333333333516,
+      "maxApproachCruiseRatio": 1.2065242313950244,
+      "maxPer120HzSpeedChange": 0.523129655671255
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 10.541666666666709,
+      "maxApproachCruiseRatio": 1.3474574249674995,
+      "maxPer120HzSpeedChange": 0.5465691117160532
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 10.450000000000047,
+      "maxApproachCruiseRatio": 1.3439997274645452,
+      "maxPer120HzSpeedChange": 0.5438387277536094
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 15.624999999999753,
+      "maxApproachCruiseRatio": 1.3233575523322465,
+      "maxPer120HzSpeedChange": 0.5192730479029706
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 15.533333333333092,
+      "maxApproachCruiseRatio": 1.323365772196759,
+      "maxPer120HzSpeedChange": 0.5192733082003542
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 28.3416666666657,
+      "maxApproachCruiseRatio": 1.32337711828876,
+      "maxPer120HzSpeedChange": 0.5192733174772002
+    },
+    {
+      "id": "nh90",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 28.249999999999037,
+      "maxApproachCruiseRatio": 1.3233894711333574,
+      "maxPer120HzSpeedChange": 0.5192730749149632
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 1.9166666666666623,
+      "maxApproachCruiseRatio": 0.40555791062238367,
+      "maxPer120HzSpeedChange": 0.856560986526631
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 1.8666666666666625,
+      "maxApproachCruiseRatio": 0.4000608110689691,
+      "maxPer120HzSpeedChange": 0.9189656447406946
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 100,
+      "bend": false,
+      "time": 2.533333333333327,
+      "maxApproachCruiseRatio": 0.5206502780096127,
+      "maxPer120HzSpeedChange": 0.7857160797212259
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 100,
+      "bend": true,
+      "time": 2.474999999999994,
+      "maxApproachCruiseRatio": 0.5084864625085638,
+      "maxPer120HzSpeedChange": 0.7870935952888658
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 3.6749999999999896,
+      "maxApproachCruiseRatio": 0.7122927225228314,
+      "maxPer120HzSpeedChange": 0.6603017462390426
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 3.5833333333333233,
+      "maxApproachCruiseRatio": 0.7003385739524814,
+      "maxPer120HzSpeedChange": 0.7388615286572531
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 300,
+      "bend": false,
+      "time": 4.541666666666682,
+      "maxApproachCruiseRatio": 0.8815892841673698,
+      "maxPer120HzSpeedChange": 0.6376266559391297
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 300,
+      "bend": true,
+      "time": 4.458333333333345,
+      "maxApproachCruiseRatio": 0.8622829916014747,
+      "maxPer120HzSpeedChange": 0.634220680008184
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 5.625000000000069,
+      "maxApproachCruiseRatio": 1.0731038218684024,
+      "maxPer120HzSpeedChange": 0.6968733730104759
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 5.5500000000000655,
+      "maxApproachCruiseRatio": 1.0668977562162707,
+      "maxPer120HzSpeedChange": 0.6920000102172708
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 600,
+      "bend": false,
+      "time": 6.616666666666785,
+      "maxApproachCruiseRatio": 1.203285206832692,
+      "maxPer120HzSpeedChange": 0.7289193687529405
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 600,
+      "bend": true,
+      "time": 6.550000000000115,
+      "maxApproachCruiseRatio": 1.1956650453773954,
+      "maxPer120HzSpeedChange": 0.7276157835349295
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 8.608333333333485,
+      "maxApproachCruiseRatio": 1.357359117063581,
+      "maxPer120HzSpeedChange": 0.7724294547233512
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 8.53333333333349,
+      "maxApproachCruiseRatio": 1.353745758034129,
+      "maxPer120HzSpeedChange": 0.7687578970990216
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 12.58333333333326,
+      "maxApproachCruiseRatio": 1.3371460576603422,
+      "maxPer120HzSpeedChange": 0.7392108074327552
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 12.508333333333264,
+      "maxApproachCruiseRatio": 1.3391206771132824,
+      "maxPer120HzSpeedChange": 0.7415277636118844
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 3000,
+      "bend": false,
+      "time": 22.51666666666603,
+      "maxApproachCruiseRatio": 1.3339605801076493,
+      "maxPer120HzSpeedChange": 0.735524282517872
+    },
+    {
+      "id": "gazelle",
+      "kind": "heli",
+      "L": 3000,
+      "bend": true,
+      "time": 22.441666666666034,
+      "maxApproachCruiseRatio": 1.3339662492362792,
+      "maxPer120HzSpeedChange": 0.7355246077531774
+    }
+  ]
+}

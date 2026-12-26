@@ -1,0 +1,59 @@
+                                                                                  
+#app #homeScreen .title-menu{width:min(42vw,500px);padding-right:0;overflow-x:hidden}
+#app #homeScreen .title-menu h1{position:relative;font:700 clamp(88px,8.8vw,132px)/.84 UIBody,Arial,sans-serif;letter-spacing:-.055em;color:#e6cf9a;margin:0 0 43px;text-shadow:0 2px 22px #090e1266}
+#app #homeScreen .title-menu h1::after{content:'';display:block;position:absolute;left:3px;bottom:-22px;width:78px;height:2px;background:#c6a86b99}
+#app #homeScreen .title-primary{width:min(330px,100%)}
+#app #continueLabel{display:block}
+                                                                                    
+#app #homeLoadout-tank .loadout-model img{width:100%;height:100%;top:50%;padding:6px;box-sizing:border-box}
+#app .campaign-mission.in-progress{border-color:#c6ad77;background:linear-gradient(105deg,#b49c6a24,#20292a)}
+#app .campaign-mission.in-progress .campaign-state{color:#e7cf96}
+                                                                                      
+#app #modal.pause-overlay{inset:0;padding:24px;background:#070e164d;backdrop-filter:none;align-items:center;justify-content:center;overflow:hidden}
+#app .pause-panel.pause-overlay-panel{width:min(680px,100%);max-width:680px;max-height:calc(100% - 12px);padding:25px 29px;background:#171e21f2;border:1px solid #8d8c6d70;border-top:2px solid #c3ac786b;box-shadow:0 18px 55px #02080d80;border-radius:2px;display:flex;flex-direction:column;overflow:hidden}
+#app .pause-overlay-panel .pause-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 0 17px;border-bottom:1px solid #717b6438;flex-shrink:0}
+#app .pause-heading .eyebrow{font:700 10px UIBody,Arial;letter-spacing:2px;color:#a6ad9a}
+#app .pause-heading h2{font:700 34px/1 UIDisplay,Arial;letter-spacing:1.5px;margin:7px 0 0;color:#e2d6b8}
+#app .pause-heading .close{width:34px;height:34px;padding:0;background:#263033;border:1px solid #777f654d;color:#d4d8ca;box-shadow:none;border-radius:1px;font:26px UIBody,Arial}
+#app .pause-overlay-panel .pause-content{width:100%;padding:19px 0 0;margin:0;min-height:0;max-height:none;overflow:auto}
+#app .pause-overlay-panel .pause-subtitle{font:700 21px/1.15 UIDisplay,Arial;letter-spacing:.5px;margin:0 0 16px}
+#app .pause-overlay-panel .pause-readout{padding:15px 0;gap:16px}
+#app .pause-overlay-panel .pause-readout b{font:700 26px UIDisplay,Arial}
+#app .pause-overlay-panel .pause-readout span{font-size:9px;letter-spacing:.6px;line-height:1.5}
+#app .pause-overlay-panel .pause-main{margin:19px 0 15px}
+#app .pause-overlay-panel .pause-main>.primary{font:700 21px UIDisplay,Arial;padding:13px 16px}
+#app .pause-overlay-panel .pause-main>div{gap:8px;margin-top:9px}
+#app .pause-overlay-panel .pause-main .secondary{font:700 17px UIDisplay,Arial;letter-spacing:.4px;padding:10px 6px}
+#app .pause-overlay-panel .pause-shortcuts{font-size:10px;gap:8px}
+#app .pause-overlay-panel .pause-restart{margin-top:19px;padding-top:16px;gap:12px}
+#app .pause-overlay-panel .pause-restart button{font-size:16px;padding:9px 13px}
+#app .pause-overlay-panel .pause-restart span{font-size:11px}
+#app .pause-overlay-panel .pause-bottom{margin-top:17px;padding-top:15px;gap:14px}
+#app .pause-overlay-panel .pause-bottom>span{font-size:11px}
+#app .pause-overlay-panel .pause-bottom .secondary{font-size:16px;padding:10px 13px;white-space:nowrap}
+#app .operation-confirm-panel.pause-overlay-panel{max-width:580px;overflow:auto}
+#app .operation-confirm-panel .panel-head h2{font-size:30px}
+#app .operation-confirm-panel p{font-size:14px}
+@media(max-width:800px){#app #homeScreen .title-menu h1{font-size:clamp(78px,12vw,88px)}#app .pause-panel.pause-overlay-panel{padding:23px}#app .pause-overlay-panel .pause-content{padding-top:17px}}
+@media(max-width:650px){#app #homeScreen .title-menu{width:auto;overflow:visible}#app #homeScreen .title-menu h1{font-size:clamp(70px,18vw,110px);margin-bottom:40px}#app #homeScreen .title-primary{width:100%}}
+@media(max-width:600px){#app #modal.pause-overlay{padding:16px}#app .pause-panel.pause-overlay-panel{padding:21px 19px}#app .pause-heading h2{font-size:31px}#app .pause-overlay-panel .pause-readout{grid-template-columns:repeat(2,1fr);gap:15px}#app .pause-overlay-panel .pause-main>div{grid-template-columns:repeat(2,1fr)}#app .pause-overlay-panel .pause-restart,#app .pause-overlay-panel .pause-bottom{align-items:flex-start;flex-direction:column;gap:12px}}
+
+                                                                       
+#app .nation-card>img{object-fit:contain}
+@media(min-width:1101px){#app .nation-card:last-child:nth-of-type(7){grid-column:2}}
+@media(max-width:1100px){#app .nation-card:last-child:nth-of-type(7){grid-column:1/-1;justify-self:center;width:calc((100% - 15px)/2);box-sizing:border-box}}
+
+                                                                    
+#app .home-survival-records{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:min(330px,100%);margin:11px 0 0;padding:12px 0 0 20px;box-sizing:border-box;border-top:1px solid #72796d30}
+#app .home-survival-records div{min-width:0}
+#app .home-survival-records dt{font:700 11px/1.4 UIBody,Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#aeb4a9}
+#app .home-survival-records dd{font:700 23px/1.25 UIDisplay,Arial,sans-serif;letter-spacing:.4px;color:#d7c7a4;margin:3px 0 0;font-variant-numeric:tabular-nums}
+#app .home-survival-records+.title-secondary{margin-top:16px;padding-top:12px}
+@media(min-width:651px) and (max-height:800px){#app #homeScreen .title-menu{max-height:calc(100% - 64px)}#app #homeScreen .title-menu h1{font-size:92px;margin-bottom:31px}#app .title-primary button{font-size:26px;min-height:42px;padding-block:7px}#app .title-secondary button{font-size:23px;min-height:37px;padding-block:6px}#app .title-footer{margin-top:13px}#app .home-survival-records{margin-top:8px;padding-top:9px}#app .home-survival-records dd{font-size:22px}}
+                                                                                     
+#app.in-operation #homeBtn{font:700 22px/1 UIBody,Arial,sans-serif;align-items:center;justify-content:center}
+#app .cmd-actions button strong,#app .cmd-actions button small{min-width:0;max-width:100%;white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}
+#app .cmd-actions button{height:auto;min-height:36px;align-content:center}
+#app .cmd-actions button .command-symbol{flex-shrink:0;align-self:center}
+@media(max-width:650px){#app .cmd-actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#app .cmd-actions button{min-height:34px;padding:5px 6px;flex-direction:row}#app .cmd-actions button strong{font-size:calc(13px * var(--ui-scale));line-height:1.15;text-align:center}}
+@media(min-width:801px) and (max-width:1100px){#app .tree-branches .branch-tab{padding-left:10px}#app .tree-branches .branch-index{display:none}}

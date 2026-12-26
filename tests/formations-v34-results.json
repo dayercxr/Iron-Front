@@ -1,0 +1,44 @@
+{
+  "version": "34.0.0",
+  "bundleSha256": "90b20efa40930c94166091b238ee339517b8f3b860b69bee1fe7aad632b462e5",
+  "passed": 8,
+  "results": [
+    {
+      "name": "strength thresholds select one, two or three figures identically at every quality",
+      "status": "passed",
+      "cases": 300
+    },
+    {
+      "name": "one/two-figure road poses and complete parking timelines remain exact to v33 on all 34 platforms",
+      "status": "passed",
+      "cases": 1020
+    },
+    {
+      "name": "three figures emerge in order, spread around bends and compress without changing the leader",
+      "status": "passed",
+      "cases": 544
+    },
+    {
+      "name": "third-figure center arrivals retain ordered snappy fades and never rotate or fade before docking",
+      "status": "passed",
+      "cases": 408
+    },
+    {
+      "name": "combat losses remove tail figures without repositioning survivors or restoring lost strength",
+      "status": "passed"
+    },
+    {
+      "name": "friendly delivery, captures, failed attacks and silo returns retain exact v33 gameplay results",
+      "status": "passed",
+      "cases": 10
+    },
+    {
+      "name": "three-figure departures and approaches survive independent Campaign/Survival slot reload",
+      "status": "passed"
+    },
+    {
+      "name": "changing quality never changes three-figure placement, timing, strength or leader physics",
+      "status": "passed"
+    }
+  ]
+}

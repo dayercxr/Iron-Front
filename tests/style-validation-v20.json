@@ -1,0 +1,12 @@
+{
+  "priorBundleSha256": "bd7659408e22da315b43dd26eddd935533d8dfabed9d7b82eb5e8fd25377263c",
+  "scriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": true,
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

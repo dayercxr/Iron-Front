@@ -1,0 +1,32 @@
+const BALANCE_VERSION=12;
+const FORT={tank:[15,23,32,44,58,75],heli:[10,15,21,29,39,51],missile:[3,4,5,6,8,10],rate:[1,1.18,1.40,1.65,1.90,2.20],defense:[1,1.12,1.27,1.44,1.64,1.87],blast:[1,1.22,1.48,1.80,2.18,2.62],cost:[35,55,85,125,175],names:['0','I','II','III','IV','V']};
+const FIELD_ECONOMY={start:60,base:.20,perBase:.035,relay:.12,capture:12,recovery:17,reinforceCost:18,strikeCost:40};
+for(const type of ['hq','armor','relay','fort'])Object.assign(TYPES[type],{cap:15,rate:type==='hq'?.22:type==='relay'?.18:type==='fort'?.17:.20});
+Object.assign(TYPES.air,{cap:10,rate:1/7});
+const compress=(v,f=.55)=>Number((1+(v-1)*f).toFixed(3));
+for(const v of Object.values(VEHICLES)){v.damage=compress(v.damage);v.armor=compress(v.armor,.48);v.capture=compress(v.capture,.42);v.range=Math.round(146+(v.range-146)*.72);v.range=Math.max(126,v.range)}
+for(const v of Object.values(MISSILE_MODELS)){v.damage=compress(v.damage,.55);v.speed=compress(v.speed,.65);v.penetration*=.8;v.radius=compress(v.radius,.75)}
+Object.assign(GUNS.cannon,{cost:45,damage:.45,reload:1.8,range:195});
+Object.assign(GUNS.flak,{cost:50,damage:.32,reload:.90,range:210});
+Object.assign(GUNS.battery,{cost:95,damage:.82,reload:2.65,range:235});
+Object.assign(GUNS.vulcan,{cost:80,damage:.25,reload:.80,range:205,burst:5});
+Object.assign(GUNS.coyote,{cost:115,damage:1.10,reload:3.40,range:272});
+Object.assign(GUNS.argus,{cost:145,damage:.95,reload:2.90,range:285});
+for(const [id,cost,damage,reload]of [['sentinel',75,1,1.8],['aegis',110,1.55,1.35],['helios',155,2,.95],['patriot',125,2.2,2.1],['searam',110,1,.85],['aegir',185,2.8,1.25]])Object.assign(DEFENSE_MODELS[id],{cost,damage,reload});
+for(const [level,id]of [[1,'sentinel'],[2,'aegis'],[3,'helios']])Object.assign(COUNTER_SYSTEMS[level],DEFENSE_MODELS[id]);
+for(const t of TECH){t.cr=Math.max(60,Math.round(t.cr*.72/5)*5);t.int=Math.max(1,Math.ceil(t.int*.80))}
+for(const row of ADVANCED_MODULES){const [id,,,,,scope,stat,old,op]=row;let value=old;
+ if(op==='mul')value=Number((1+(old-1)*.60).toFixed(2));
+ else if(stat==='capacity'||stat==='reserves'||stat==='salvage')value=scope==='missile'?1:2;
+ else if(stat==='range')value=Math.max(3,Math.round(old*.65));
+ else if(stat==='blast')value=Number((old*.75).toFixed(2));
+ row[7]=value;for(const m of MODULE_INDEX.get(scope+':'+stat)||[])if(m.id===id)m.value=value;
+ const t=TECH.find(t=>t.id===id),target=scope==='base'?'fortified bases':scope==='economy'?'field support':scope==='drone'?'autonomous VTOLs':scope==='heli'?'aircraft':scope==='tank'?'tanks':scope==='gun'?'base guns':scope==='counter'?'interception systems':scope==='laser'?'laser defenses':scope==='missile'?'missiles':'vehicles';
+ const label={armor:'protection',flightSpeed:'flight speed',reload:'reload time',turn:'aiming speed',accel:'acceleration',blast:'blast-protection factor',capacity:'capacity',reserves:'reinforcement units',salvage:'salvage supply',fortCost:'fortification cost',supply:'supply income',capture:'capture strength'}[stat]||stat;
+ t.desc=op==='mul'?`${value<1?'−':'+'}${Math.round(Math.abs(value-1)*100)}% ${label} for ${target}.`:`+${value} ${label} for ${target}.`;if(scope==='base'&&stat==='capacity')t.desc+=' Requires fortification I or higher.';
+}
+const descriptions={logistics:'+10% tank and aircraft production.',engineering:'Start with +10 field supply. Fortification costs 10% less.',network:'+15% passive field supply.',recovery:'First captures grant 17 supply instead of 12.',precision:'Air support deals 5 damage and suppresses weapons for 5 seconds.',reserves:'+2 starting units per starting field base. Reinforcements add 6 units.',salvage:'Destroying an enemy convoy recovers 3 supply.',signals:'Air support cooldown reduced by 15%; suppression lasts +2 seconds.',arsenal:'+3 capacity at fortified tank and aircraft bases; tier 0 remains 15 / 10.',rapidresponse:'Reinforcement cooldown reduced by 20%; start with +8 supply.',sabot:'+8% tank firepower and capture strength.',composite:'+8% tank protection.',hardkill:'+8% tank protection and +8 range.',hellfire:'+15% aircraft firepower and capture strength.',flares:'+10% aircraft protection.',shrouded:'+8% aircraft protection and +4% speed.',datalink:'+12 aircraft range and +15% aiming speed.',autoloader:'Tank reload reduced by 10%.',warhead1:'Basic missile payload increases from 3.2 to 3.8 units.',warhead2:'Basic missile payload gains another 0.8 damage.',terminal:'+0.6 basic missile damage, +8% flight speed and +10% missile production.',magazines:'+1 missile storage.',hardensilos:'+1 missile storage.',fabrication:'+20% missile stockpile production.',booster1:'+15% missile flight speed.',booster2:'A further +18% missile flight-speed increase.',blastcontrol:'+10 missile blast radius.',reactivedefense:'+8% garrison defense; gun work adds at most 1 unit without exceeding capacity.',emplacements:'Each fortification tier adds an additional 2% capture defense.',guncrew:'+10% gun damage and +20% gun aiming speed.',gunbarrels:'Base gun reload reduced by 12%.',sentry:'Weapon installation costs 10% less.',counterradar:'+10% interception range.',capacitors:'Interception reload reduced by 15%.',redundancy:'+12% interception damage and +25 range.',blastarmor:'+0.15 blast-protection factor.',avionics:'Aircraft bypass half the capture-defense bonus from fortification.'};
+for(const [id,desc]of Object.entries(descriptions)){const t=TECH.find(t=>t.id===id);if(t)t.desc=desc}
+TECH.push({id:'fortressDoctrine',branch:3,title:'Fortification III — integrated bastions',desc:'Unlock fortification III: advanced sensors, hardened bastions and greater storage and production.',cr:330,int:5,pre:['hardpoint','emplacements']},{id:'compositeCitadels',branch:3,title:'Fortification IV — composite citadels',desc:'Unlock fortification IV: layered armor, enclosed sensor masts and reinforced revetments.',cr:620,int:9,pre:['fortressDoctrine','shockIsolation']},{id:'autonomousFortress',branch:3,title:'Fortification V — autonomous fortresses',desc:'Unlock fortification V: protected power modules, armored remote hardpoints and maximum storage.',cr:980,int:14,pre:['compositeCitadels','photonicControl']});
+
+for(const [id,desc]of Object.entries({rotors:'+12% aircraft speed.',stabilizer:'+35% tank turret aiming speed.',ceramics:'+7% tank protection and +6% acceleration.',flybywire:'+12% aircraft turning response and acceleration.',radar:'+10% base gun range.',ramjet:'Unlock the M-120 Tempest: a resilient, fast advanced missile with a heavy payload.'})){const t=TECH.find(t=>t.id===id);if(t)t.desc=desc}

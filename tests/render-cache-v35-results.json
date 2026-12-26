@@ -1,0 +1,28 @@
+{
+  "version": "35.0.0",
+  "bundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "passed": 4,
+  "results": [
+    {
+      "name": "render-cache identity removes numerical noise below one trillionth of a radian without changing poses",
+      "status": "passed",
+      "cases": 20001
+    },
+    {
+      "name": "native tank/aircraft pixels and fade opacity remain unchanged across noisy headings, scales and view boundaries",
+      "status": "passed",
+      "cases": 216,
+      "maxDifference": 0,
+      "differentChannels": 0,
+      "totalChannels": 221184000
+    },
+    {
+      "name": "microscopic heading variations reuse view and aircraft-shadow surfaces without new allocations",
+      "status": "passed"
+    },
+    {
+      "name": "cache-key normalization retains exact old memory budgets and invalidates texture revisions",
+      "status": "passed"
+    }
+  ]
+}

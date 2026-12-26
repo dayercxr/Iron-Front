@@ -1,0 +1,83 @@
+{
+  "version": "46.0.0",
+  "bundleSha256": "5c0514eea4a8edf2c264d5671f77924d6c6eb0a175254f3d7e7691b9be85a685",
+  "passed": 2,
+  "results": [
+    {
+      "name": "same-host 40-base / 200-convoy CPU movement and combat complete with bounded command steps",
+      "status": "passed",
+      "baseline": {
+        "version": "45.0.0",
+        "bundleSha256": "b20857868264b0efe93e384187fb3776a948b9a778484d205652dc193932c20f",
+        "roadVertices": 1079,
+        "movement": {
+          "meanMs": 3.1713280933332135,
+          "p50Ms": 3.1667059999999765,
+          "p95Ms": 4.1668659999995725
+        },
+        "environment": "Linux x86_64, Node VM, @napi-rs/canvas; not browser GPU or Apple Silicon",
+        "seed": 110,
+        "wave": 15,
+        "bases": 40,
+        "convoys": 200,
+        "canvas": [
+          1512,
+          922
+        ],
+        "readyMs": 2846.282579,
+        "initialDecodedBytes": 0,
+        "activeDecodedBytes": 164386900,
+        "foundationSurfaceBytes": 0,
+        "foundationEntries": 0,
+        "combat": {
+          "meanMs": 1.0860368666666667,
+          "p50Ms": 1.0351620000001276,
+          "p95Ms": 1.4148470000000088
+        },
+        "render": null,
+        "rssBytes": 1700511744,
+        "blendPixels": 0
+      },
+      "current": {
+        "version": "46.0.0",
+        "bundleSha256": "5c0514eea4a8edf2c264d5671f77924d6c6eb0a175254f3d7e7691b9be85a685",
+        "roadVertices": 1079,
+        "movement": {
+          "meanMs": 3.1572049333333054,
+          "p50Ms": 3.1292089999988093,
+          "p95Ms": 3.9591849999997066
+        },
+        "environment": "Linux x86_64, Node VM, @napi-rs/canvas; not browser GPU or Apple Silicon",
+        "seed": 110,
+        "wave": 15,
+        "bases": 40,
+        "convoys": 200,
+        "canvas": [
+          1512,
+          922
+        ],
+        "readyMs": 746.1189330000001,
+        "initialDecodedBytes": 0,
+        "activeDecodedBytes": 163746872,
+        "foundationSurfaceBytes": 0,
+        "foundationEntries": 0,
+        "combat": {
+          "meanMs": 1.0800419600000046,
+          "p50Ms": 1.0548710000002757,
+          "p95Ms": 1.2405469999994239
+        },
+        "render": null,
+        "rssBytes": 1693048832,
+        "blendPixels": 0
+      },
+      "note": "Comparative timings are informational; source audit establishes identical simulation. No FPS, total-browser-memory or M3 measurement."
+    },
+    {
+      "name": "native interceptor sheets reduce full decoded atlas backing without reducing frame density or view count",
+      "status": "passed",
+      "priorPixels": 13870576,
+      "currentPixels": 5902520,
+      "rgbaBytesSaved": 31872224
+    }
+  ]
+}

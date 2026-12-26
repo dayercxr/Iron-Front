@@ -1,0 +1,68 @@
+{
+  "version": "35.0.0",
+  "bundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "passed": 12,
+  "results": [
+    {
+      "name": "neutral expansion sends a sufficient small force and leaves a real defensive reserve",
+      "status": "passed",
+      "sent": 3,
+      "held": 12
+    },
+    {
+      "name": "already committed capture strength prevents redundant attacks on the same target",
+      "status": "passed"
+    },
+    {
+      "name": "concealed defender counts do not alter decisions until reconnaissance makes them known",
+      "status": "passed"
+    },
+    {
+      "name": "timely relief can exceed production capacity while retaining the donor reserve",
+      "status": "passed",
+      "relief": 10
+    },
+    {
+      "name": "late relief is not reissued through the staging fallback after a base is about to fall",
+      "status": "passed"
+    },
+    {
+      "name": "a one-stock silo is a legal capture target at starting tank strength",
+      "status": "passed",
+      "committed": 14
+    },
+    {
+      "name": "legal above-capacity staging breaks a stocked missile bottleneck instead of stalling forever",
+      "status": "passed",
+      "assault": 40
+    },
+    {
+      "name": "recent transfers are not immediately reversed, and the short cooldown expires normally",
+      "status": "passed"
+    },
+    {
+      "name": "construction pays real supply, respects unlocks and continues while expansion orders are active",
+      "status": "passed"
+    },
+    {
+      "name": "AI decisions conserve mobile strength and use only legal next road legs",
+      "status": "passed",
+      "decisions": 49
+    },
+    {
+      "name": "dense decision work remains bounded with eight hundred visible convoys",
+      "status": "passed",
+      "groups": 800,
+      "medianMs": 0.37275099999988015,
+      "p95Ms": 2.3811070000001564,
+      "maximumMs": 2.895872999999483
+    },
+    {
+      "name": "full rear garrisons and a revealed fortified choke keep staging decisions bounded",
+      "status": "passed",
+      "bases": 32,
+      "medianMs": 1.637746999999763,
+      "maximumMs": 2.2401350000000093
+    }
+  ]
+}

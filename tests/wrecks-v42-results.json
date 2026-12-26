@@ -1,0 +1,29 @@
+{
+  "version": "42.0.0",
+  "bundleSha256": "40889187d01762c7d9a4c39e99697651d821edbbe2965f2c43c8b2780c52513b",
+  "passed": 4,
+  "results": [
+    {
+      "name": "wreck tiers never undersample the old 32-pixel raster choice throughout the full resolution range",
+      "status": "passed",
+      "cases": 5197
+    },
+    {
+      "name": "rapid zoom changes inside a wreck tier reuse the same native image",
+      "status": "passed"
+    },
+    {
+      "name": "full-range zoom promotes at most four tiers per pose and stays within its existing memory budget",
+      "status": "passed"
+    },
+    {
+      "name": "dense wreck pressure reuses native backing stores and keeps cleanup bounded",
+      "status": "passed",
+      "builds": 101,
+      "allocations": 11,
+      "reuses": 90,
+      "pixels": 7749632,
+      "budget": 8388608
+    }
+  ]
+}

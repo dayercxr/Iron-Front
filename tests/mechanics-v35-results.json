@@ -1,0 +1,96 @@
+{
+  "version": "35.0.0",
+  "bundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "passed": 18,
+  "results": [
+    {
+      "name": "same-instant four-faction contests are invariant under all convoy storage permutations",
+      "status": "passed",
+      "cases": 480
+    },
+    {
+      "name": "only a faction with surviving net strength takes a simultaneous contested site",
+      "status": "passed"
+    },
+    {
+      "name": "exact ties and failed assaults retain the incumbent and grant no combat supply",
+      "status": "passed"
+    },
+    {
+      "name": "friendly reinforcement and hostile simultaneous arrivals share one defensive context",
+      "status": "passed"
+    },
+    {
+      "name": "a newly friendly convoy waits for the center instead of depositing at the old hostile perimeter",
+      "status": "passed"
+    },
+    {
+      "name": "an ownership change rechecks forces already inside the perimeter and clears obsolete parking",
+      "status": "passed"
+    },
+    {
+      "name": "mixed-type and missile-site winners return only their surviving units",
+      "status": "passed"
+    },
+    {
+      "name": "all factions receive one supply per whole moving-unit loss with finishing-hit credit",
+      "status": "passed",
+      "cases": 4
+    },
+    {
+      "name": "friendly fire, invalid damage and overkill cannot duplicate field supply",
+      "status": "passed"
+    },
+    {
+      "name": "gun-mount projectiles credit their firing faction rather than the victim or current site owner",
+      "status": "passed"
+    },
+    {
+      "name": "each missile intercepted pays exactly one supply to the finishing faction",
+      "status": "passed"
+    },
+    {
+      "name": "multiple interceptor hits cannot pay for the same missile twice",
+      "status": "passed"
+    },
+    {
+      "name": "missile impacts award moving-unit kills but never garrison damage",
+      "status": "passed"
+    },
+    {
+      "name": "the 500-supply cap and existing Salvage research remain intact",
+      "status": "passed"
+    },
+    {
+      "name": "completion payouts rise with the locked battle difficulty for all 50 first clears and replays",
+      "status": "passed",
+      "cases": 100
+    },
+    {
+      "name": "Campaign completion pays once and ignores a subsequent settings difficulty change",
+      "status": "passed"
+    },
+    {
+      "name": "Survival rewards only successful clears, scale by difficulty and remain idempotent",
+      "status": "passed",
+      "payouts": [
+        [
+          95,
+          1
+        ],
+        [
+          112,
+          2
+        ],
+        [
+          140,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "field manual and guided training explicitly explain shared combat supply and failed-assault exclusion",
+      "status": "passed"
+    }
+  ]
+}

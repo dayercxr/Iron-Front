@@ -1,0 +1,16 @@
+{
+  "version": 27,
+  "cockpitGlazedFaces": 24,
+  "overheadGlazedFaces": 2,
+  "cockpitFrameEdges": 42,
+  "opaqueFacesBehindGlazing": 0,
+  "mainRotorHub": [
+    -0.6,
+    0,
+    3.28
+  ],
+  "mainRotorBladesBaked": false,
+  "tailRotorBlades": 2,
+  "crewLayout": "side-by-side",
+  "originalGeometry": true
+}

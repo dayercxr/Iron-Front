@@ -1,0 +1,135 @@
+{
+  "version": "36.0.0",
+  "bundleSha256": "3b01060f6d50aeedb2047661bb5a6f5fc4444884609f3cadab094f40b918fd91",
+  "passed": 32,
+  "results": [
+    {
+      "name": "convoys emerge sequentially and spread to clear travel spacing",
+      "status": "passed"
+    },
+    {
+      "name": "closing begins only in the final approach, not throughout the road",
+      "status": "passed"
+    },
+    {
+      "name": "followers track road distance around corners rather than cutting across them",
+      "status": "passed"
+    },
+    {
+      "name": "approach compression closes smoothly without slowing the leader",
+      "status": "passed"
+    },
+    {
+      "name": "friendly and captured formations hand off continuously at their real road positions",
+      "status": "passed"
+    },
+    {
+      "name": "each figure turns and fades only at its own exact base center",
+      "status": "passed"
+    },
+    {
+      "name": "arrival records respect pause and remain bounded without saving transient effects",
+      "status": "passed"
+    },
+    {
+      "name": "base tanks remain visible at zero strength and during convoy arrivals, using a cached native composite",
+      "status": "passed"
+    },
+    {
+      "name": "baseline Trident cycle is 50 seconds, payload doubles, and flight/launch speed is 60 percent",
+      "status": "passed"
+    },
+    {
+      "name": "missile variants retain distinct bounded roles and production cycles; fortifications improve generation",
+      "status": "passed"
+    },
+    {
+      "name": "neutral bases take blast damage without changing ownership",
+      "status": "passed"
+    },
+    {
+      "name": "ordinary enemy bases receive doubled starting damage while fortification and falloff still protect",
+      "status": "passed"
+    },
+    {
+      "name": "every missile that impacts a hostile silo removes exactly one stock unit irrespective of payload/armor",
+      "status": "passed"
+    },
+    {
+      "name": "missile hits reveal hostile garrisons for exactly three seconds",
+      "status": "passed"
+    },
+    {
+      "name": "missile impacts leave bounded black crater marks even on empty terrain; interceptions do not impact",
+      "status": "passed"
+    },
+    {
+      "name": "the HUD missile timer follows fractional production and pauses with state",
+      "status": "passed"
+    },
+    {
+      "name": "Survival button resumes the existing run rather than opening a wipe confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "a current survival save cold-loads with the same streak and battlefield",
+      "status": "passed"
+    },
+    {
+      "name": "material de-graining preserves alpha and architectural edge contrast",
+      "status": "passed"
+    },
+    {
+      "name": "current research catalog remains acyclic, branch-local and meaningful after missile tuning",
+      "status": "passed"
+    },
+    {
+      "name": "departure timing is brisker without moving the simulated convoy or changing cruise spacing",
+      "status": "passed"
+    },
+    {
+      "name": "parking begins promptly and fades in a snappy leader-to-tail domino",
+      "status": "passed"
+    },
+    {
+      "name": "silo fortification retains exactly 85 percent of the previous production bonus at every tier",
+      "status": "passed"
+    },
+    {
+      "name": "AI uses one missile per known silo stock and avoids already-committed overkill",
+      "status": "passed"
+    },
+    {
+      "name": "AI respects private garrison estimates and does not bombard neutral expansion targets",
+      "status": "passed"
+    },
+    {
+      "name": "the selected-base HUD names the actual equipped model alongside its portrait",
+      "status": "passed"
+    },
+    {
+      "name": "dense missile AI evaluates eight hundred visible convoys within a bounded command step",
+      "status": "passed"
+    },
+    {
+      "name": "the final approach closes most of a long column before the leader reaches center",
+      "status": "passed"
+    },
+    {
+      "name": "arrival curves remain monotonic and speed-bounded on straight and turning roads",
+      "status": "passed"
+    },
+    {
+      "name": "campaign selection resumes the current mission without a replacement prompt",
+      "status": "passed"
+    },
+    {
+      "name": "a current campaign save cold-loads moving orders, resources and the exact mission state",
+      "status": "passed"
+    },
+    {
+      "name": "Pause reuses a still high-resolution battlefield and refreshes only when needed",
+      "status": "passed"
+    }
+  ]
+}

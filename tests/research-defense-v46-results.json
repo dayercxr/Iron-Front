@@ -1,0 +1,41 @@
+{
+  "version": "46.0.0",
+  "bundleSha256": "5c0514eea4a8edf2c264d5671f77924d6c6eb0a175254f3d7e7691b9be85a685",
+  "passed": 7,
+  "results": [
+    {
+      "name": "all research prerequisites, prices, unlocks, vehicle and interception statistics match V45 exactly",
+      "status": "passed"
+    },
+    {
+      "name": "armor filters cover every program exactly once, retain every incoming prerequisite and fit nonoverlapping scaled layouts",
+      "status": "passed",
+      "layouts": 27,
+      "links": 450,
+      "platforms": 14,
+      "components": 9,
+      "combined": 23
+    },
+    {
+      "name": "direct prerequisite/Arsenal jumps select the appropriate armor view and connections default to the selected path",
+      "status": "passed"
+    },
+    {
+      "name": "each armor subview keeps independent pan/zoom memory without overwriting another view during switching",
+      "status": "passed"
+    },
+    {
+      "name": "other five branch layouts retain V45 positions and graph structure",
+      "status": "passed"
+    },
+    {
+      "name": "V45 smooth road motion and display poses remain exact across frame rates",
+      "status": "passed",
+      "samples": 1872
+    },
+    {
+      "name": "hardware previews load once, stagger generation across frames and cancel stale navigation callbacks",
+      "status": "passed"
+    }
+  ]
+}

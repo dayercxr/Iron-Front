@@ -1,0 +1,303 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "engine": "158.0.8127.0",
+  "rendering": "Software Chromium at DPR 2. Screenshots freeze test-only simulation; normal release clocks are unchanged. No native M3 Pro / Safari / Firefox timing measurements.",
+  "passed": 28,
+  "results": [
+    {
+      "name": "self-contained offline game boots at native DPR 2 without page errors",
+      "status": "passed"
+    },
+    {
+      "name": "main menu has a readable game layout with full-width manual entry",
+      "status": "passed",
+      "cols": "171px 171px",
+      "flow": "row",
+      "manual": 350,
+      "width": 350
+    },
+    {
+      "name": "home equipment has a separate opaque inspection floor and readable identification band",
+      "status": "passed",
+      "portrait": {
+        "x": 594.546875,
+        "y": 238.109375,
+        "w": 806.75,
+        "h": 440
+      },
+      "floor": {
+        "x": 560.163818359375,
+        "y": 361.75579833984375,
+        "w": 873.80322265625,
+        "h": 299.65814208984375
+      },
+      "room": {
+        "x": 573.3125,
+        "y": 200.5,
+        "w": 849.21875,
+        "h": 515.21875
+      },
+      "labelSize": 13,
+      "labelColor": "rgb(228, 207, 153)"
+    },
+    {
+      "name": "campaign selection, locked operations and mission briefing remain accessible",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research opens with large cards, status and an inspector",
+      "status": "passed"
+    },
+    {
+      "name": "selecting a program highlights its required path and lists exact prerequisites",
+      "status": "passed"
+    },
+    {
+      "name": "program search, keyboard selection and Escape clear work",
+      "status": "passed"
+    },
+    {
+      "name": "research purchase deducts exact existing costs once and updates states",
+      "status": "passed"
+    },
+    {
+      "name": "cross-branch support cards jump to the actual prerequisite program",
+      "status": "passed"
+    },
+    {
+      "name": "all 154 programs and every connection remain available without unreadable fit-to-height shrinking",
+      "status": "passed"
+    },
+    {
+      "name": "six command buttons have readable costs, usable targets and no overlap",
+      "status": "passed",
+      "commands": [
+        {
+          "id": "upgradeBtn",
+          "x": 1041,
+          "y": 789.203125,
+          "w": 126,
+          "h": 72,
+          "text": "14px",
+          "small": "12px"
+        },
+        {
+          "id": "gunBtn",
+          "x": 1173,
+          "y": 789.203125,
+          "w": 126,
+          "h": 72,
+          "text": "14px",
+          "small": "12px"
+        },
+        {
+          "id": "loadoutBtn",
+          "x": 1305,
+          "y": 789.203125,
+          "w": 126,
+          "h": 72,
+          "text": "14px",
+          "small": "12px"
+        },
+        {
+          "id": "missileBtn",
+          "x": 1041,
+          "y": 867.203125,
+          "w": 126,
+          "h": 79.796875,
+          "text": "14px",
+          "small": "12px"
+        },
+        {
+          "id": "strikeBtn",
+          "x": 1173,
+          "y": 867.203125,
+          "w": 126,
+          "h": 79.796875,
+          "text": "14px",
+          "small": "12px"
+        },
+        {
+          "id": "reinforceBtn",
+          "x": 1305,
+          "y": 867.203125,
+          "w": 126,
+          "h": 79.796875,
+          "text": "14px",
+          "small": "12px"
+        }
+      ]
+    },
+    {
+      "name": "browser prepares compound finishes in a worker with bounded cache and no main-thread filter builds",
+      "status": "passed",
+      "pixels": 1726056,
+      "budget": 83886080,
+      "entries": 12,
+      "queued": 0,
+      "pending": 0,
+      "builds": 12,
+      "synchronous": 0,
+      "evictions": 0,
+      "errors": 0,
+      "worker": true
+    },
+    {
+      "name": "all three dispatch fractions fit their readable control widths",
+      "status": "passed",
+      "dispatchLabels": [
+        {
+          "text": "25%",
+          "size": 17,
+          "w": 40,
+          "scroll": 40
+        },
+        {
+          "text": "50%",
+          "size": 17,
+          "w": 40,
+          "scroll": 40
+        },
+        {
+          "text": "100%",
+          "size": 17,
+          "w": 40,
+          "scroll": 40
+        }
+      ]
+    },
+    {
+      "name": "High quality retains native DPR 2 battlefield resolution",
+      "status": "passed"
+    },
+    {
+      "name": "minimap changes camera focus without issuing orders or exposing garrison data",
+      "status": "passed"
+    },
+    {
+      "name": "command help explains tactical actions in readable game tooltips",
+      "status": "passed"
+    },
+    {
+      "name": "dispatch fraction buttons retain their original order settings",
+      "status": "passed"
+    },
+    {
+      "name": "arsenal portraits, readable comparisons and unlocked filters remain functional",
+      "status": "passed"
+    },
+    {
+      "name": "campaign pause and restart cancellation retain the current operation",
+      "status": "passed"
+    },
+    {
+      "name": "restart still loads a fresh campaign opening",
+      "status": "passed"
+    },
+    {
+      "name": "returning convoy renders its road-to-parking merge without invalid poses",
+      "status": "passed"
+    },
+    {
+      "name": "interface scale and separate interface sound volume work and zero volume starts no voice",
+      "status": "passed"
+    },
+    {
+      "name": "130 percent interface enlarges research geometry and text",
+      "status": "passed"
+    },
+    {
+      "name": "real user gestures play the categorized cached interface sounds",
+      "status": "passed",
+      "enabled": true,
+      "voices": 2,
+      "voiceLimit": 24,
+      "buffers": 13,
+      "bufferBytes": 1539624,
+      "totalStarted": 69,
+      "state": "running",
+      "loopCount": 4,
+      "motionEnabled": true,
+      "motionMix": {
+        "engine": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        },
+        "rotor": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        },
+        "drone": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        },
+        "missileFlight": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        }
+      },
+      "kinds": [
+        "uiHover",
+        "uiNav",
+        "engine",
+        "rotor",
+        "drone",
+        "missileFlight",
+        "uiBack",
+        "uiSelect",
+        "select",
+        "uiCommand",
+        "upgrade",
+        "order",
+        "uiConfirm"
+      ],
+      "uiVolume": 0.8
+    },
+    {
+      "name": "1280 by 800 desktop keeps tactical controls accessible",
+      "status": "passed"
+    },
+    {
+      "name": "compact tree, pause and command layouts remain accessible",
+      "status": "passed"
+    },
+    {
+      "name": "survival retirement clears the run and the next run starts at level one",
+      "status": "passed"
+    },
+    {
+      "name": "all tested interactions finish with zero JavaScript page errors",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    "qa/browser-v20/home.jpg",
+    "qa/browser-v20/operations.jpg",
+    "qa/browser-v20/briefing.jpg",
+    "qa/browser-v20/research.jpg",
+    "qa/browser-v20/battle-command.jpg",
+    "qa/browser-v20/command-tooltip.jpg",
+    "qa/browser-v20/arsenal.jpg",
+    "qa/browser-v20/pause.jpg",
+    "qa/browser-v20/parking-0.jpg",
+    "qa/browser-v20/parking-0.5.jpg",
+    "qa/browser-v20/parking-0.95.jpg",
+    "qa/browser-v20/options-large.jpg",
+    "qa/browser-v20/research-large.jpg",
+    "qa/browser-v20/battle-1280.jpg",
+    "qa/browser-v20/battle-760.jpg",
+    "qa/browser-v20/research-760.jpg",
+    "qa/browser-v20/pause-760.jpg"
+  ],
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

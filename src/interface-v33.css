@@ -1,0 +1,12 @@
+                                                                               
+                                                                                 
+#app select,#app .panel select,#app .settings-panel select,#app .arsenal-filters select,#app .campaign-heading select{box-sizing:border-box;appearance:none;-webkit-appearance:none;min-width:0;line-height:1.35;padding-inline-end:34px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m2 2 4 4 4-4' fill='none' stroke='%23d7c69c' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 11px center;background-size:12px 8px;overflow:hidden;text-overflow:ellipsis}
+#app .settings-panel select,#app .campaign-heading select,#app .arsenal-filters select{padding-inline-end:34px;max-width:100%}
+#app .settings-panel select{width:142px;flex-shrink:1}
+#app .arsenal-filters select{width:155px;min-width:0;flex-shrink:1}
+#app #factionPanel summary,#app details>summary{position:relative;display:block;list-style:none;padding-inline-start:28px;padding-inline-end:12px}
+#app summary::-webkit-details-marker{display:none}
+#app details>summary::before{content:'';position:absolute;left:12px;top:50%;width:6px;height:6px;box-sizing:border-box;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-50%) rotate(-45deg)}
+#app details[open]>summary::before{transform:translateY(-70%) rotate(45deg)}
+#app details>summary:focus-visible{outline:2px solid #dfc389;outline-offset:3px}
+@media(forced-colors:active){#app select{appearance:auto;-webkit-appearance:auto;background-image:none}}

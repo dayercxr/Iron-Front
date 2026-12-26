@@ -1,0 +1,155 @@
+{
+  "version": "19.0.0",
+  "bundleSha256": "896f211f7eab56bd260622caee87feb9287fefa20612772d2f59986f96fe3adf",
+  "passed": 37,
+  "results": [
+    {
+      "name": "tank neutral capture: every silhouette continues at or below entry speed",
+      "status": "passed"
+    },
+    {
+      "name": "tank reinforcement: every silhouette continues at or below entry speed",
+      "status": "passed"
+    },
+    {
+      "name": "tank enemy capture: every silhouette continues at or below entry speed",
+      "status": "passed"
+    },
+    {
+      "name": "heli neutral capture: every silhouette continues at or below entry speed",
+      "status": "passed"
+    },
+    {
+      "name": "heli reinforcement: every silhouette continues at or below entry speed",
+      "status": "passed"
+    },
+    {
+      "name": "heli enemy capture: every silhouette continues at or below entry speed",
+      "status": "passed"
+    },
+    {
+      "name": "tank formation spacing does not compress while approaching a base",
+      "status": "passed"
+    },
+    {
+      "name": "heli formation spacing does not compress while approaching a base",
+      "status": "passed"
+    },
+    {
+      "name": "hq: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "armor: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "air: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "relay: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "fort: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "missile: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "silo installations clear every native shaft, paired tube and VLS aperture",
+      "status": "passed"
+    },
+    {
+      "name": "initial and delayed base volley shots emerge at the rendered scaled muzzle",
+      "status": "passed"
+    },
+    {
+      "name": "national flag compositing remains animated, bounded and cosmetic at multiple zoom densities",
+      "status": "passed"
+    },
+    {
+      "name": "ground bays preserve dense-map projection and source footprint metadata",
+      "status": "passed"
+    },
+    {
+      "name": "material denoising reduces isolated grain while preserving alpha and strong seams",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research -1: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 0: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 1: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 2: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 3: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 4: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 5: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "research prices, prerequisites, inventory and save transaction remain intact",
+      "status": "passed"
+    },
+    {
+      "name": "large interface preference scales card geometry and survives save validation",
+      "status": "passed"
+    },
+    {
+      "name": "old saves receive readable interface and sound defaults without changing progression",
+      "status": "passed"
+    },
+    {
+      "name": "button sounds distinguish navigation, selection, command, return and confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "uiHover cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiSelect cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiNav cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiBack cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiCommand cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiConfirm cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiDenied cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    }
+  ]
+}

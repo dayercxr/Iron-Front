@@ -1,0 +1,37 @@
+from pathlib import Path
+from PIL import Image
+import hashlib,json,zipfile
+R=Path(__file__).resolve().parents[1];sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+old=R/'rendered-assets/runtime-v17';m=json.loads((old/'manifest.json').read_text());frames=0
+assert not m.get('provisional') and len(m['physical'])==314
+for key,meta in m['physical'].items():
+ p=old/(key+'.webp');assert sha(p)==m['files'][key]['sha256'],key
+ with Image.open(p) as im:assert im.size==(meta['width'],meta['height'])
+ frames+=meta['count']
+assert frames==1234
+d=R/'rendered-assets/details-v21';details=json.loads((d/'manifest.json').read_text());assert len(details['physical'])==12
+for key,meta in details['physical'].items():
+ assert sha(d/(key+'-crop.png'))==details['files'][key]['sha256']
+units=R/'rendered-assets/units-v26';n=json.loads((units/'manifest.json').read_text());assert set(n['physical'])=={'hulls-11','turrets-11','hulls-12','turrets-12','airframes-13'}
+for key,meta in n['physical'].items():
+ p=units/(key+'.webp');assert sha(p)==meta['sha256'];assert meta['cell']==1280 and meta['count']==meta['angles']==16 and meta['nativeV26']
+ with Image.open(p) as im:
+  assert im.size==(meta['width'],meta['height']);assert im.mode=='RGBA'
+  for i,f in enumerate(meta['frames']):
+   assert min(f['x'],f['y'])>=8 and min(f['ox'],f['oy'])>3
+   assert f['x']+f['w']<=meta['width'] and f['y']+f['h']<=meta['height']
+   assert f['ox']+f['w']<1277 and f['oy']+f['h']<1277
+   assert im.crop((f['x'],f['y'],f['x']+f['w'],f['y']+f['h'])).getchannel('A').getextrema()[1]>250
+   for other in meta['frames'][i+1:]:assert f['x']+f['w']<=other['x'] or other['x']+other['w']<=f['x'] or f['y']+f['h']<=other['y'] or other['y']+other['h']<=f['y']
+settings=json.loads((units/'render-settings.json').read_text());assert settings['samples']==40 and settings['denoising'] and settings['originalGeometry']
+avi=R/'rendered-assets/aviation-v27';am=json.loads((avi/'manifest.json').read_text());assert set(am['physical'])=={'airframes-0'}
+for key,meta in am['physical'].items():
+ assert meta['cell']==1280 and meta['count']==meta['angles']==16 and meta['nativeV27'];assert sha(avi/(key+'.webp'))==meta['sha256']
+ with Image.open(avi/(key+'.webp')) as im:
+  assert im.mode=='RGBA' and im.size==(meta['width'],meta['height'])
+  for f in meta['frames']:
+   assert min(f['ox'],f['oy'])>3 and f['ox']+f['w']<1277 and f['oy']+f['h']<1277
+   assert f['x']+f['w']<=im.width and f['y']+f['h']<=im.height
+review=json.loads((avi/'geometry-review.json').read_text());assert review['cockpitGlazedFaces']>=20 and review['opaqueFacesBehindGlazing']==0 and review['tailRotorBlades']==2 and not review['mainRotorBladesBaked'];assert review['mainRotorHub']==[-.6,0,3.28]
+report={'version':'27.0.0','bundleSha256':sha(R/'Iron-Front.html'),'passed':True,'originalProductionFilesByteExact':True,'v26ArtByteExact':True,'runtimeUniqueSheets':330,'runtimeFrames':1310,'replacement':'airframes-0 (UH-1)','replacementFrames':16,'nativeCell':1280,'losslessWebP':True,'geometryReview':review,'note':'Original native art and all v26 models remain exact on disk. The UH-1 sheet is replaced at build time using the new original cabin geometry; base/terrain/mount art is unchanged.'}
+(R/'tests/art-v27-results.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))

@@ -1,0 +1,14 @@
+{
+  "version": "45.0.0",
+  "bundleSha256": "b20857868264b0efe93e384187fb3776a948b9a778484d205652dc193932c20f",
+  "passed": 1,
+  "results": [
+    {
+      "name": "corrected elevated pivots and physical-pixel blends match an independent full-viewport affine reference, including screen edges and parking opacity",
+      "status": "passed",
+      "cases": 108,
+      "maxPremultipliedError": 2.2549019607843137,
+      "maxAlphaError": 2
+    }
+  ]
+}

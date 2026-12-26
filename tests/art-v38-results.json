@@ -1,0 +1,308 @@
+{
+  "version": "38.0.0",
+  "bundleSha256": "fc5b1bbeb046bd67c4a7097a465a7dfaf3eb78c9ee47a73122c7a70cd747f3a3",
+  "passed": 6,
+  "results": [
+    {
+      "name": "all 15 tank models retain native 1280-pixel cells, all 16 views, exact alpha and complete silhouettes",
+      "status": "passed",
+      "models": 15,
+      "partViews": 480
+    },
+    {
+      "name": "known placeholder roof labels are repaired on all 11 affected older models; recent native models and hull labels remain untouched",
+      "status": "passed",
+      "repairedPixels": 94216
+    },
+    {
+      "name": "transition views reuse exact poses without rounding angles and remain within the view-cache budget",
+      "status": "passed"
+    },
+    {
+      "name": "native views apply caller opacity once, retaining the ordered parking fade",
+      "status": "passed"
+    },
+    {
+      "name": "aircraft shadows retain exact headings, source revisions and bounded cache memory",
+      "status": "passed"
+    },
+    {
+      "name": "continuously changing poses recycle cleared backing stores instead of allocating indefinitely",
+      "status": "passed",
+      "viewReuses": 326,
+      "shadowReuses": 18
+    }
+  ],
+  "audits": [
+    {
+      "model": "abrams",
+      "key": "hulls-0",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "abrams",
+      "key": "turrets-0",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 15093,
+      "changedPixels": 14952,
+      "alphaExact": true
+    },
+    {
+      "model": "lancer",
+      "key": "hulls-1",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "lancer",
+      "key": "turrets-1",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 18343,
+      "changedPixels": 18160,
+      "alphaExact": true
+    },
+    {
+      "model": "sep",
+      "key": "hulls-2",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "sep",
+      "key": "turrets-2",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 16695,
+      "changedPixels": 16592,
+      "alphaExact": true
+    },
+    {
+      "model": "vanguard",
+      "key": "hulls-3",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "vanguard",
+      "key": "turrets-3",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 6320,
+      "changedPixels": 6257,
+      "alphaExact": true
+    },
+    {
+      "model": "aegis",
+      "key": "hulls-4",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "aegis",
+      "key": "turrets-4",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 5039,
+      "changedPixels": 4960,
+      "alphaExact": true
+    },
+    {
+      "model": "bastion",
+      "key": "hulls-5",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "bastion",
+      "key": "turrets-5",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 5864,
+      "changedPixels": 5798,
+      "alphaExact": true
+    },
+    {
+      "model": "obsidian",
+      "key": "hulls-6",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "obsidian",
+      "key": "turrets-6",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 5033,
+      "changedPixels": 4989,
+      "alphaExact": true
+    },
+    {
+      "model": "leopard",
+      "key": "hulls-7",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leopard",
+      "key": "turrets-7",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 4881,
+      "changedPixels": 4835,
+      "alphaExact": true
+    },
+    {
+      "model": "challenger",
+      "key": "hulls-8",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "challenger",
+      "key": "turrets-8",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 5431,
+      "changedPixels": 5374,
+      "alphaExact": true
+    },
+    {
+      "model": "leclerc",
+      "key": "hulls-9",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leclerc",
+      "key": "turrets-9",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 4998,
+      "changedPixels": 4941,
+      "alphaExact": true
+    },
+    {
+      "model": "k2",
+      "key": "hulls-10",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "k2",
+      "key": "turrets-10",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 6519,
+      "changedPixels": 6466,
+      "alphaExact": true
+    },
+    {
+      "model": "leopard2sg",
+      "key": "hulls-11",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leopard2sg",
+      "key": "turrets-11",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "hunter",
+      "key": "hulls-12",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "hunter",
+      "key": "turrets-12",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leopard2a8",
+      "key": "hulls-13",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leopard2a8",
+      "key": "turrets-13",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leclercs2",
+      "key": "hulls-14",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    },
+    {
+      "model": "leclercs2",
+      "key": "turrets-14",
+      "cell": 1280,
+      "views": 16,
+      "repairedPixels": 0,
+      "changedPixels": 0,
+      "alphaExact": true
+    }
+  ]
+}

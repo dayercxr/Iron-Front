@@ -1,0 +1,1606 @@
+{
+  "version": "33.0.0",
+  "bundleSha256": "74423a1219e3272447a8698e834e2148b7d8fc07402db4fad8a5e9afcbe7ba10",
+  "passed": 3,
+  "results": [
+    {
+      "name": "dropdown indicators and disclosure arrows remain inside their controls at six viewport sizes and all three UI scales",
+      "status": "passed",
+      "cases": 90
+    },
+    {
+      "name": "native select menus retain pointer and keyboard interaction",
+      "status": "passed"
+    },
+    {
+      "name": "dropdown navigation and settings changes produce no page errors",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Standard",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Large",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.15,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Largest",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scale": 1.3,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Standard",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.15,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Large",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.15,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.15,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.15,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.15,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.3,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Largest",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.3,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.3,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.3,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scale": 1.3,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Standard",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.15,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Large",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.15,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.15,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.15,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.15,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.3,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Largest",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.3,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.3,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.3,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scale": 1.3,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Standard",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Large",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.15,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Largest",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 106,
+          "height": 34.890625,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 900,
+      "scale": 1.3,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Standard",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 102,
+          "height": 33.546875,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.15,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Large",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.15,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 102,
+          "height": 33.546875,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.15,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.15,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.15,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.3,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Largest",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.3,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 102,
+          "height": 33.546875,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.3,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.3,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 650,
+      "height": 700,
+      "scale": 1.3,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Standard",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 102,
+          "height": 33.546875,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Large",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 102,
+          "height": 33.546875,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.15,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "name": "settings",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "uiScaleSelect",
+          "label": "Largest",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        },
+        {
+          "id": "qualitySelect",
+          "label": "High",
+          "width": 142,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "name": "campaign",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "difficultySelect",
+          "label": "Balanced",
+          "width": 102,
+          "height": 33.546875,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "name": "arsenal",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        },
+        {
+          "id": "arsenalCountry",
+          "label": "All origins",
+          "width": 155,
+          "height": 36,
+          "paddingRight": 34
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "name": "factions",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scale": 1.3,
+      "name": "factions-open",
+      "controls": [
+        {
+          "id": "factionPanel",
+          "open": true
+        }
+      ]
+    }
+  ]
+}

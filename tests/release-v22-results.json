@@ -1,0 +1,87 @@
+{
+  "version": "22.0.0",
+  "bundleSha256": "de04c8fd7ae6b7769a3a0f7842034ad19885971cbc89c58f51c740d471b947fc",
+  "passed": 20,
+  "results": [
+    {
+      "name": "convoys emerge sequentially and spread to clear travel spacing",
+      "status": "passed"
+    },
+    {
+      "name": "closing begins only in the final approach, not throughout the road",
+      "status": "passed"
+    },
+    {
+      "name": "followers track road distance around corners rather than cutting across them",
+      "status": "passed"
+    },
+    {
+      "name": "gradual approach compression has no sudden suction-speed spike",
+      "status": "passed"
+    },
+    {
+      "name": "friendly and captured formations hand off continuously at their real road positions",
+      "status": "passed"
+    },
+    {
+      "name": "parking rotation and fading occur only after all figures reach the exact base center",
+      "status": "passed"
+    },
+    {
+      "name": "arrival records respect pause and remain bounded without saving transient effects",
+      "status": "passed"
+    },
+    {
+      "name": "base tanks remain visible at zero strength and during convoy arrivals, using a cached native composite",
+      "status": "passed"
+    },
+    {
+      "name": "baseline Trident cycle is 45 seconds, payload doubles, and flight/launch speed is 60 percent",
+      "status": "passed"
+    },
+    {
+      "name": "missile variants retain distinct bounded roles and production cycles; fortifications improve generation",
+      "status": "passed"
+    },
+    {
+      "name": "neutral bases take blast damage without changing ownership",
+      "status": "passed"
+    },
+    {
+      "name": "ordinary enemy bases receive doubled starting damage while fortification and falloff still protect",
+      "status": "passed"
+    },
+    {
+      "name": "every missile that impacts a hostile silo removes exactly one stock unit irrespective of payload/armor",
+      "status": "passed"
+    },
+    {
+      "name": "missile hits reveal hostile garrisons for exactly three seconds",
+      "status": "passed"
+    },
+    {
+      "name": "missile impacts leave bounded black crater marks even on empty terrain; interceptions do not impact",
+      "status": "passed"
+    },
+    {
+      "name": "the HUD missile timer follows fractional production and pauses with state",
+      "status": "passed"
+    },
+    {
+      "name": "Survival button resumes the existing run rather than opening a wipe confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "a current survival save cold-loads with the same streak and battlefield",
+      "status": "passed"
+    },
+    {
+      "name": "material de-graining preserves alpha and architectural edge contrast",
+      "status": "passed"
+    },
+    {
+      "name": "current research catalog remains acyclic, branch-local and meaningful after missile tuning",
+      "status": "passed"
+    }
+  ]
+}

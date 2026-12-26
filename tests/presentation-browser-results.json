@@ -1,0 +1,80 @@
+{
+  "bundleSha256": "9dcbd53adbe77dc4d66492daa03dd447e75534dda6ee7acc9ea90d761826a78f",
+  "engine": "QtWebEngine / Chromium 83 with QA-only polyfills",
+  "checks": [
+    {
+      "scene": "home",
+      "home": true,
+      "columns": "514.266px 603.719px",
+      "progress": "0 / 6",
+      "overflow": false,
+      "continueVisible": false,
+      "resumeText": "NO OPERATION IN PROGRESS",
+      "continueTop": 0,
+      "campaignTop": 653,
+      "survivalTop": 653
+    },
+    {
+      "scene": "home-narrow",
+      "home": true,
+      "columns": "438px",
+      "progress": "0 / 6",
+      "overflow": false,
+      "continueVisible": false,
+      "resumeText": "NO OPERATION IN PROGRESS",
+      "continueTop": 0,
+      "campaignTop": 537,
+      "survivalTop": 537
+    },
+    {
+      "scene": "home-resume",
+      "home": true,
+      "columns": "514.266px 603.719px",
+      "progress": "0 / 6",
+      "overflow": false,
+      "continueVisible": true,
+      "resumeText": "CAMPAIGN / HIGH GROUND \u00b7 00:00",
+      "continueTop": 636.5,
+      "campaignTop": 691.5,
+      "survivalTop": 691.5
+    },
+    {
+      "scene": "debrief",
+      "cleared": true,
+      "recovery": 12,
+      "modal": true,
+      "text": "ENDLESS SURVIVAL / THEATER SECUREDFrontier 05 cleared.Every rival force has been eliminated. Your army holds the field.+200 CREDITS+2 INTELLIGENCE+20 FIELD SUPPLYNEXT THEATER / LEVEL 6COAST FRONTIER13 bases \u00b7 1 rival army \u00b7 Armor depot / Missile battery+11%RIVAL PRODUCTIONVERSUS LEVEL 1Review research and your arsenal before moving on. The 12-second recovery clock pauses while an interface is open. Starting defenses remain budgeted for the next level.Advance to level 6ResearchArsenalReturn to field"
+    },
+    {
+      "scene": "advance",
+      "loaded": true,
+      "wave": 6,
+      "expectedWave": 6,
+      "seed": 47624,
+      "expectedSeed": 47624,
+      "bases": 13,
+      "expectedBases": 13,
+      "rivals": 1,
+      "expectedRivals": 1,
+      "supply": 48.00162
+    },
+    {
+      "scene": "silos",
+      "ports": [
+        1,
+        2,
+        9
+      ],
+      "missiles": 3
+    }
+  ],
+  "screenshots": [
+    "/tmp/iron-front-v20-browser-8uwuop0r/home.png",
+    "/tmp/iron-front-v20-browser-8uwuop0r/home-narrow.png",
+    "/tmp/iron-front-v20-browser-8uwuop0r/home-resume.png",
+    "/tmp/iron-front-v20-browser-8uwuop0r/debrief.png",
+    "/tmp/iron-front-v20-browser-8uwuop0r/advance.png",
+    "/tmp/iron-front-v20-browser-8uwuop0r/silos.png"
+  ],
+  "passed": true
+}

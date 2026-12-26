@@ -1,0 +1,118 @@
+{
+  "version": "18.0.0",
+  "bundleSha256": "220a3a4aed468c825904812bbba6b031b6de48e45373ecda79398c750d044aa8",
+  "engine": "158.0.8127.0",
+  "rendering": "Software Chromium at DPR 2; no M3 Pro or native Safari/Firefox measurements",
+  "passed": 21,
+  "results": [
+    {
+      "name": "offline bundle boots in real Chromium without page errors",
+      "status": "passed"
+    },
+    {
+      "name": "campaign restart cancellation returns to pause with the attempt intact",
+      "status": "passed"
+    },
+    {
+      "name": "campaign restart loads the seeded opening and preserves progression",
+      "status": "passed"
+    },
+    {
+      "name": "Space and Escape keep pause controls working after restart",
+      "status": "passed"
+    },
+    {
+      "name": "retirement clears active survival, retains best record and rewards, and removes Continue",
+      "status": "passed"
+    },
+    {
+      "name": "a subsequent survival run begins at level one",
+      "status": "passed"
+    },
+    {
+      "name": "three silo families render at launch time 0.04",
+      "status": "passed"
+    },
+    {
+      "name": "three silo families render at launch time 0.16",
+      "status": "passed"
+    },
+    {
+      "name": "three silo families render at launch time 0.3",
+      "status": "passed"
+    },
+    {
+      "name": "three silo families render at launch time 0.44",
+      "status": "passed"
+    },
+    {
+      "name": "three silo families render at launch time 0.72",
+      "status": "passed"
+    },
+    {
+      "name": "three silo families render at launch time 1.05",
+      "status": "passed"
+    },
+    {
+      "name": "pausing freezes missile trajectories, exhaust clocks and battlefield state",
+      "status": "passed"
+    },
+    {
+      "name": "fortified bases retain readable terrain integration in desert",
+      "status": "passed",
+      "bases": 7
+    },
+    {
+      "name": "fortified bases retain readable terrain integration in green",
+      "status": "passed",
+      "bases": 22
+    },
+    {
+      "name": "fortified bases retain readable terrain integration in snow",
+      "status": "passed",
+      "bases": 40
+    },
+    {
+      "name": "fortified bases retain readable terrain integration in ash",
+      "status": "passed",
+      "bases": 22
+    },
+    {
+      "name": "fortified bases retain readable terrain integration in urban",
+      "status": "passed",
+      "bases": 22
+    },
+    {
+      "name": "fortified bases retain readable terrain integration in coast",
+      "status": "passed",
+      "bases": 22
+    },
+    {
+      "name": "compact pause layout keeps the restart control accessible",
+      "status": "passed"
+    },
+    {
+      "name": "all scenes and interactions complete without JavaScript errors",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    "/tmp/ironfront-v18-browser/campaign-pause.png",
+    "/tmp/ironfront-v18-browser/campaign-restart-confirm.png",
+    "/tmp/ironfront-v18-browser/survival-pause.png",
+    "/tmp/ironfront-v18-browser/survival-retire-confirm.png",
+    "/tmp/ironfront-v18-browser/silo-launch-0-04.png",
+    "/tmp/ironfront-v18-browser/silo-launch-0-16.png",
+    "/tmp/ironfront-v18-browser/silo-launch-0-3.png",
+    "/tmp/ironfront-v18-browser/silo-launch-0-44.png",
+    "/tmp/ironfront-v18-browser/silo-launch-0-72.png",
+    "/tmp/ironfront-v18-browser/silo-launch-1-05.png",
+    "/tmp/ironfront-v18-browser/bases-desert.png",
+    "/tmp/ironfront-v18-browser/bases-green.png",
+    "/tmp/ironfront-v18-browser/bases-snow.png",
+    "/tmp/ironfront-v18-browser/bases-ash.png",
+    "/tmp/ironfront-v18-browser/bases-urban.png",
+    "/tmp/ironfront-v18-browser/bases-coast.png",
+    "/tmp/ironfront-v18-browser/compact-pause.png"
+  ]
+}

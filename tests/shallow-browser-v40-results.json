@@ -1,0 +1,2784 @@
+{
+  "version": "40.0.0",
+  "bundleSha256": "a6cdff588a9a655062503161098692c684003c8cc908e2ed28582f1fc179acc2",
+  "passed": 3,
+  "results": [
+    {
+      "name": "all fifteen tank models and four factions retain one source-detail level across shallow arcs at three mip boundaries",
+      "status": "passed",
+      "cases": 180,
+      "oldSwitchingCases": 180
+    },
+    {
+      "name": "native shallow-turn sharpness and temporal continuity stay within the unchanged 4x-reference quality limits",
+      "status": "passed",
+      "sequences": 6,
+      "frames": 186,
+      "spatialErrorRatio": 0.6961818668909464,
+      "temporalErrorRatio": 0.6367537271928543
+    },
+    {
+      "name": "source-detail stabilisation retains original budgets without browser errors",
+      "status": "passed"
+    }
+  ],
+  "data": {
+    "api": [
+      {
+        "id": "abrams",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "abrams",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.701463618416767,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318092083835,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590460419177,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.701463618416767,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318092083835,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590460419177,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.701463618416767,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318092083835,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590460419177,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.701463618416767,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318092083835,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "lancer",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590460419177,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777127601855,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714690485,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857345242,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672621,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714690485,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857345242,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672621,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714690485,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857345242,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672621,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714690485,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857345242,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "sep",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672621,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777233854542,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "vanguard",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "aegis",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635942315977,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317971157988,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658985578994,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635942315977,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317971157988,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658985578994,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635942315977,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317971157988,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658985578994,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635942315977,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317971157988,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "bastion",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658985578994,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507771823380867,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206335,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103167,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590780515837,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206335,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103167,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590780515837,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206335,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103167,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590780515837,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206335,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103167,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "obsidian",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536590780515837,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.85077709862385,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714689916,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857344958,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672479,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714689916,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857344958,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672479,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714689916,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857344958,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672479,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635714689916,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317857344958,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "challenger",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658928672479,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772338545414,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclerc",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206903,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103452,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253659078051726,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206903,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103452,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253659078051726,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206903,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103452,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253659078051726,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014636312206903,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507318156103452,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "k2",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253659078051726,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507770986238503,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635928089206,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317964044603,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2sg",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.42536589820223014,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.850777185557865,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "hunter",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635373252531,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317686626266,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leopard2a8",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658843313133,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507773111292263,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 1,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 1,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 1,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 2,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 2,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 2,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 3,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 3,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 3,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 4,
+        "threshold": 2,
+        "baseline": [
+          2,
+          1
+        ],
+        "baselineDemandSpread": 1.7014635543971508,
+        "current": [
+          1
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 4,
+        "threshold": 4,
+        "baseline": [
+          4,
+          2
+        ],
+        "baselineDemandSpread": 0.8507317771985754,
+        "current": [
+          2
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      },
+      {
+        "id": "leclercs2",
+        "owner": 4,
+        "threshold": 8,
+        "baseline": [
+          8,
+          4
+        ],
+        "baselineDemandSpread": 0.4253658885992877,
+        "current": [
+          4
+        ],
+        "minimumSourceDensity": 3.8507772724918836,
+        "currentDemandSpread": 0
+      }
+    ],
+    "quality": [
+      {
+        "id": "abrams",
+        "owner": 1,
+        "current": 8668721.762721455,
+        "baseline": 12671274.190434907,
+        "currentTemporal": 1580570.8663283892,
+        "baselineTemporal": 2211390.4918984114
+      },
+      {
+        "id": "abrams",
+        "owner": 4,
+        "current": 8968145.294963012,
+        "baseline": 16353638.34219254,
+        "currentTemporal": 1651302.9787613505,
+        "baselineTemporal": 2574467.9299957626
+      },
+      {
+        "id": "sep",
+        "owner": 1,
+        "current": 11873672.610104518,
+        "baseline": 13747296.461284596,
+        "currentTemporal": 1874614.9790833227,
+        "baselineTemporal": 2875970.2354220143
+      },
+      {
+        "id": "sep",
+        "owner": 4,
+        "current": 12270060.541407844,
+        "baseline": 16763763.183022495,
+        "currentTemporal": 1938582.9925875005,
+        "baselineTemporal": 3207086.748294009
+      },
+      {
+        "id": "hunter",
+        "owner": 1,
+        "current": 4432590.457686517,
+        "baseline": 5849467.254979217,
+        "currentTemporal": 542048.923469466,
+        "baselineTemporal": 885915.419286524
+      },
+      {
+        "id": "hunter",
+        "owner": 4,
+        "current": 6502296.949219538,
+        "baseline": 10335417.607243402,
+        "currentTemporal": 669231.5935657977,
+        "baselineTemporal": 1211488.775923168
+      }
+    ],
+    "views": 0,
+    "budget": 20971520,
+    "mips": 4053411,
+    "tints": 16727625
+  },
+  "engine": "158.0.8127.0"
+}

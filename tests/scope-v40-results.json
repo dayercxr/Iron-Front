@@ -1,0 +1,16 @@
+{
+  "version": "40.0.0",
+  "bundleSha256": "a6cdff588a9a655062503161098692c684003c8cc908e2ed28582f1fc179acc2",
+  "baselineBundleSha256": "a91d852e39c9dcff314eb8448b80ee89fe5a782fee7d9a30b4c6d69baa1228c8",
+  "passed": true,
+  "changedSourceModules": [
+    "src/arrivals-v9.js",
+    "src/assembled-game.js",
+    "src/index.html",
+    "src/model-renderer.js",
+    "src/unit-views-v37.js"
+  ],
+  "unchangedAssetFontArtSourceFiles": 391,
+  "unchangedStylesheets": 20,
+  "note": "Only dispatched figure-count presentation, bounded render-only tank angular damping and its parking handoff change. Actual movement, paths, combat, aim, projectiles, capture outcomes, supply, balance, AI, maps, saves, native view selection, all texture sampling, physical-pixel composition, shadows, effects and UI remain unchanged. Original cache budgets and source artwork dimensions are preserved."
+}

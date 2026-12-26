@@ -1,0 +1,31 @@
+{
+  "version": "30.0.0",
+  "bundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": 6,
+  "results": [
+    {
+      "name": "both new nations have exactly two MBTs and two helicopters in the shared Arsenal",
+      "status": "passed"
+    },
+    {
+      "name": "doctrine benefits and penalties apply in both modes and survive a current-version save",
+      "status": "passed"
+    },
+    {
+      "name": "national flags retain consistent 3:2 presentation and correct stripe order",
+      "status": "passed"
+    },
+    {
+      "name": "five single-parent programs unlock and equip their own original native models under any nation",
+      "status": "passed"
+    },
+    {
+      "name": "each new platform has explicit role benefits and meaningful combat or mobility costs",
+      "status": "passed"
+    },
+    {
+      "name": "new burst weapons divide their payload rather than multiplying volley damage",
+      "status": "passed"
+    }
+  ]
+}

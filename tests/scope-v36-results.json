@@ -1,0 +1,23 @@
+{
+  "version": "36.0.0",
+  "bundleSha256": "3b01060f6d50aeedb2047661bb5a6f5fc4444884609f3cadab094f40b918fd91",
+  "baselineBundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "passed": true,
+  "changedSourceModules": [
+    "arrivals-v9.js",
+    "assembled-game.js",
+    "index.html",
+    "model-renderer.js",
+    "presentation-v30.js",
+    "render-pool-v32.js"
+  ],
+  "addedSourceModules": [
+    "unit-sampling-v36.js"
+  ],
+  "unchangedSourceModules": 94,
+  "unchangedStylesheets": 20,
+  "unchangedArtSourceAssetAndFontFiles": 391,
+  "convoyGeometryAndArrivalClocksByteExact": true,
+  "nativeModelsAndSceneLifecycleByteExact": true,
+  "note": "Only unit source sampling, stable intermediate raster density, display-based unit atlas preparation, bounded sample eviction and transient recoil/hover/bank/rotor render handoffs change. Motion integrator, combat/ownership/supply/rewards, paths/formations and complete arrival movement/turn/fade clocks, native art/fonts, base layouts, UI styling, AI, map generation, independent save slots, workers and original cache budgets remain exact to v35. The new filtered unit samples use a separately bounded 16 Mi-pixel mip cache; existing 16 Mi-pixel tint and 20/8 Mi-pixel view/shadow budgets remain."
+}

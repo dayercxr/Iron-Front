@@ -1,0 +1,56 @@
+{
+  "version": "42.0.0",
+  "bundleSha256": "40889187d01762c7d9a4c39e99697651d821edbbe2965f2c43c8b2780c52513b",
+  "passed": 11,
+  "results": [
+    {
+      "name": "visible leader blast radius is inclusive for both platforms, all factions and qualities",
+      "status": "passed",
+      "cases": 96
+    },
+    {
+      "name": "blast hits the visible leader even when the hidden route anchor is outside",
+      "status": "passed"
+    },
+    {
+      "name": "a trailing model alone does not trigger damage to an out-of-radius leader",
+      "status": "passed"
+    },
+    {
+      "name": "friendly moving formations remain protected",
+      "status": "passed"
+    },
+    {
+      "name": "mid-step impacts sample moving leaders at impact time, not the frame endpoint",
+      "status": "passed",
+      "cases": 60
+    },
+    {
+      "name": "near-miss remains a miss, independent of later movement",
+      "status": "passed"
+    },
+    {
+      "name": "intercepted missile cannot deal impact damage",
+      "status": "passed"
+    },
+    {
+      "name": "multiple impacts resolve once each within one frame",
+      "status": "passed"
+    },
+    {
+      "name": "already-due impacts resolve on resume without advancing a full frame first",
+      "status": "passed"
+    },
+    {
+      "name": "v41 heading suspension and physical movement remain exact with the same 1.5-degree error bound",
+      "status": "passed",
+      "frames": 3360,
+      "chatterRatio": 1,
+      "maxHullDegrees": 1.5000000000000002
+    },
+    {
+      "name": "Pause and stale-view resets remain stable",
+      "status": "passed"
+    }
+  ]
+}

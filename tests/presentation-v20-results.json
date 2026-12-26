@@ -1,0 +1,88 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 18,
+  "results": [
+    {
+      "name": "tank, owner 0: delayed followers merge into one parked vehicle with bounded speed",
+      "status": "passed"
+    },
+    {
+      "name": "tank, owner 1: delayed followers merge into one parked vehicle with bounded speed",
+      "status": "passed"
+    },
+    {
+      "name": "tank, owner 2: delayed followers merge into one parked vehicle with bounded speed",
+      "status": "passed"
+    },
+    {
+      "name": "heli, owner 0: delayed followers merge into one parked vehicle with bounded speed",
+      "status": "passed"
+    },
+    {
+      "name": "heli, owner 1: delayed followers merge into one parked vehicle with bounded speed",
+      "status": "passed"
+    },
+    {
+      "name": "heli, owner 2: delayed followers merge into one parked vehicle with bounded speed",
+      "status": "passed"
+    },
+    {
+      "name": "short routes keep unspawned followers invisible until they enter the road",
+      "status": "passed"
+    },
+    {
+      "name": "curved road entries stay continuous all the way to the parking bay",
+      "status": "passed"
+    },
+    {
+      "name": "returning groups start a fresh history on their new path",
+      "status": "passed"
+    },
+    {
+      "name": "pausing the renderer leaves the entire parking state unchanged",
+      "status": "passed"
+    },
+    {
+      "name": "arrivals are bounded and remain cosmetic across save/load",
+      "status": "passed"
+    },
+    {
+      "name": "flag at transform 0.25: high resolution fabric remains at least 19 physical pixels wide",
+      "status": "passed"
+    },
+    {
+      "name": "flag at transform 0.4: high resolution fabric remains at least 19 physical pixels wide",
+      "status": "passed"
+    },
+    {
+      "name": "flag at transform 0.7: high resolution fabric remains at least 19 physical pixels wide",
+      "status": "passed"
+    },
+    {
+      "name": "flag at transform 1: high resolution fabric remains at least 19 physical pixels wide",
+      "status": "passed"
+    },
+    {
+      "name": "flag at transform 2: high resolution fabric remains at least 19 physical pixels wide",
+      "status": "passed"
+    },
+    {
+      "name": "compound finishes survive rotating-weapon tint eviction without rebuilding",
+      "status": "passed"
+    },
+    {
+      "name": "unsupported worker transfers resolve every pending load and preserve a cached full-quality fallback",
+      "status": "passed"
+    }
+  ],
+  "validatedJavaScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+  "priorBundleSha256": "bd7659408e22da315b43dd26eddd935533d8dfabed9d7b82eb5e8fd25377263c",
+  "scope": "These Native Canvas/harness checks extract only the script, and do not load CSS. The final dispatch font/grid correction changed CSS only; the tested script and embedded art are byte-identical. Browser layout checks bind directly to the final whole HTML.",
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

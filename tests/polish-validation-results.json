@@ -1,0 +1,90 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 19,
+  "results": [
+    {
+      "name": "a failed ground assault damages its target and explodes on the very first perimeter-contact tick",
+      "status": "passed"
+    },
+    {
+      "name": "aircraft and neutral assaults use the same immediate contact rule",
+      "status": "passed"
+    },
+    {
+      "name": "convoys outside the contact boundary do not damage or reveal the garrison prematurely",
+      "status": "passed"
+    },
+    {
+      "name": "successful contact transfers strength once and starts the cosmetic parking pose at the actual contact point",
+      "status": "passed"
+    },
+    {
+      "name": "allied garrisons still receive over-capacity reinforcements without a docking delay",
+      "status": "passed"
+    },
+    {
+      "name": "road entrance geometry meets the actual footprint along the immutable tank path in every base shape",
+      "status": "passed"
+    },
+    {
+      "name": "all 154 research programs remain connected with unique cross-branch portals",
+      "status": "passed"
+    },
+    {
+      "name": "tier VI requires its new research and adds capacity, generation and protection for all base types",
+      "status": "passed"
+    },
+    {
+      "name": "all seven tiers and every architectural family have independent native beauty and foreground assets",
+      "status": "passed"
+    },
+    {
+      "name": "tier VI saves import without rescaling existing armies or changing equipped hardware",
+      "status": "passed"
+    },
+    {
+      "name": "cloth waves stay attached to the pole and textures are cached at full flag resolution",
+      "status": "passed"
+    },
+    {
+      "name": "pause screen stops time and resumes without changing the operation",
+      "status": "passed"
+    },
+    {
+      "name": "interactive tutorial advances through real selection, capture, fortification, aircraft and missile actions while preserving campaign progress",
+      "status": "passed"
+    },
+    {
+      "name": "reused Retina background surfaces avoid canvas allocation during smooth panning and zoom",
+      "status": "passed"
+    },
+    {
+      "name": "survivors returning from a cross-type capture stay at their contact position instead of jumping through the base",
+      "status": "passed"
+    },
+    {
+      "name": "a newcomer can complete the entire exercise through ordinary orders without enemy regeneration soft-locks",
+      "status": "passed"
+    },
+    {
+      "name": "new late-game module effects match their advertised additive or multiplicative values",
+      "status": "passed"
+    },
+    {
+      "name": "explicit reset during an exercise cannot resurrect the original operation",
+      "status": "passed"
+    },
+    {
+      "name": "import during an exercise replaces progress and does not restore the training snapshot",
+      "status": "passed"
+    }
+  ],
+  "backend": "Native Canvas; isolated terrain/tutorial groups, successful groups retained across interruption",
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

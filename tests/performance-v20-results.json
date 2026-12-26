@@ -1,0 +1,79 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": true,
+  "scenario": "40 fortified armed bases, four owners; fit view after all compound sheets have been promoted to full native density, simulating a zoom tour. Six deterministic compound-only drawBase frames, rotating weapons; terrain and level activation are excluded to isolate compound cache pressure. No source quality or DPR reduction.",
+  "environment": "Software Chromium at DPR 2, Linux; comparative renderer stress diagnostic, not M3 Pro GPU FPS or a general hardware benchmark.",
+  "results": {
+    "before": {
+      "frames": [
+        20558.19999999972,
+        17424.899999999907,
+        21017.100000000093,
+        27548.599999999627,
+        24598.899999999907,
+        22064.30000000028
+      ],
+      "paintCalls": 288,
+      "paintMs": 131786.80000000354,
+      "before": null,
+      "after": null,
+      "dpr": 2,
+      "scene": {
+        "nodes": 40,
+        "keys": 30
+      },
+      "errors": [],
+      "sha256": "896f211f7eab56bd260622caee87feb9287fefa20612772d2f59986f96fe3adf"
+    },
+    "after": {
+      "frames": [
+        3415.5999999998603,
+        16.799999999813735,
+        27.300000000046566,
+        21.5,
+        32.800000000046566,
+        31.399999999906868
+      ],
+      "paintCalls": 0,
+      "paintMs": 0,
+      "before": {
+        "pixels": 34548862,
+        "budget": 83886080,
+        "entries": 104,
+        "queued": 0,
+        "pending": 0,
+        "builds": 104,
+        "synchronous": 0,
+        "evictions": 0,
+        "errors": 0,
+        "worker": true
+      },
+      "after": {
+        "pixels": 34548862,
+        "budget": 83886080,
+        "entries": 104,
+        "queued": 0,
+        "pending": 0,
+        "builds": 104,
+        "synchronous": 0,
+        "evictions": 0,
+        "errors": 0,
+        "worker": true
+      },
+      "dpr": 2,
+      "scene": {
+        "nodes": 40,
+        "keys": 30
+      },
+      "errors": [],
+      "sha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf"
+    }
+  },
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

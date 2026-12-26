@@ -1,0 +1,755 @@
+{
+  "bundleSha256": "d8afe97b90fdf82cab5395574392e057dc4e4ed6b6867fe05a0e228f43e6b7c8",
+  "cases": [
+    {
+      "mission": 0,
+      "difficulty": "relaxed",
+      "sha256": "c893b0f69d3278b590df4485ccd81395650b978cc46a4335e8df5cfeb6be2251"
+    },
+    {
+      "mission": 1,
+      "difficulty": "relaxed",
+      "sha256": "8a446c914d708c4eed31bed63c224604d47230854f3936dd935cf242fd095ad5"
+    },
+    {
+      "mission": 2,
+      "difficulty": "relaxed",
+      "sha256": "8c265e8fb271166a3bf0d4de0440108f99799d78ba91c0d8c0e6d5d8a5141dca"
+    },
+    {
+      "mission": 3,
+      "difficulty": "relaxed",
+      "sha256": "0c7d9cc954ca12ea6965d3acc2169798e38270f19d626431b8cd38cd9fff3af8"
+    },
+    {
+      "mission": 4,
+      "difficulty": "relaxed",
+      "sha256": "2a1afdce0e1e064f96ea5bc79ffca45fd310f4cd774fbb7f9a737786ca0fd4f5"
+    },
+    {
+      "mission": 5,
+      "difficulty": "relaxed",
+      "sha256": "8ab8b22584748fb90dcaddb1107709cd401ef45eb6e656bd8b23cbe289da59a4"
+    },
+    {
+      "mission": 6,
+      "difficulty": "relaxed",
+      "sha256": "becca094b83202ca9acac9eaa3a9528758f5e0edd484833910d9f21b3c942105"
+    },
+    {
+      "mission": 7,
+      "difficulty": "relaxed",
+      "sha256": "9fb142f45bc24d961c4ced73e77b265a7a83592de03cbc35047f5e0a98c1c817"
+    },
+    {
+      "mission": 8,
+      "difficulty": "relaxed",
+      "sha256": "3689c24c94b76835cecebf429ce75e48a63845ecc60a6fb943000dcd3c7c9032"
+    },
+    {
+      "mission": 9,
+      "difficulty": "relaxed",
+      "sha256": "957c0f318fcfed47bab728be577f96ef63aacc415bf3a02f2f7f97c764cfb2e4"
+    },
+    {
+      "mission": 10,
+      "difficulty": "relaxed",
+      "sha256": "29ac35259fce3a89f0788d95a70d8c0ce9a5707ab12423a3ae319d31447c703a"
+    },
+    {
+      "mission": 11,
+      "difficulty": "relaxed",
+      "sha256": "9b5a48c5e2b6d349f623c9e8975ed59592465df991bd026cbc1d37792ebfeb6b"
+    },
+    {
+      "mission": 12,
+      "difficulty": "relaxed",
+      "sha256": "b8cdc203b4c9c2c7de1c09310c3120fcda3cb920802677dd0a1a1ef85d8ea397"
+    },
+    {
+      "mission": 13,
+      "difficulty": "relaxed",
+      "sha256": "c18b89bedc1a2cda4df81a0dc565b5ba525af40bd369567b1b69ec1f6e07a7c9"
+    },
+    {
+      "mission": 14,
+      "difficulty": "relaxed",
+      "sha256": "3231dc2ba849bbe6de22ed371fefc9261399b8178cbcbf6fe5d7a4ca8f8ffd41"
+    },
+    {
+      "mission": 15,
+      "difficulty": "relaxed",
+      "sha256": "30ba31f766d301930d1874fad332b875fcf6b33fcc97d85bee1ca40f99846847"
+    },
+    {
+      "mission": 16,
+      "difficulty": "relaxed",
+      "sha256": "141fda0d004327afdf14c78e721278ff88953600c357fd9aa852dd2b82c226ec"
+    },
+    {
+      "mission": 17,
+      "difficulty": "relaxed",
+      "sha256": "3af1ffa2ac18e7239a1b96dcb8a46b596fff16866024f6c318230d3ea09703cd"
+    },
+    {
+      "mission": 18,
+      "difficulty": "relaxed",
+      "sha256": "318179064bf7d1400e3741d39324c9d9b0a2178c34a5050dfc0b100272a4ec0c"
+    },
+    {
+      "mission": 19,
+      "difficulty": "relaxed",
+      "sha256": "6cb7726df2ddca457aac543dc2d7a00aa744a8d6e0c67fa84b99cc3daef60cad"
+    },
+    {
+      "mission": 20,
+      "difficulty": "relaxed",
+      "sha256": "2c1c61ffcfff19476ba46e94e104580b9161116f64574b964a82fbfa09240afc"
+    },
+    {
+      "mission": 21,
+      "difficulty": "relaxed",
+      "sha256": "f2526571ee4289e8bb286c30b777ee0a55a0c7587f60f6a8765ec7797d0838f9"
+    },
+    {
+      "mission": 22,
+      "difficulty": "relaxed",
+      "sha256": "0a74992d6bc392128317754066db2877f352ff9d919d11bfb4a4b2afc6eadbde"
+    },
+    {
+      "mission": 23,
+      "difficulty": "relaxed",
+      "sha256": "a6549f4957e341156001a54279918fd2267f1d479b59ff259dd050e63e47c8d5"
+    },
+    {
+      "mission": 24,
+      "difficulty": "relaxed",
+      "sha256": "4bf158495e063a0ee478f14894e91f9842a0f9fcfec3bdaa5bf3a76c013e273c"
+    },
+    {
+      "mission": 25,
+      "difficulty": "relaxed",
+      "sha256": "daed2fcecdbc44b1528875e40174cfb4f786ceacdcfe852f43650d21feac5780"
+    },
+    {
+      "mission": 26,
+      "difficulty": "relaxed",
+      "sha256": "991cae08b4ac5d3a9e77ecb799b7b0bb84dc163272a95457d134a2f6b5c82fa3"
+    },
+    {
+      "mission": 27,
+      "difficulty": "relaxed",
+      "sha256": "48b8021bc1e5d242d70d75b655ecfc15c8fd7782b2c41a00e2fbec0a54b51667"
+    },
+    {
+      "mission": 28,
+      "difficulty": "relaxed",
+      "sha256": "7a08af8ddf004fb0c527eda50f0cbd2df5fb2ddbf30124bfc6918a250ac11a94"
+    },
+    {
+      "mission": 29,
+      "difficulty": "relaxed",
+      "sha256": "e43a620627ddfdcd7646f7db5df16272992976ab88cba08238380175c76261a3"
+    },
+    {
+      "mission": 30,
+      "difficulty": "relaxed",
+      "sha256": "822b8151871a7701b2c6f8cea4fa798075586e4d4a86d73d47ea7ca7e3f53d7f"
+    },
+    {
+      "mission": 31,
+      "difficulty": "relaxed",
+      "sha256": "fe6f69a8949da2daa876ae9e5d0d14bdc79c4d430c1ccb5c34d09df7046c7758"
+    },
+    {
+      "mission": 32,
+      "difficulty": "relaxed",
+      "sha256": "329e3b2ca6f4cee6b85cba16e491beaf1088b7a557e0bd3e5fc4b809cd171b98"
+    },
+    {
+      "mission": 33,
+      "difficulty": "relaxed",
+      "sha256": "b8c7e61cca936f5780b3a5b88197d5f9cf430b7cfa5b232a4c3e2dc5686bf4b5"
+    },
+    {
+      "mission": 34,
+      "difficulty": "relaxed",
+      "sha256": "bd078fac0a142862cfc6c0e5c7d9c8e00e28f5265143b5277d00f44a295d3a0a"
+    },
+    {
+      "mission": 35,
+      "difficulty": "relaxed",
+      "sha256": "5a963ae575c37df499e3bec85c057d8c3112073f1ddf46ce39a4c6cb1e5ae578"
+    },
+    {
+      "mission": 36,
+      "difficulty": "relaxed",
+      "sha256": "bdd7a5410dd5bf8f53a2e69dfe9877841bc6919aca7f37c848bb01c49db0b06a"
+    },
+    {
+      "mission": 37,
+      "difficulty": "relaxed",
+      "sha256": "2e0bb3b9daa46fe690bc692e6c422269d7dda3ac38177d0a547af4197d535407"
+    },
+    {
+      "mission": 38,
+      "difficulty": "relaxed",
+      "sha256": "9ff0eb57ebe1e01e7c719956137887032da27a1ee9a13edb5eb384ee9c1200f8"
+    },
+    {
+      "mission": 39,
+      "difficulty": "relaxed",
+      "sha256": "8e88ef3cf745dcaefec4124f263e3afd0ee57c34da25518141ae1452e590a8d7"
+    },
+    {
+      "mission": 40,
+      "difficulty": "relaxed",
+      "sha256": "da2e41381f670413968945b9b6197e0bb7258f5a9aa5dc2d774b0baa29daf993"
+    },
+    {
+      "mission": 41,
+      "difficulty": "relaxed",
+      "sha256": "6ea0eed524573d9af870a55961df1391f87e863214f18ba2bddae1c40f099a3e"
+    },
+    {
+      "mission": 42,
+      "difficulty": "relaxed",
+      "sha256": "0dd92cd82b1307eb96fd7db20cd4269de9743d210f16c666819edc8e24f981d4"
+    },
+    {
+      "mission": 43,
+      "difficulty": "relaxed",
+      "sha256": "b445fcfb8c82e1881093876658133cb22524ba0523c0e35449b72c13c2d4722e"
+    },
+    {
+      "mission": 44,
+      "difficulty": "relaxed",
+      "sha256": "2205ad5a20b0bb4f197228c4e7b1029b5f1923c4e19195d44fdf5ee8ec79874a"
+    },
+    {
+      "mission": 45,
+      "difficulty": "relaxed",
+      "sha256": "2300271f5e9cb735f579450da5f7b25d06e81de927155b10f5bccefd3304b0a9"
+    },
+    {
+      "mission": 46,
+      "difficulty": "relaxed",
+      "sha256": "9914192e04ac6f2605fac0f5a63e4192514b04ef5f2d0d62b4d9016ac5bff362"
+    },
+    {
+      "mission": 47,
+      "difficulty": "relaxed",
+      "sha256": "f28d67424d65379e456ef3007277e33d59a5fbf596f86ea6a9a07507d9446bfb"
+    },
+    {
+      "mission": 48,
+      "difficulty": "relaxed",
+      "sha256": "4693200e99f1932d34efdda8566fff3d57c535ffaa03c6f881d1a4539602750d"
+    },
+    {
+      "mission": 49,
+      "difficulty": "relaxed",
+      "sha256": "b7a0fc70695facdb4044a36677931cb62834a298aa416c9b19b9902708a5ea18"
+    },
+    {
+      "mission": 0,
+      "difficulty": "balanced",
+      "sha256": "c893b0f69d3278b590df4485ccd81395650b978cc46a4335e8df5cfeb6be2251"
+    },
+    {
+      "mission": 1,
+      "difficulty": "balanced",
+      "sha256": "8a446c914d708c4eed31bed63c224604d47230854f3936dd935cf242fd095ad5"
+    },
+    {
+      "mission": 2,
+      "difficulty": "balanced",
+      "sha256": "8c265e8fb271166a3bf0d4de0440108f99799d78ba91c0d8c0e6d5d8a5141dca"
+    },
+    {
+      "mission": 3,
+      "difficulty": "balanced",
+      "sha256": "0c7d9cc954ca12ea6965d3acc2169798e38270f19d626431b8cd38cd9fff3af8"
+    },
+    {
+      "mission": 4,
+      "difficulty": "balanced",
+      "sha256": "2a1afdce0e1e064f96ea5bc79ffca45fd310f4cd774fbb7f9a737786ca0fd4f5"
+    },
+    {
+      "mission": 5,
+      "difficulty": "balanced",
+      "sha256": "8ab8b22584748fb90dcaddb1107709cd401ef45eb6e656bd8b23cbe289da59a4"
+    },
+    {
+      "mission": 6,
+      "difficulty": "balanced",
+      "sha256": "becca094b83202ca9acac9eaa3a9528758f5e0edd484833910d9f21b3c942105"
+    },
+    {
+      "mission": 7,
+      "difficulty": "balanced",
+      "sha256": "9fb142f45bc24d961c4ced73e77b265a7a83592de03cbc35047f5e0a98c1c817"
+    },
+    {
+      "mission": 8,
+      "difficulty": "balanced",
+      "sha256": "3689c24c94b76835cecebf429ce75e48a63845ecc60a6fb943000dcd3c7c9032"
+    },
+    {
+      "mission": 9,
+      "difficulty": "balanced",
+      "sha256": "957c0f318fcfed47bab728be577f96ef63aacc415bf3a02f2f7f97c764cfb2e4"
+    },
+    {
+      "mission": 10,
+      "difficulty": "balanced",
+      "sha256": "29ac35259fce3a89f0788d95a70d8c0ce9a5707ab12423a3ae319d31447c703a"
+    },
+    {
+      "mission": 11,
+      "difficulty": "balanced",
+      "sha256": "9b5a48c5e2b6d349f623c9e8975ed59592465df991bd026cbc1d37792ebfeb6b"
+    },
+    {
+      "mission": 12,
+      "difficulty": "balanced",
+      "sha256": "b8cdc203b4c9c2c7de1c09310c3120fcda3cb920802677dd0a1a1ef85d8ea397"
+    },
+    {
+      "mission": 13,
+      "difficulty": "balanced",
+      "sha256": "c18b89bedc1a2cda4df81a0dc565b5ba525af40bd369567b1b69ec1f6e07a7c9"
+    },
+    {
+      "mission": 14,
+      "difficulty": "balanced",
+      "sha256": "3231dc2ba849bbe6de22ed371fefc9261399b8178cbcbf6fe5d7a4ca8f8ffd41"
+    },
+    {
+      "mission": 15,
+      "difficulty": "balanced",
+      "sha256": "30ba31f766d301930d1874fad332b875fcf6b33fcc97d85bee1ca40f99846847"
+    },
+    {
+      "mission": 16,
+      "difficulty": "balanced",
+      "sha256": "141fda0d004327afdf14c78e721278ff88953600c357fd9aa852dd2b82c226ec"
+    },
+    {
+      "mission": 17,
+      "difficulty": "balanced",
+      "sha256": "3af1ffa2ac18e7239a1b96dcb8a46b596fff16866024f6c318230d3ea09703cd"
+    },
+    {
+      "mission": 18,
+      "difficulty": "balanced",
+      "sha256": "318179064bf7d1400e3741d39324c9d9b0a2178c34a5050dfc0b100272a4ec0c"
+    },
+    {
+      "mission": 19,
+      "difficulty": "balanced",
+      "sha256": "6cb7726df2ddca457aac543dc2d7a00aa744a8d6e0c67fa84b99cc3daef60cad"
+    },
+    {
+      "mission": 20,
+      "difficulty": "balanced",
+      "sha256": "2c1c61ffcfff19476ba46e94e104580b9161116f64574b964a82fbfa09240afc"
+    },
+    {
+      "mission": 21,
+      "difficulty": "balanced",
+      "sha256": "f2526571ee4289e8bb286c30b777ee0a55a0c7587f60f6a8765ec7797d0838f9"
+    },
+    {
+      "mission": 22,
+      "difficulty": "balanced",
+      "sha256": "0a74992d6bc392128317754066db2877f352ff9d919d11bfb4a4b2afc6eadbde"
+    },
+    {
+      "mission": 23,
+      "difficulty": "balanced",
+      "sha256": "a6549f4957e341156001a54279918fd2267f1d479b59ff259dd050e63e47c8d5"
+    },
+    {
+      "mission": 24,
+      "difficulty": "balanced",
+      "sha256": "4bf158495e063a0ee478f14894e91f9842a0f9fcfec3bdaa5bf3a76c013e273c"
+    },
+    {
+      "mission": 25,
+      "difficulty": "balanced",
+      "sha256": "daed2fcecdbc44b1528875e40174cfb4f786ceacdcfe852f43650d21feac5780"
+    },
+    {
+      "mission": 26,
+      "difficulty": "balanced",
+      "sha256": "991cae08b4ac5d3a9e77ecb799b7b0bb84dc163272a95457d134a2f6b5c82fa3"
+    },
+    {
+      "mission": 27,
+      "difficulty": "balanced",
+      "sha256": "48b8021bc1e5d242d70d75b655ecfc15c8fd7782b2c41a00e2fbec0a54b51667"
+    },
+    {
+      "mission": 28,
+      "difficulty": "balanced",
+      "sha256": "7a08af8ddf004fb0c527eda50f0cbd2df5fb2ddbf30124bfc6918a250ac11a94"
+    },
+    {
+      "mission": 29,
+      "difficulty": "balanced",
+      "sha256": "e43a620627ddfdcd7646f7db5df16272992976ab88cba08238380175c76261a3"
+    },
+    {
+      "mission": 30,
+      "difficulty": "balanced",
+      "sha256": "822b8151871a7701b2c6f8cea4fa798075586e4d4a86d73d47ea7ca7e3f53d7f"
+    },
+    {
+      "mission": 31,
+      "difficulty": "balanced",
+      "sha256": "fe6f69a8949da2daa876ae9e5d0d14bdc79c4d430c1ccb5c34d09df7046c7758"
+    },
+    {
+      "mission": 32,
+      "difficulty": "balanced",
+      "sha256": "329e3b2ca6f4cee6b85cba16e491beaf1088b7a557e0bd3e5fc4b809cd171b98"
+    },
+    {
+      "mission": 33,
+      "difficulty": "balanced",
+      "sha256": "b8c7e61cca936f5780b3a5b88197d5f9cf430b7cfa5b232a4c3e2dc5686bf4b5"
+    },
+    {
+      "mission": 34,
+      "difficulty": "balanced",
+      "sha256": "bd078fac0a142862cfc6c0e5c7d9c8e00e28f5265143b5277d00f44a295d3a0a"
+    },
+    {
+      "mission": 35,
+      "difficulty": "balanced",
+      "sha256": "5a963ae575c37df499e3bec85c057d8c3112073f1ddf46ce39a4c6cb1e5ae578"
+    },
+    {
+      "mission": 36,
+      "difficulty": "balanced",
+      "sha256": "bdd7a5410dd5bf8f53a2e69dfe9877841bc6919aca7f37c848bb01c49db0b06a"
+    },
+    {
+      "mission": 37,
+      "difficulty": "balanced",
+      "sha256": "2e0bb3b9daa46fe690bc692e6c422269d7dda3ac38177d0a547af4197d535407"
+    },
+    {
+      "mission": 38,
+      "difficulty": "balanced",
+      "sha256": "9ff0eb57ebe1e01e7c719956137887032da27a1ee9a13edb5eb384ee9c1200f8"
+    },
+    {
+      "mission": 39,
+      "difficulty": "balanced",
+      "sha256": "8e88ef3cf745dcaefec4124f263e3afd0ee57c34da25518141ae1452e590a8d7"
+    },
+    {
+      "mission": 40,
+      "difficulty": "balanced",
+      "sha256": "da2e41381f670413968945b9b6197e0bb7258f5a9aa5dc2d774b0baa29daf993"
+    },
+    {
+      "mission": 41,
+      "difficulty": "balanced",
+      "sha256": "6ea0eed524573d9af870a55961df1391f87e863214f18ba2bddae1c40f099a3e"
+    },
+    {
+      "mission": 42,
+      "difficulty": "balanced",
+      "sha256": "0dd92cd82b1307eb96fd7db20cd4269de9743d210f16c666819edc8e24f981d4"
+    },
+    {
+      "mission": 43,
+      "difficulty": "balanced",
+      "sha256": "b445fcfb8c82e1881093876658133cb22524ba0523c0e35449b72c13c2d4722e"
+    },
+    {
+      "mission": 44,
+      "difficulty": "balanced",
+      "sha256": "2205ad5a20b0bb4f197228c4e7b1029b5f1923c4e19195d44fdf5ee8ec79874a"
+    },
+    {
+      "mission": 45,
+      "difficulty": "balanced",
+      "sha256": "2300271f5e9cb735f579450da5f7b25d06e81de927155b10f5bccefd3304b0a9"
+    },
+    {
+      "mission": 46,
+      "difficulty": "balanced",
+      "sha256": "9914192e04ac6f2605fac0f5a63e4192514b04ef5f2d0d62b4d9016ac5bff362"
+    },
+    {
+      "mission": 47,
+      "difficulty": "balanced",
+      "sha256": "f28d67424d65379e456ef3007277e33d59a5fbf596f86ea6a9a07507d9446bfb"
+    },
+    {
+      "mission": 48,
+      "difficulty": "balanced",
+      "sha256": "4693200e99f1932d34efdda8566fff3d57c535ffaa03c6f881d1a4539602750d"
+    },
+    {
+      "mission": 49,
+      "difficulty": "balanced",
+      "sha256": "b7a0fc70695facdb4044a36677931cb62834a298aa416c9b19b9902708a5ea18"
+    },
+    {
+      "mission": 0,
+      "difficulty": "veteran",
+      "sha256": "c893b0f69d3278b590df4485ccd81395650b978cc46a4335e8df5cfeb6be2251"
+    },
+    {
+      "mission": 1,
+      "difficulty": "veteran",
+      "sha256": "8a446c914d708c4eed31bed63c224604d47230854f3936dd935cf242fd095ad5"
+    },
+    {
+      "mission": 2,
+      "difficulty": "veteran",
+      "sha256": "8c265e8fb271166a3bf0d4de0440108f99799d78ba91c0d8c0e6d5d8a5141dca"
+    },
+    {
+      "mission": 3,
+      "difficulty": "veteran",
+      "sha256": "0c7d9cc954ca12ea6965d3acc2169798e38270f19d626431b8cd38cd9fff3af8"
+    },
+    {
+      "mission": 4,
+      "difficulty": "veteran",
+      "sha256": "2a1afdce0e1e064f96ea5bc79ffca45fd310f4cd774fbb7f9a737786ca0fd4f5"
+    },
+    {
+      "mission": 5,
+      "difficulty": "veteran",
+      "sha256": "8ab8b22584748fb90dcaddb1107709cd401ef45eb6e656bd8b23cbe289da59a4"
+    },
+    {
+      "mission": 6,
+      "difficulty": "veteran",
+      "sha256": "becca094b83202ca9acac9eaa3a9528758f5e0edd484833910d9f21b3c942105"
+    },
+    {
+      "mission": 7,
+      "difficulty": "veteran",
+      "sha256": "9fb142f45bc24d961c4ced73e77b265a7a83592de03cbc35047f5e0a98c1c817"
+    },
+    {
+      "mission": 8,
+      "difficulty": "veteran",
+      "sha256": "3689c24c94b76835cecebf429ce75e48a63845ecc60a6fb943000dcd3c7c9032"
+    },
+    {
+      "mission": 9,
+      "difficulty": "veteran",
+      "sha256": "957c0f318fcfed47bab728be577f96ef63aacc415bf3a02f2f7f97c764cfb2e4"
+    },
+    {
+      "mission": 10,
+      "difficulty": "veteran",
+      "sha256": "29ac35259fce3a89f0788d95a70d8c0ce9a5707ab12423a3ae319d31447c703a"
+    },
+    {
+      "mission": 11,
+      "difficulty": "veteran",
+      "sha256": "9b5a48c5e2b6d349f623c9e8975ed59592465df991bd026cbc1d37792ebfeb6b"
+    },
+    {
+      "mission": 12,
+      "difficulty": "veteran",
+      "sha256": "b8cdc203b4c9c2c7de1c09310c3120fcda3cb920802677dd0a1a1ef85d8ea397"
+    },
+    {
+      "mission": 13,
+      "difficulty": "veteran",
+      "sha256": "c18b89bedc1a2cda4df81a0dc565b5ba525af40bd369567b1b69ec1f6e07a7c9"
+    },
+    {
+      "mission": 14,
+      "difficulty": "veteran",
+      "sha256": "3231dc2ba849bbe6de22ed371fefc9261399b8178cbcbf6fe5d7a4ca8f8ffd41"
+    },
+    {
+      "mission": 15,
+      "difficulty": "veteran",
+      "sha256": "30ba31f766d301930d1874fad332b875fcf6b33fcc97d85bee1ca40f99846847"
+    },
+    {
+      "mission": 16,
+      "difficulty": "veteran",
+      "sha256": "141fda0d004327afdf14c78e721278ff88953600c357fd9aa852dd2b82c226ec"
+    },
+    {
+      "mission": 17,
+      "difficulty": "veteran",
+      "sha256": "3af1ffa2ac18e7239a1b96dcb8a46b596fff16866024f6c318230d3ea09703cd"
+    },
+    {
+      "mission": 18,
+      "difficulty": "veteran",
+      "sha256": "318179064bf7d1400e3741d39324c9d9b0a2178c34a5050dfc0b100272a4ec0c"
+    },
+    {
+      "mission": 19,
+      "difficulty": "veteran",
+      "sha256": "6cb7726df2ddca457aac543dc2d7a00aa744a8d6e0c67fa84b99cc3daef60cad"
+    },
+    {
+      "mission": 20,
+      "difficulty": "veteran",
+      "sha256": "2c1c61ffcfff19476ba46e94e104580b9161116f64574b964a82fbfa09240afc"
+    },
+    {
+      "mission": 21,
+      "difficulty": "veteran",
+      "sha256": "f2526571ee4289e8bb286c30b777ee0a55a0c7587f60f6a8765ec7797d0838f9"
+    },
+    {
+      "mission": 22,
+      "difficulty": "veteran",
+      "sha256": "0a74992d6bc392128317754066db2877f352ff9d919d11bfb4a4b2afc6eadbde"
+    },
+    {
+      "mission": 23,
+      "difficulty": "veteran",
+      "sha256": "a6549f4957e341156001a54279918fd2267f1d479b59ff259dd050e63e47c8d5"
+    },
+    {
+      "mission": 24,
+      "difficulty": "veteran",
+      "sha256": "4bf158495e063a0ee478f14894e91f9842a0f9fcfec3bdaa5bf3a76c013e273c"
+    },
+    {
+      "mission": 25,
+      "difficulty": "veteran",
+      "sha256": "daed2fcecdbc44b1528875e40174cfb4f786ceacdcfe852f43650d21feac5780"
+    },
+    {
+      "mission": 26,
+      "difficulty": "veteran",
+      "sha256": "991cae08b4ac5d3a9e77ecb799b7b0bb84dc163272a95457d134a2f6b5c82fa3"
+    },
+    {
+      "mission": 27,
+      "difficulty": "veteran",
+      "sha256": "48b8021bc1e5d242d70d75b655ecfc15c8fd7782b2c41a00e2fbec0a54b51667"
+    },
+    {
+      "mission": 28,
+      "difficulty": "veteran",
+      "sha256": "7a08af8ddf004fb0c527eda50f0cbd2df5fb2ddbf30124bfc6918a250ac11a94"
+    },
+    {
+      "mission": 29,
+      "difficulty": "veteran",
+      "sha256": "e43a620627ddfdcd7646f7db5df16272992976ab88cba08238380175c76261a3"
+    },
+    {
+      "mission": 30,
+      "difficulty": "veteran",
+      "sha256": "822b8151871a7701b2c6f8cea4fa798075586e4d4a86d73d47ea7ca7e3f53d7f"
+    },
+    {
+      "mission": 31,
+      "difficulty": "veteran",
+      "sha256": "fe6f69a8949da2daa876ae9e5d0d14bdc79c4d430c1ccb5c34d09df7046c7758"
+    },
+    {
+      "mission": 32,
+      "difficulty": "veteran",
+      "sha256": "329e3b2ca6f4cee6b85cba16e491beaf1088b7a557e0bd3e5fc4b809cd171b98"
+    },
+    {
+      "mission": 33,
+      "difficulty": "veteran",
+      "sha256": "b8c7e61cca936f5780b3a5b88197d5f9cf430b7cfa5b232a4c3e2dc5686bf4b5"
+    },
+    {
+      "mission": 34,
+      "difficulty": "veteran",
+      "sha256": "bd078fac0a142862cfc6c0e5c7d9c8e00e28f5265143b5277d00f44a295d3a0a"
+    },
+    {
+      "mission": 35,
+      "difficulty": "veteran",
+      "sha256": "5a963ae575c37df499e3bec85c057d8c3112073f1ddf46ce39a4c6cb1e5ae578"
+    },
+    {
+      "mission": 36,
+      "difficulty": "veteran",
+      "sha256": "bdd7a5410dd5bf8f53a2e69dfe9877841bc6919aca7f37c848bb01c49db0b06a"
+    },
+    {
+      "mission": 37,
+      "difficulty": "veteran",
+      "sha256": "2e0bb3b9daa46fe690bc692e6c422269d7dda3ac38177d0a547af4197d535407"
+    },
+    {
+      "mission": 38,
+      "difficulty": "veteran",
+      "sha256": "9ff0eb57ebe1e01e7c719956137887032da27a1ee9a13edb5eb384ee9c1200f8"
+    },
+    {
+      "mission": 39,
+      "difficulty": "veteran",
+      "sha256": "8e88ef3cf745dcaefec4124f263e3afd0ee57c34da25518141ae1452e590a8d7"
+    },
+    {
+      "mission": 40,
+      "difficulty": "veteran",
+      "sha256": "da2e41381f670413968945b9b6197e0bb7258f5a9aa5dc2d774b0baa29daf993"
+    },
+    {
+      "mission": 41,
+      "difficulty": "veteran",
+      "sha256": "6ea0eed524573d9af870a55961df1391f87e863214f18ba2bddae1c40f099a3e"
+    },
+    {
+      "mission": 42,
+      "difficulty": "veteran",
+      "sha256": "0dd92cd82b1307eb96fd7db20cd4269de9743d210f16c666819edc8e24f981d4"
+    },
+    {
+      "mission": 43,
+      "difficulty": "veteran",
+      "sha256": "b445fcfb8c82e1881093876658133cb22524ba0523c0e35449b72c13c2d4722e"
+    },
+    {
+      "mission": 44,
+      "difficulty": "veteran",
+      "sha256": "2205ad5a20b0bb4f197228c4e7b1029b5f1923c4e19195d44fdf5ee8ec79874a"
+    },
+    {
+      "mission": 45,
+      "difficulty": "veteran",
+      "sha256": "2300271f5e9cb735f579450da5f7b25d06e81de927155b10f5bccefd3304b0a9"
+    },
+    {
+      "mission": 46,
+      "difficulty": "veteran",
+      "sha256": "9914192e04ac6f2605fac0f5a63e4192514b04ef5f2d0d62b4d9016ac5bff362"
+    },
+    {
+      "mission": 47,
+      "difficulty": "veteran",
+      "sha256": "f28d67424d65379e456ef3007277e33d59a5fbf596f86ea6a9a07507d9446bfb"
+    },
+    {
+      "mission": 48,
+      "difficulty": "veteran",
+      "sha256": "4693200e99f1932d34efdda8566fff3d57c535ffaa03c6f881d1a4539602750d"
+    },
+    {
+      "mission": 49,
+      "difficulty": "veteran",
+      "sha256": "b7a0fc70695facdb4044a36677931cb62834a298aa416c9b19b9902708a5ea18"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": "23.0.0",
+  "bundleSha256": "8f61901b590e25cf69f0889407c712d0e0c72a76856d97f6377cf36e787e275d",
+  "passed": true,
+  "baseline": "Delivered v22 source hashes",
+  "changedModules": [
+    "missiles-v22.js",
+    "assembled-game.js",
+    "arsenal-v9.js",
+    "balance-v14.js",
+    "pause-v14.js",
+    "defenses-v10.js",
+    "theater-ui.js",
+    "model-renderer.js",
+    "deck-v20.js",
+    "readability-v15.js",
+    "index.html",
+    "command-v11.js",
+    "interface-v22.js",
+    "research-v14.js",
+    "arrivals-v9.js",
+    "terrain-hd.js",
+    "missile-config-v22.js"
+  ],
+  "newModules": [
+    "ai-missiles-v23.js",
+    "interface-v23.css",
+    "interface-v23.js",
+    "terrain-surround-v23.js"
+  ],
+  "protectedModules": [
+    "motion.js",
+    "tactics.js",
+    "operations.js",
+    "theater.js",
+    "road-doctrine.js",
+    "persistence.js",
+    "topology-v16.js",
+    "ai-v12.js",
+    "research-v21-config.js",
+    "materials-v20.js",
+    "retina-v17.js",
+    "tank-details-v21.js",
+    "flags-v14.js",
+    "training-v14.js",
+    "silo-launch-v22.js",
+    "garrisons-v22.js",
+    "base-definition-v18.js",
+    "hardpoints-v19.js",
+    "battle-effects.js"
+  ],
+  "note": "Intentional changes: interface presentation, cosmetic convoy timing, complete edge scenery, missile production cycles and silo fortification production, bounded missile AI targeting. Core routing, movement, capture, mobile AI, damage rules, native assets, worker budgets and training remain unchanged."
+}

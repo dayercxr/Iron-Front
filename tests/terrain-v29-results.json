@@ -1,0 +1,960 @@
+{
+  "version": "29.0.0",
+  "bundleSha256": "b9eb9293801a3120dcb5ac4158ca4aab63276804f4eb2d20110dcd53c1f3060d",
+  "passed": 8,
+  "results": [
+    {
+      "name": "the delivered v27 reproduces long black joins at fractional native-pixel world boundaries",
+      "status": "passed",
+      "baseline": {
+        "seed": 101,
+        "biome": "desert",
+        "w": 1801,
+        "h": 1121,
+        "nativeWidth": 5853,
+        "nativeHeight": 3333,
+        "ratio": 2.25,
+        "tile": 1024,
+        "generationMs": 1153.8999999994412,
+        "lines": [
+          {
+            "axis": "x",
+            "at": 898,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 4950,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 899,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 4951,
+            "run": 2
+          },
+          {
+            "axis": "x",
+            "at": 900,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 4952,
+            "run": 2171
+          },
+          {
+            "axis": "x",
+            "at": 901,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 4953,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 902,
+            "run": 1
+          },
+          {
+            "axis": "x",
+            "at": 4954,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 403,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 2925,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 404,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 2926,
+            "run": 2
+          },
+          {
+            "axis": "y",
+            "at": 405,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 2927,
+            "run": 1591
+          },
+          {
+            "axis": "y",
+            "at": 406,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 2928,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 407,
+            "run": 1
+          },
+          {
+            "axis": "y",
+            "at": 2929,
+            "run": 1
+          }
+        ],
+        "scaled": [
+          {
+            "scale": 0.28,
+            "max": 0
+          },
+          {
+            "scale": 0.55,
+            "max": 0
+          },
+          {
+            "scale": 0.83,
+            "max": 0
+          },
+          {
+            "scale": 1.17,
+            "max": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "desert preserves native terrain density without black horizontal/vertical joins at fractional zooms and offsets",
+      "status": "passed"
+    },
+    {
+      "name": "green preserves native terrain density without black horizontal/vertical joins at fractional zooms and offsets",
+      "status": "passed"
+    },
+    {
+      "name": "snow preserves native terrain density without black horizontal/vertical joins at fractional zooms and offsets",
+      "status": "passed"
+    },
+    {
+      "name": "ash preserves native terrain density without black horizontal/vertical joins at fractional zooms and offsets",
+      "status": "passed"
+    },
+    {
+      "name": "urban preserves native terrain density without black horizontal/vertical joins at fractional zooms and offsets",
+      "status": "passed"
+    },
+    {
+      "name": "coast preserves native terrain density without black horizontal/vertical joins at fractional zooms and offsets",
+      "status": "passed"
+    },
+    {
+      "name": "six biome generation/zoom checks produce no browser errors",
+      "status": "passed"
+    }
+  ],
+  "cases": [
+    {
+      "seed": 101,
+      "biome": "desert",
+      "w": 1801,
+      "h": 1121,
+      "nativeWidth": 5853,
+      "nativeHeight": 3333,
+      "ratio": 2.25,
+      "tile": 1024,
+      "generationMs": 870.4000000003725,
+      "lines": [
+        {
+          "axis": "x",
+          "at": 898,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4950,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 899,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4951,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 900,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4952,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 901,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4953,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 902,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4954,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 403,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2925,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 404,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2926,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 405,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2927,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 406,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2928,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 407,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2929,
+          "run": 0
+        }
+      ],
+      "scaled": [
+        {
+          "scale": 0.28,
+          "max": 0
+        },
+        {
+          "scale": 0.55,
+          "max": 0
+        },
+        {
+          "scale": 0.83,
+          "max": 0
+        },
+        {
+          "scale": 1.17,
+          "max": 0
+        }
+      ]
+    },
+    {
+      "seed": 110,
+      "biome": "green",
+      "w": 2903,
+      "h": 1771,
+      "nativeWidth": 8332,
+      "nativeHeight": 4795,
+      "ratio": 2.25,
+      "tile": 1024,
+      "generationMs": 1575,
+      "lines": [
+        {
+          "axis": "x",
+          "at": 898,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 7429,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 899,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 7430,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 900,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 7431,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 901,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 7432,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 902,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 7433,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 403,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 4387,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 404,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 4388,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 405,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 4389,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 406,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 4390,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 407,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 4391,
+          "run": 0
+        }
+      ],
+      "scaled": [
+        {
+          "scale": 0.28,
+          "max": 0
+        },
+        {
+          "scale": 0.55,
+          "max": 0
+        },
+        {
+          "scale": 0.83,
+          "max": 0
+        },
+        {
+          "scale": 1.17,
+          "max": 0
+        }
+      ]
+    },
+    {
+      "seed": 105,
+      "biome": "snow",
+      "w": 1803,
+      "h": 1123,
+      "nativeWidth": 5857,
+      "nativeHeight": 3337,
+      "ratio": 2.25,
+      "tile": 1024,
+      "generationMs": 993.2000000001863,
+      "lines": [
+        {
+          "axis": "x",
+          "at": 898,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4954,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 899,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4955,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 900,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4956,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 901,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4957,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 902,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4958,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 403,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2929,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 404,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2930,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 405,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2931,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 406,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2932,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 407,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2933,
+          "run": 0
+        }
+      ],
+      "scaled": [
+        {
+          "scale": 0.28,
+          "max": 0
+        },
+        {
+          "scale": 0.55,
+          "max": 0
+        },
+        {
+          "scale": 0.83,
+          "max": 0
+        },
+        {
+          "scale": 1.17,
+          "max": 0
+        }
+      ]
+    },
+    {
+      "seed": 111,
+      "biome": "ash",
+      "w": 2341,
+      "h": 1421,
+      "nativeWidth": 7068,
+      "nativeHeight": 4008,
+      "ratio": 2.25,
+      "tile": 1024,
+      "generationMs": 1936.5,
+      "lines": [
+        {
+          "axis": "x",
+          "at": 898,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 6165,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 899,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 6166,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 900,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 6167,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 901,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 6168,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 902,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 6169,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 403,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 3600,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 404,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 3601,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 405,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 3602,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 406,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 3603,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 407,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 3604,
+          "run": 0
+        }
+      ],
+      "scaled": [
+        {
+          "scale": 0.28,
+          "max": 0
+        },
+        {
+          "scale": 0.55,
+          "max": 0
+        },
+        {
+          "scale": 0.83,
+          "max": 0
+        },
+        {
+          "scale": 1.17,
+          "max": 0
+        }
+      ]
+    },
+    {
+      "seed": 112,
+      "biome": "urban",
+      "w": 1800,
+      "h": 1120,
+      "nativeWidth": 5850,
+      "nativeHeight": 3330,
+      "ratio": 2.25,
+      "tile": 1024,
+      "generationMs": 1300,
+      "lines": [
+        {
+          "axis": "x",
+          "at": 898,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4948,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 899,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4949,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 900,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4950,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 901,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4951,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 902,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4952,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 403,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2923,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 404,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2924,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 405,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2925,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 406,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2926,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 407,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2927,
+          "run": 0
+        }
+      ],
+      "scaled": [
+        {
+          "scale": 0.28,
+          "max": 0
+        },
+        {
+          "scale": 0.55,
+          "max": 0
+        },
+        {
+          "scale": 0.83,
+          "max": 0
+        },
+        {
+          "scale": 1.17,
+          "max": 0
+        }
+      ]
+    },
+    {
+      "seed": 113,
+      "biome": "coast",
+      "w": 1802,
+      "h": 1122,
+      "nativeWidth": 5855,
+      "nativeHeight": 3335,
+      "ratio": 2.25,
+      "tile": 1024,
+      "generationMs": 1321.2999999998137,
+      "lines": [
+        {
+          "axis": "x",
+          "at": 898,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4952,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 899,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4953,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 900,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4954,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 901,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4955,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 902,
+          "run": 0
+        },
+        {
+          "axis": "x",
+          "at": 4956,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 403,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2927,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 404,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2928,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 405,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2929,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 406,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2930,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 407,
+          "run": 0
+        },
+        {
+          "axis": "y",
+          "at": 2931,
+          "run": 0
+        }
+      ],
+      "scaled": [
+        {
+          "scale": 0.28,
+          "max": 0
+        },
+        {
+          "scale": 0.55,
+          "max": 0
+        },
+        {
+          "scale": 0.83,
+          "max": 0
+        },
+        {
+          "scale": 1.17,
+          "max": 0
+        }
+      ]
+    }
+  ],
+  "engine": "158.0.8127.0",
+  "note": "Pixel checks isolate terrain by suppressing prop sprites in a test-only hook. Battlefield geometry/roads/river/foundations still use production generation. Five pixels on either side of each world edge are checked in both axes, with four minification/zoom samples. Screenshots are internal QA."
+}

@@ -1,0 +1,11 @@
+{
+  "version": 46,
+  "cell": 1024,
+  "angles": 8,
+  "span": 9,
+  "cameraElevation": 60,
+  "cyclesSamples": 64,
+  "denoising": false,
+  "originalGeometry": true,
+  "renderer": "4.3.2"
+}

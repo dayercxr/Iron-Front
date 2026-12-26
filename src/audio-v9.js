@@ -1,0 +1,57 @@
+                                                                                       
+const AUDIO={buffers:new Map(),voices:new Set(),last:new Map(),loops:null,sequence:0,windowAt:0,windowCount:0,tick:0,totalStarted:0,interfaceAt:-1e6};
+const AUDIO_LIMIT=24;
+function audioBuffer(kind){if(AUDIO.buffers.has(kind))return AUDIO.buffers.get(kind);const sr=soundCtx.sampleRate||44100,durations={uiHover:.038,uiSelect:.085,uiNav:.12,uiBack:.09,uiCommand:.15,uiConfirm:.22,uiDenied:.11,cannon:.72,autocannon:.30,rocket:.58,missile:1.05,impact:.34,explosion:1.15,intercept:.25,select:.065,order:.16,capture:.78,warning:.34,upgrade:.80,equip:.21,victory:1.5,defeat:1.15,engine:2,rotor:1,drone:2,missileFlight:2,tracks:.42,flyby:.72,missileImpact:1.3},duration=durations[kind]||.24,buffer=soundCtx.createBuffer(1,Math.ceil(duration*sr),sr),out=buffer.getChannelData(0);let seed=[...kind].reduce((n,c)=>(n*31+c.charCodeAt(0))>>>0,191),filtered=0,engineLow=0,engineBody=0,switchBody=0,phase=0,peak=0;const noise=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return(seed>>>0)/2147483648-1};
+ for(let i=0;i<out.length;i++){const t=i/sr,n=noise();filtered=filtered*.84+n*.16;let v=0;
+  if(kind.startsWith('ui')){const clicks=kind==='uiHover'?[[.003,.5]]:kind==='uiNav'?[[.004,.85],[.042,.38],[.074,.18]]:kind==='uiBack'?[[.003,.65],[.035,.30]]:kind==='uiCommand'?[[.003,1],[.051,.40],[.092,.18]]:kind==='uiConfirm'?[[.004,.9],[.064,.42],[.117,.62]]:kind==='uiDenied'?[[.003,.6],[.044,.34]]:[[.003,.75],[.025,.34]];switchBody=switchBody*.965+n*.035;for(const [at,gain]of clicks)if(t>=at){const q=t-at;v+=((filtered-switchBody)*.9+switchBody*2.4+(n-filtered)*.035)*Math.exp(-q*(kind==='uiHover'?140:kind==='uiCommand'?73:95))*gain}}
+  else if(kind==='cannon'){phase+=Math.PI*2*(42+78*Math.exp(-t*19))/sr;v=Math.sin(phase)*Math.exp(-t*7)*.75+(n-filtered)*Math.exp(-t*32)*.53+filtered*Math.exp(-t*5)*.35}
+  else if(kind==='autocannon'){for(const at of [0,.065,.13])if(t>=at){const q=t-at;v+=(n-filtered)*Math.exp(-q*95)*.48+Math.sin(q*2*Math.PI*190)*Math.exp(-q*55)*.30}}
+  else if(kind==='rocket'||kind==='missile'){const envelope=Math.min(1,t/.025)*Math.exp(-t*(kind==='missile'?3.2:6));v=(filtered*1.7+Math.sin(t*2*Math.PI*(64+34*t))*.24+(n-filtered)*.17)*envelope;if(t<.06)v+=Math.sin(t*2*Math.PI*140)*Math.exp(-t*55)*.5}
+  else if(kind==='drone'){v=.30*Math.sin(t*2*Math.PI*132)+.17*Math.sin(t*2*Math.PI*264)+.10*Math.sin(t*2*Math.PI*396)+filtered*.15}
+  else if(kind==='missileFlight'){v=filtered*(1.1+.2*Math.sin(t*2*Math.PI*5))+(n-filtered)*.13+Math.sin(t*2*Math.PI*76)*.18}
+  else if(kind==='tracks'){const envelope=Math.sin(Math.PI*t/duration)**2;v=filtered*.42*envelope;for(const at of [.035,.103,.174,.249,.327])if(t>=at){const q=t-at;v+=((n-filtered)*.11+filtered*.19)*Math.exp(-q*82)+Math.sin(2*Math.PI*235*q)*Math.exp(-q*95)*.022}}
+  else if(kind==='flyby'){const e=Math.sin(Math.PI*t/duration)**2;v=(filtered*.8+Math.sin(2*Math.PI*(220*t-95*t*t))*.24+(n-filtered)*.14)*e}
+  else if(kind==='missileImpact'){v=(filtered*1.8+Math.sin(t*2*Math.PI*35)*.75)*Math.exp(-t*3.6)+(n-filtered)*Math.exp(-t*47)*.65}
+  else if(kind==='explosion'){v=(filtered*1.4+Math.sin(2*Math.PI*(31*t+15*(1-Math.exp(-t*9))/9))*.6)*Math.exp(-t*3.7)+(n-filtered)*Math.exp(-t*39)*.4}
+  else if(kind==='impact'){v=(filtered+Math.sin(t*2*Math.PI*86)*.4)*Math.exp(-t*18)+(n-filtered)*Math.exp(-t*58)*.6}
+  else if(kind==='intercept'){v=(n*.42+Math.sin(2*Math.PI*(1750*t-820*t*t))*.25)*Math.exp(-t*24)}
+  else if(kind==='engine'){
+                                                                           
+                                                                                    
+   const load=1+.035*Math.sin(2*Math.PI*3*t)+.018*Math.sin(2*Math.PI*7*t),combustion=.10*Math.sin(2*Math.PI*38*t)+.050*Math.sin(2*Math.PI*76*t)+.024*Math.sin(2*Math.PI*114*t),turbine=.018*Math.sin(2*Math.PI*590*t)+.011*Math.sin(2*Math.PI*1180*t);
+   engineLow=engineLow*.982+n*.018;engineBody=engineBody*.97+engineLow*.03;
+   v=(engineBody*3.2+filtered*.12+(n-filtered)*.003+combustion+turbine*.70)*load;
+  }
+  else if(kind==='rotor'){const pulse=Math.pow(.5+.5*Math.cos(t*2*Math.PI*22),4);v=(filtered*.6+Math.sin(t*2*Math.PI*66)*.3)*(.22+pulse*.78)}
+  else if(kind==='capture'){const radio=(t>.07&&t<.23)||(t>.36&&t<.49),squelch=Math.exp(-t*45)+Math.exp(-Math.max(0,t-.54)*48)*(t>.54?1:0);v=filtered*.62*squelch+(radio?(Math.sin(t*2*Math.PI*1160)*.08+(n-filtered)*.045):0)+Math.sin(t*2*Math.PI*86)*Math.exp(-t*18)*.18}
+  else if(kind==='upgrade'){const hydraulic=Math.sin(Math.PI*Math.min(1,t/.68))**2;v=filtered*.34*hydraulic+Math.sin(t*2*Math.PI*118)*.075*hydraulic;for(const at of [.04,.18,.53])if(t>=at)v+=(n-filtered)*Math.exp(-(t-at)*95)*.25;if(t>.64&&t<.70)v+=Math.sin(t*2*Math.PI*980)*.055}
+  else if(kind==='victory'){const gate=(t>.12&&t<.28)||(t>.43&&t<.59)||(t>.75&&t<.94);v=filtered*.32*Math.exp(-t*3)+(gate?(Math.sin(t*2*Math.PI*1050)*.075+(n-filtered)*.035):0)}
+  else if(kind==='defeat'){const gate=t<.28||(t>.46&&t<.73);v=(gate?(Math.sin(t*2*Math.PI*136)*.18+Math.sin(t*2*Math.PI*272)*.06):0)*Math.exp(-t*1.4)+filtered*Math.exp(-t*9)*.18}
+  else if(['select','order','equip','warning'].includes(kind)){
+                                                                           
+   switchBody=switchBody*.955+n*.045;const body=switchBody*2.8,edge=(filtered-switchBody)*.7;
+   const contacts=kind==='select'?[[.003,1],[.019,.34]]:kind==='order'?[[.003,.8],[.048,.46],[.086,.22]]:kind==='equip'?[[.003,.75],[.061,.35],[.124,.6]]:[[.004,.55],[.158,.43]];
+   for(const [at,level]of contacts)if(t>=at){const q=t-at;v+=(body+edge+(n-filtered)*.06)*Math.exp(-q*(kind==='warning'?35:kind==='equip'?56:90))*level}
+   if(kind==='order'||kind==='warning'){const at=kind==='order'?.03:.025,width=kind==='order'?.09:.23;if(t>at&&t<at+width)v+=(filtered-switchBody)*.18*Math.sin(Math.PI*(t-at)/width)**2}
+  }
+  else v=filtered*Math.exp(-t*55)*.15;
+  if(!['engine','rotor','drone','missileFlight'].includes(kind))v*=Math.min(1,t/.0025)*Math.min(1,(duration-t)/.025);out[i]=v;peak=Math.max(peak,Math.abs(v));
+ }
+ if(['engine','rotor','drone','missileFlight'].includes(kind)){const n=Math.floor(sr*.02),end=out[0];for(let j=0;j<n;j++){const at=out.length-n+j,q=j/(n-1);out[at]=out[at]*(1-q)+end*q}}const scale=peak?.78/peak:1;for(let i=0;i<out.length;i++)out[i]*=scale;AUDIO.buffers.set(kind,buffer);return buffer;
+}
+function initAudio(){if(!profile.settings.sound)return;try{if(!soundCtx){const Context=window.AudioContext||window.webkitAudioContext;if(!Context)return;soundCtx=new Context();audioMaster=soundCtx.createGain();const limiter=soundCtx.createDynamicsCompressor();limiter.threshold.value=-15;limiter.knee.value=16;limiter.ratio.value=6;limiter.attack.value=.003;limiter.release.value=.20;audioMaster.connect(limiter);limiter.connect(soundCtx.destination);audioMaster.gain.value=profile.settings.volume*.62}if(soundCtx.state==='suspended')soundCtx.resume()?.catch?.(()=>{});updateAudioVolume()}catch(e){}}
+function updateAudioVolume(){if(soundCtx&&audioMaster)audioMaster.gain.setTargetAtTime(profile.settings.sound?profile.settings.volume*.62:0,soundCtx.currentTime,.035);updateSoundButton()}
+function updateSoundButton(){const b=$('soundBtn');if(!b)return;b.setAttribute('aria-pressed',String(profile.settings.sound));b.setAttribute('aria-label',profile.settings.sound?'Mute combat audio':'Enable combat audio');b.title=profile.settings.sound?'Mute combat audio':'Enable combat audio';b.classList.toggle('on',profile.settings.sound)}
+function playSound(kind,x=null,y=null,strength=1){if(!profile.settings.sound||!soundCtx||!audioMaster||soundCtx.state==='closed'||document.hidden)return false;const now=soundCtx.currentTime,combat=x!==null;if(combat&&(home||paused||modalOpen))return false;const gap={cannon:.075,autocannon:.055,explosion:.13,impact:.06,missile:.16,rocket:.075,intercept:.07,tracks:1.2,flyby:.30,missileImpact:.13,select:.085,order:.12,equip:.15}[kind]||.10;if(now-(AUDIO.last.get(kind)??-1e6)<gap)return false;
+ if(now-AUDIO.windowAt>1){AUDIO.windowAt=now;AUDIO.windowCount=0}if(combat&&AUDIO.windowCount>=32)return false;let level=strength,pan=0;
+ if(combat){const r=battlefieldRect(),sx=x*transform.s+transform.x,sy=y*transform.s+transform.y,dx=(sx-r.width/2)/Math.max(1,r.width/2),dy=(sy-r.height/2)/Math.max(1,r.height/2);pan=clamp(dx,-.85,.85);level*=.72/(1+Math.max(0,Math.hypot(dx,dy)-.35)*1.5);if(sx< -180||sx>r.width+180||sy< -180||sy>r.height+180)level*=.18;if(level<.035)return false}
+ try{while(AUDIO.voices.size>=AUDIO_LIMIT){const oldest=AUDIO.voices.values().next().value;AUDIO.voices.delete(oldest);try{oldest.source.stop();oldest.gain.disconnect();oldest.pan?.disconnect()}catch(e){}}
+  const source=soundCtx.createBufferSource(),gain=soundCtx.createGain(),panner=soundCtx.createStereoPanner?.();source.buffer=audioBuffer(kind);source.playbackRate.value=1+((AUDIO.sequence++%7)-3)*.012;gain.gain.value=clamp(level,0,1)*(combat?.68:.43);source.connect(gain);if(panner){panner.pan.value=pan;gain.connect(panner);panner.connect(audioMaster)}else gain.connect(audioMaster);const voice={source,gain,pan:panner};AUDIO.voices.add(voice);source.onended=()=>{AUDIO.voices.delete(voice);source.disconnect();gain.disconnect();panner?.disconnect()};source.start();AUDIO.last.set(kind,now);AUDIO.windowCount++;AUDIO.totalStarted++;return true;
+ }catch(e){return false}
+}
+function tone(kind){if(!profile.settings.sound)return;initAudio();const ui=['select','order','equip'].includes(kind),now=soundCtx?.currentTime??0;if(ui&&now-UI_AUDIO.buttonAt<.07)return false;if(ui&&now-AUDIO.interfaceAt<.075)return false;const played=playSound(kind==='strike'?'explosion':kind,null,null,({select:.26,order:.39,equip:.40,warning:.52})[kind]??.62);if(played)AUDIO.interfaceAt=now;return played}
+function weaponSound(style,x,y){return playSound(['tracer','precision','pulse'].includes(style)?'autocannon':['rocket','swarm','missile'].includes(style)?'rocket':'cannon',x,y)}
+function toggleSound(){profile.settings.sound=!profile.settings.sound;if(profile.settings.sound){initAudio();tone('order')}updateAudioVolume();save();updateWallet();updateSoundButton()}
+function updateSoundscape(dt){if(!soundCtx||!audioMaster)return;AUDIO.tick+=dt;if(AUDIO.tick<.10)return;AUDIO.tick=0;try{if(!AUDIO.loops){AUDIO.loops={};for(const kind of ['engine','rotor']){const source=soundCtx.createBufferSource(),gain=soundCtx.createGain();source.buffer=audioBuffer(kind);source.loop=true;gain.gain.value=0;source.connect(gain);gain.connect(audioMaster);source.start();AUDIO.loops[kind]={source,gain}}}const live=profile.settings.sound&&!home&&!paused&&!modalOpen&&!battle?.result&&!document.hidden,groups=live?battle.groups:[];for(const [kind,loop] of Object.entries(AUDIO.loops)){const count=groups.filter(g=>g.kind===(kind==='engine'?'tank':'heli')&&g.p<1).length;loop.gain.gain.setTargetAtTime(live?Math.min(kind==='engine'?.075:.065,Math.sqrt(count)*.016):0,soundCtx.currentTime,.18)}}catch(e){}}
+function audioStats(){return{enabled:profile.settings.sound,voices:AUDIO.voices.size,voiceLimit:AUDIO_LIMIT,buffers:AUDIO.buffers.size,bufferBytes:[...AUDIO.buffers.values()].reduce((s,b)=>s+b.length*4,0),totalStarted:AUDIO.totalStarted,state:soundCtx?.state||'uninitialized',loopCount:Object.keys(AUDIO.loops||{}).length,motionEnabled:profile.settings.ambience!==false,motionMix:AUDIO.motionMix||null}}
+function setupAudio(){setupInterfaceAudio()}

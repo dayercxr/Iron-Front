@@ -1,0 +1,12 @@
+{
+  "version": "18.0.0",
+  "bundleSha256": "220a3a4aed468c825904812bbba6b031b6de48e45373ecda79398c750d044aa8",
+  "passed": true,
+  "framesChecked": 1234,
+  "physicalSheets": 314,
+  "baseFamilies": 18,
+  "fortificationStages": 7,
+  "allAtlasBytesIdenticalToSuppliedV17HTML": true,
+  "allNativeCropAnchorsValid": true,
+  "note": "The supplied ZIP lacked v17 Blender sources. This audits the production bytes recovered from the supplied HTML, not an independent re-render of missing geometry."
+}

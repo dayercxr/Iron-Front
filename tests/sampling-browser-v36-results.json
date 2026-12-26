@@ -1,0 +1,1234 @@
+{
+  "version": "36.0.0",
+  "bundleSha256": "3b01060f6d50aeedb2047661bb5a6f5fc4444884609f3cadab094f40b918fd91",
+  "passed": 3,
+  "results": [
+    {
+      "name": "real Chromium subpixel/model sampling improves against the native 4x supersampled reference",
+      "status": "passed",
+      "cases": 150,
+      "errorRatio": 0.3103574903879796,
+      "improved": 149
+    },
+    {
+      "name": "native source atlases and bounded filtered sample caches remain intact",
+      "status": "passed"
+    },
+    {
+      "name": "native sampling preparation and rendering produce no page errors",
+      "status": "passed"
+    }
+  ],
+  "data": {
+    "rows": [
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 172426,
+        "baseline": 953902
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 177078,
+        "baseline": 995222
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 39867,
+        "baseline": 152586
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 37838,
+        "baseline": 130445
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 21306,
+        "baseline": 57422
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 18655,
+        "baseline": 55775
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 102453,
+        "baseline": 725983
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 96681,
+        "baseline": 736426
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 99158,
+        "baseline": 746870
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 104224,
+        "baseline": 820515
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 411130,
+        "baseline": 1910833
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 351728,
+        "baseline": 2176021
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 196868,
+        "baseline": 442579
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 326070,
+        "baseline": 472686
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 93971,
+        "baseline": 173304
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 133047,
+        "baseline": 171987
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 248446,
+        "baseline": 1460019
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 240504,
+        "baseline": 1475141
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 289053,
+        "baseline": 1314470
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 281411,
+        "baseline": 1250883
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 1240178,
+        "baseline": 2913946
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 1215674,
+        "baseline": 2733656
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 572262,
+        "baseline": 833455
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 574173,
+        "baseline": 860344
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 237159,
+        "baseline": 357381
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 232557,
+        "baseline": 377627
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 715651,
+        "baseline": 2191177
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 694666,
+        "baseline": 2145095
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 805521,
+        "baseline": 2165373
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 748679,
+        "baseline": 1973192
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 167654,
+        "baseline": 1240390
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 178316,
+        "baseline": 1230912
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 42021,
+        "baseline": 139885
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 46750,
+        "baseline": 157351
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 19423,
+        "baseline": 73426
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 20247,
+        "baseline": 77566
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 102165,
+        "baseline": 804624
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 91973,
+        "baseline": 766372
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 107480,
+        "baseline": 836608
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 99030,
+        "baseline": 805047
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 312296,
+        "baseline": 1914088
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 344027,
+        "baseline": 1995334
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 167506,
+        "baseline": 412788
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 309642,
+        "baseline": 367979
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 92145,
+        "baseline": 173531
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 146797,
+        "baseline": 160678
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 231270,
+        "baseline": 1564632
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 208130,
+        "baseline": 1366451
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 295021,
+        "baseline": 1375441
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 294656,
+        "baseline": 1287921
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 1273663,
+        "baseline": 2948713
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 1339527,
+        "baseline": 2829812
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 596457,
+        "baseline": 881775
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 542911,
+        "baseline": 895581
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 262316,
+        "baseline": 398557
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 255912,
+        "baseline": 390313
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 674836,
+        "baseline": 2249914
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 645698,
+        "baseline": 2168041
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 712379,
+        "baseline": 2068500
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 717337,
+        "baseline": 1983623
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 37017,
+        "baseline": 225466
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 41107,
+        "baseline": 179171
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 15311,
+        "baseline": 47666
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 14814,
+        "baseline": 53081
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 6154,
+        "baseline": 22021
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 6191,
+        "baseline": 25423
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 40774,
+        "baseline": 317502
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 29471,
+        "baseline": 301874
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 32840,
+        "baseline": 259394
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 40444,
+        "baseline": 284364
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 129274,
+        "baseline": 584660
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 109336,
+        "baseline": 544247
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 54427,
+        "baseline": 115241
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 117147,
+        "baseline": 100115
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 26197,
+        "baseline": 61692
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 46887,
+        "baseline": 50776
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 92979,
+        "baseline": 547650
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 94160,
+        "baseline": 524653
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 78580,
+        "baseline": 565146
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 96566,
+        "baseline": 557071
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 340424,
+        "baseline": 801900
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 371099,
+        "baseline": 840012
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 184273,
+        "baseline": 291243
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 181191,
+        "baseline": 311866
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 75594,
+        "baseline": 155320
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 77952,
+        "baseline": 165181
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 266193,
+        "baseline": 766500
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 286436,
+        "baseline": 834022
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 311896,
+        "baseline": 958722
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 302443,
+        "baseline": 924977
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 32256,
+        "baseline": 209356
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 32069,
+        "baseline": 278392
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 14285,
+        "baseline": 62675
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 15465,
+        "baseline": 63470
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 6788,
+        "baseline": 32836
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 7698,
+        "baseline": 35060
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 25153,
+        "baseline": 286461
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 24169,
+        "baseline": 259722
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 19675,
+        "baseline": 218698
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 22006,
+        "baseline": 292221
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 73361,
+        "baseline": 435429
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 75072,
+        "baseline": 448695
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 47116,
+        "baseline": 154943
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 65425,
+        "baseline": 154103
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 25626,
+        "baseline": 86541
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 39693,
+        "baseline": 87659
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 60493,
+        "baseline": 556013
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 69915,
+        "baseline": 553144
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 92068,
+        "baseline": 570552
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 76640,
+        "baseline": 523321
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 393534,
+        "baseline": 627041
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 461232,
+        "baseline": 679318
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 137049,
+        "baseline": 282942
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 147350,
+        "baseline": 298538
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 85299,
+        "baseline": 174338
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 87772,
+        "baseline": 177187
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 332973,
+        "baseline": 849016
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 320475,
+        "baseline": 794772
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 358687,
+        "baseline": 707162
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 229767,
+        "baseline": 760032
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 26833,
+        "baseline": 168264
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 27110,
+        "baseline": 158995
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 15738,
+        "baseline": 46904
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 14818,
+        "baseline": 45487
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 7887,
+        "baseline": 29068
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 8386,
+        "baseline": 26605
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 25705,
+        "baseline": 196501
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 24359,
+        "baseline": 291215
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 20063,
+        "baseline": 247761
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 21271,
+        "baseline": 254791
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 60022,
+        "baseline": 374805
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 57151,
+        "baseline": 428313
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 69657,
+        "baseline": 123593
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 112365,
+        "baseline": 119701
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 35696,
+        "baseline": 76009
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 59885,
+        "baseline": 79446
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 42964,
+        "baseline": 340752
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 42792,
+        "baseline": 341934
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 39756,
+        "baseline": 382996
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 41673,
+        "baseline": 390288
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.125,
+        "current": 178218,
+        "baseline": 391547
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0,
+        "dx": 0.625,
+        "current": 170839,
+        "baseline": 416231
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.125,
+        "current": 165440,
+        "baseline": 331125
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.08,
+        "dx": 0.625,
+        "current": 153983,
+        "baseline": 305868
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 79430,
+        "baseline": 172107
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 82121,
+        "baseline": 169921
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.125,
+        "current": 114906,
+        "baseline": 380669
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.35,
+        "dx": 0.625,
+        "current": 117899,
+        "baseline": 411235
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.125,
+        "current": 170845,
+        "baseline": 477939
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 1.18,
+        "dx": 0.625,
+        "current": 160055,
+        "baseline": 454255
+      }
+    ],
+    "mipPixels": 1752576,
+    "tintPixels": 0,
+    "unitSamples": {
+      "builds": 72,
+      "hits": 136
+    },
+    "native": true
+  },
+  "engine": "158.0.8127.0"
+}

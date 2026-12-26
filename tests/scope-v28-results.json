@@ -1,0 +1,22 @@
+{
+  "version": "28.0.0",
+  "bundleSha256": "65c2c13d1a74bbc8e8f351d4b123ac6e453cfd37eee0a3307fe30e5dacf5aca0",
+  "passed": true,
+  "changedModules": [
+    "arrivals-v9.js",
+    "assembled-game.js",
+    "browser-integration.js",
+    "command-v11.js",
+    "flags-v14.js",
+    "index.html",
+    "interface-v22.js",
+    "interface-v24.css",
+    "motion.js",
+    "nations-v27.js",
+    "terrain-hd.js"
+  ],
+  "unchangedSourceModules": 77,
+  "unchangedArtAndFontFiles": 346,
+  "combatCaptureAIResearchAndMissileSourcesUnchanged": true,
+  "note": "Restored v26 leader motion (removed v27 pacing), cosmetic column closure, consistent flag display format, visible level-based Survival records with save-time record retention, opaque native terrain edges. No art resolution, base design, weapon stats, collision or research change."
+}

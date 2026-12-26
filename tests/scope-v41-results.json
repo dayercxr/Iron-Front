@@ -1,0 +1,19 @@
+{
+  "version": "41.0.0",
+  "bundleSha256": "e74b7430a61c9d9d125a1b4259a7cf2184396a44fa4096f65e0b2006cb758c13",
+  "passed": true,
+  "baseline": "supplied v40 source ZIP",
+  "preservedFiles": 1217,
+  "protectedArtFontStyleFiles": 411,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/assembled-game.js",
+    "src/missiles-v22.js",
+    "src/tactics.js",
+    "src/unit-views-v37.js"
+  ]
+}

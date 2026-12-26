@@ -1,0 +1,17 @@
+{
+  "version": "30.1.0",
+  "bundleSha256": "a179833abb5be104b841490e098bcac0eb8707b404484fbe5b001b342d5b20c3",
+  "baselineBundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": true,
+  "changedSourceModules": [
+    "assembled-game.js",
+    "index.html"
+  ],
+  "newSourceModules": [
+    "interface-v30-1.css"
+  ],
+  "runtimeJavaScriptByteExactApartFromReleaseMarker": true,
+  "allExistingStylesheetsByteExact": true,
+  "unchangedNativeArtAndFontFiles": 356,
+  "note": "A final appended CSS layer fixes campaign status sizing. Every JavaScript function, gameplay/renderer setting, native asset and font is exact to the delivered v30 baseline. The 18 v30 regression reports remain historical baseline evidence; they are not relabeled as v30.1 runs."
+}

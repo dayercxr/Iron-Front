@@ -1,0 +1,28 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 3,
+  "results": [
+    {
+      "name": "shared transient screen-grid buffers preserve exact tank pixels through zoom, edge clipping, opacity and overlapping formations while allocating fewer canvases",
+      "status": "passed",
+      "pixels": 2688000,
+      "maxChannelDifference": 0,
+      "currentAllocations": 26,
+      "baselineAllocations": 1399,
+      "scratchDescriptors": 13
+    },
+    {
+      "name": "continuous map-shoulder alpha removes the discrete strip boundaries in the isolated border fixture",
+      "status": "passed",
+      "baselineMaxAdjacentJump": 33,
+      "currentMaxAdjacentJump": 2
+    },
+    {
+      "name": "fractional zoom/pan reuses one native terrain backing and paints every screen pixel without black or transparent border lines",
+      "status": "passed",
+      "frames": 21,
+      "backdropBuilds": 1
+    }
+  ]
+}

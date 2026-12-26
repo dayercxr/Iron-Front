@@ -1,0 +1,36 @@
+{
+  "version": "37.0.0",
+  "bundleSha256": "bdf535cd194ed0c3d997106867e3d7de1201c3d86ae083bd3a3cb00277070c6f",
+  "passed": 6,
+  "results": [
+    {
+      "name": "steady road headings remain one sharp native view; view changes settle within 60ms with continuous normalized opacity",
+      "status": "passed",
+      "steady": 66,
+      "turns": 396
+    },
+    {
+      "name": "road tangent noise around view midpoints does not toggle views",
+      "status": "passed"
+    },
+    {
+      "name": "individual vehicles from mixed live and parking convoys interleave by world depth in both travel directions and retain their identities",
+      "status": "passed",
+      "frames": 48
+    },
+    {
+      "name": "north/south exact-center ties preserve approach occlusion immediately before, at and after follower docking",
+      "status": "passed",
+      "centers": 4
+    },
+    {
+      "name": "sub-pixel endpoint numerical noise cannot reverse coincident vehicle depth order",
+      "status": "passed"
+    },
+    {
+      "name": "slightly quicker center-only turns and snappy ordered fades retain full-size vehicles",
+      "status": "passed",
+      "cases": 6
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "sourceHTMLSha256": "204c210cb0fdfaa0d06b713188a0370b4654485f2efaef62dfb6e7f0f482679f",
+  "reconciledV17HTMLSha256": "06f5c3049889f51f87fa3509882753c749ad43cab9d223cbbe4c6e8306586db8",
+  "runtimeFunctionBodiesRecovered": true,
+  "cssByteIdentical": true,
+  "physicalAtlasCount": 314,
+  "productionFrames": 1234,
+  "v17BlenderSourceAvailable": false
+}

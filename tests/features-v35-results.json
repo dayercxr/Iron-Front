@@ -1,0 +1,605 @@
+{
+  "version": "35.0.0",
+  "bundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "passed": 13,
+  "results": [
+    {
+      "name": "Singapore doctrine is a bounded range/capture tradeoff and works in new campaign and Survival battles",
+      "status": "passed"
+    },
+    {
+      "name": "Singapore national flag has red/white fields, a crescent and five discrete stars",
+      "status": "passed"
+    },
+    {
+      "name": "Singapore armor adds two explicit sidegrades with unique native art and single-parent research",
+      "status": "passed"
+    },
+    {
+      "name": "new armor does not dominate existing peers in damage, protection, reach, speed and capture",
+      "status": "passed",
+      "sgDPS": 0.6,
+      "hunterDPS": 0.7045454545454546
+    },
+    {
+      "name": "Hunter burst divides its damage across three rounds instead of multiplying it",
+      "status": "passed"
+    },
+    {
+      "name": "all 15 armored platforms move monotonically with bounded speed, acceleration and yaw on short/long/turning roads",
+      "status": "passed",
+      "cases": 90
+    },
+    {
+      "name": "follower headings blend across road joins instead of snapping between short tangents",
+      "status": "passed"
+    },
+    {
+      "name": "sharp corners are approached at controlled speed rather than sliding across at cruise",
+      "status": "passed"
+    },
+    {
+      "name": "motion integration agrees across 30/60/120 Hz without vertex teleporting",
+      "status": "passed"
+    },
+    {
+      "name": "moving parking figures never accelerate beyond their incoming velocity",
+      "status": "passed"
+    },
+    {
+      "name": "center-only parking uses full-size models and a quick ordered leader-to-tail fade",
+      "status": "passed"
+    },
+    {
+      "name": "motion acceleration survives an exact current-version campaign save and reload",
+      "status": "passed"
+    },
+    {
+      "name": "119 research nodes retain valid branch-local prerequisites and nonoverlapping layouts at every UI size",
+      "status": "passed"
+    }
+  ],
+  "motion": [
+    {
+      "id": "abrams",
+      "route": 0,
+      "time": 16.724999999999692,
+      "peak": 61.99999999999997
+    },
+    {
+      "id": "abrams",
+      "route": 1,
+      "time": 18.341666666666267,
+      "peak": 61.99999999999997
+    },
+    {
+      "id": "abrams",
+      "route": 2,
+      "time": 19.649999999999526,
+      "peak": 61.99999999999997
+    },
+    {
+      "id": "abrams",
+      "route": 3,
+      "time": 18.308333333332936,
+      "peak": 61.99999002892906
+    },
+    {
+      "id": "abrams",
+      "route": 4,
+      "time": 2.8416666666666592,
+      "peak": 39.343842989297336
+    },
+    {
+      "id": "abrams",
+      "route": 5,
+      "time": 23.56666666666597,
+      "peak": 61.99999999999997
+    },
+    {
+      "id": "lancer",
+      "route": 0,
+      "time": 13.874999999999853,
+      "peak": 82.99999999999994
+    },
+    {
+      "id": "lancer",
+      "route": 1,
+      "time": 16.349999999999714,
+      "peak": 82.99999999999987
+    },
+    {
+      "id": "lancer",
+      "route": 2,
+      "time": 17.608333333332975,
+      "peak": 82.99999999999994
+    },
+    {
+      "id": "lancer",
+      "route": 3,
+      "time": 18.17499999999961,
+      "peak": 73.01779844898496
+    },
+    {
+      "id": "lancer",
+      "route": 4,
+      "time": 2.8416666666666592,
+      "peak": 39.343842989297336
+    },
+    {
+      "id": "lancer",
+      "route": 5,
+      "time": 22.34166666666604,
+      "peak": 82.99999984912922
+    },
+    {
+      "id": "sep",
+      "route": 0,
+      "time": 17.79999999999963,
+      "peak": 56.99999999999997
+    },
+    {
+      "id": "sep",
+      "route": 1,
+      "time": 19.19999999999955,
+      "peak": 56.99999999999997
+    },
+    {
+      "id": "sep",
+      "route": 2,
+      "time": 20.53333333333281,
+      "peak": 56.99999999999997
+    },
+    {
+      "id": "sep",
+      "route": 3,
+      "time": 18.483333333332926,
+      "peak": 56.999999978869035
+    },
+    {
+      "id": "sep",
+      "route": 4,
+      "time": 2.8416666666666592,
+      "peak": 39.343842989297336
+    },
+    {
+      "id": "sep",
+      "route": 5,
+      "time": 24.249999999999265,
+      "peak": 56.99999999999997
+    },
+    {
+      "id": "vanguard",
+      "route": 0,
+      "time": 20.074999999999502,
+      "peak": 48.99999999999997
+    },
+    {
+      "id": "vanguard",
+      "route": 1,
+      "time": 21.099999999999444,
+      "peak": 48.99999999999997
+    },
+    {
+      "id": "vanguard",
+      "route": 2,
+      "time": 22.474999999999365,
+      "peak": 48.99999999999997
+    },
+    {
+      "id": "vanguard",
+      "route": 3,
+      "time": 19.091666666666224,
+      "peak": 48.99999999999977
+    },
+    {
+      "id": "vanguard",
+      "route": 4,
+      "time": 2.8416666666666592,
+      "peak": 39.343842989297336
+    },
+    {
+      "id": "vanguard",
+      "route": 5,
+      "time": 25.858333333332506,
+      "peak": 48.99999999999997
+    },
+    {
+      "id": "aegis",
+      "route": 0,
+      "time": 18.3749999999996,
+      "peak": 54.99999999999997
+    },
+    {
+      "id": "aegis",
+      "route": 1,
+      "time": 19.783333333332852,
+      "peak": 54.99999999999997
+    },
+    {
+      "id": "aegis",
+      "route": 2,
+      "time": 21.2916666666661,
+      "peak": 54.99999999999997
+    },
+    {
+      "id": "aegis",
+      "route": 3,
+      "time": 18.9583333333329,
+      "peak": 54.99999999624312
+    },
+    {
+      "id": "aegis",
+      "route": 4,
+      "time": 2.891666666666659,
+      "peak": 38.629765340744754
+    },
+    {
+      "id": "aegis",
+      "route": 5,
+      "time": 25.099999999999216,
+      "peak": 54.99999999999997
+    },
+    {
+      "id": "bastion",
+      "route": 0,
+      "time": 22.099999999999387,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "bastion",
+      "route": 1,
+      "time": 23.5999999999993,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "bastion",
+      "route": 2,
+      "time": 25.483333333332528,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "bastion",
+      "route": 3,
+      "time": 22.149999999999384,
+      "peak": 44.99999999999963
+    },
+    {
+      "id": "bastion",
+      "route": 4,
+      "time": 3.274999999999991,
+      "peak": 34.06366926600143
+    },
+    {
+      "id": "bastion",
+      "route": 5,
+      "time": 29.36666666666564,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "obsidian",
+      "route": 0,
+      "time": 20.79999999999946,
+      "peak": 47.99999999999997
+    },
+    {
+      "id": "obsidian",
+      "route": 1,
+      "time": 22.233333333332713,
+      "peak": 47.99999999999997
+    },
+    {
+      "id": "obsidian",
+      "route": 2,
+      "time": 23.97499999999928,
+      "peak": 47.99999999999997
+    },
+    {
+      "id": "obsidian",
+      "route": 3,
+      "time": 20.94166666666612,
+      "peak": 47.9999999999937
+    },
+    {
+      "id": "obsidian",
+      "route": 4,
+      "time": 3.133333333333325,
+      "peak": 35.617885824602496
+    },
+    {
+      "id": "obsidian",
+      "route": 5,
+      "time": 27.866666666665726,
+      "peak": 47.99999999999997
+    },
+    {
+      "id": "leopard",
+      "route": 0,
+      "time": 15.274999999999773,
+      "peak": 68.99999999999994
+    },
+    {
+      "id": "leopard",
+      "route": 1,
+      "time": 16.958333333333012,
+      "peak": 68.99999999999994
+    },
+    {
+      "id": "leopard",
+      "route": 2,
+      "time": 18.124999999999613,
+      "peak": 68.99999999999994
+    },
+    {
+      "id": "leopard",
+      "route": 3,
+      "time": 17.349999999999657,
+      "peak": 68.99917332233035
+    },
+    {
+      "id": "leopard",
+      "route": 4,
+      "time": 2.6916666666666598,
+      "peak": 41.591666666666605
+    },
+    {
+      "id": "leopard",
+      "route": 5,
+      "time": 21.958333333332728,
+      "peak": 68.99999999999994
+    },
+    {
+      "id": "challenger",
+      "route": 0,
+      "time": 21.999999999999392,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "challenger",
+      "route": 1,
+      "time": 23.39166666666598,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "challenger",
+      "route": 2,
+      "time": 25.22499999999921,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "challenger",
+      "route": 3,
+      "time": 21.73333333333274,
+      "peak": 44.99999999999988
+    },
+    {
+      "id": "challenger",
+      "route": 4,
+      "time": 3.1999999999999913,
+      "peak": 34.83333333333334
+    },
+    {
+      "id": "challenger",
+      "route": 5,
+      "time": 29.058333333332325,
+      "peak": 44.99999999999997
+    },
+    {
+      "id": "leclerc",
+      "route": 0,
+      "time": 13.766666666666525,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "leclerc",
+      "route": 1,
+      "time": 15.374999999999767,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "leclerc",
+      "route": 2,
+      "time": 16.30833333333305,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "leclerc",
+      "route": 3,
+      "time": 15.866666666666406,
+      "peak": 76.99495745257609
+    },
+    {
+      "id": "leclerc",
+      "route": 4,
+      "time": 2.4583333333333273,
+      "peak": 45.341273469821466
+    },
+    {
+      "id": "leclerc",
+      "route": 5,
+      "time": 19.824999999999516,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "k2",
+      "route": 0,
+      "time": 12.516666666666596,
+      "peak": 85.99999999999994
+    },
+    {
+      "id": "k2",
+      "route": 1,
+      "time": 14.133333333333171,
+      "peak": 85.99999999999994
+    },
+    {
+      "id": "k2",
+      "route": 2,
+      "time": 14.808333333333133,
+      "peak": 85.99999999999994
+    },
+    {
+      "id": "k2",
+      "route": 3,
+      "time": 14.874999999999796,
+      "peak": 85.84391655019134
+    },
+    {
+      "id": "k2",
+      "route": 4,
+      "time": 2.2999999999999945,
+      "peak": 48.476069155797916
+    },
+    {
+      "id": "k2",
+      "route": 5,
+      "time": 18.108333333332947,
+      "peak": 85.99999999999798
+    },
+    {
+      "id": "leopard2sg",
+      "route": 0,
+      "time": 17.049999999999674,
+      "peak": 59.99999999999997
+    },
+    {
+      "id": "leopard2sg",
+      "route": 1,
+      "time": 18.516666666666257,
+      "peak": 59.99999999999997
+    },
+    {
+      "id": "leopard2sg",
+      "route": 2,
+      "time": 19.858333333332848,
+      "peak": 59.99999999999997
+    },
+    {
+      "id": "leopard2sg",
+      "route": 3,
+      "time": 18.074999999999616,
+      "peak": 59.99999970509972
+    },
+    {
+      "id": "leopard2sg",
+      "route": 4,
+      "time": 2.7916666666666594,
+      "peak": 40.07581475744835
+    },
+    {
+      "id": "leopard2sg",
+      "route": 5,
+      "time": 23.6499999999993,
+      "peak": 59.99999999999997
+    },
+    {
+      "id": "hunter",
+      "route": 0,
+      "time": 13.658333333333198,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "hunter",
+      "route": 1,
+      "time": 15.158333333333113,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "hunter",
+      "route": 2,
+      "time": 15.808333333333076,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "hunter",
+      "route": 3,
+      "time": 15.491666666666427,
+      "peak": 76.9979638816198
+    },
+    {
+      "id": "hunter",
+      "route": 4,
+      "time": 2.391666666666661,
+      "peak": 46.74809397093475
+    },
+    {
+      "id": "hunter",
+      "route": 5,
+      "time": 18.9583333333329,
+      "peak": 76.99999999999994
+    },
+    {
+      "id": "leopard2a8",
+      "route": 0,
+      "time": 17.64999999999964,
+      "peak": 57.99999999999997
+    },
+    {
+      "id": "leopard2a8",
+      "route": 1,
+      "time": 19.19166666666622,
+      "peak": 57.99999999999997
+    },
+    {
+      "id": "leopard2a8",
+      "route": 2,
+      "time": 20.666666666666135,
+      "peak": 57.99999999999997
+    },
+    {
+      "id": "leopard2a8",
+      "route": 3,
+      "time": 18.78333333333291,
+      "peak": 57.99999975163324
+    },
+    {
+      "id": "leopard2a8",
+      "route": 4,
+      "time": 2.891666666666659,
+      "peak": 38.629765340744754
+    },
+    {
+      "id": "leopard2a8",
+      "route": 5,
+      "time": 24.591666666665912,
+      "peak": 57.99999999999997
+    },
+    {
+      "id": "leclercs2",
+      "route": 0,
+      "time": 13.133333333333228,
+      "peak": 80.99999999999994
+    },
+    {
+      "id": "leclercs2",
+      "route": 1,
+      "time": 14.708333333333139,
+      "peak": 80.99999999999994
+    },
+    {
+      "id": "leclercs2",
+      "route": 2,
+      "time": 15.508333333333093,
+      "peak": 80.99999999999994
+    },
+    {
+      "id": "leclercs2",
+      "route": 3,
+      "time": 15.249999999999774,
+      "peak": 80.98431270357926
+    },
+    {
+      "id": "leclercs2",
+      "route": 4,
+      "time": 2.3583333333333276,
+      "peak": 47.171040152581114
+    },
+    {
+      "id": "leclercs2",
+      "route": 5,
+      "time": 18.866666666666237,
+      "peak": 80.99999999999994
+    }
+  ],
+  "note": "Game statistics are abstractions. Checks establish role tradeoffs and deterministic limits; they do not establish competitive metagame balance."
+}

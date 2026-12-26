@@ -1,0 +1,68 @@
+{
+  "version": "33.0.0",
+  "bundleSha256": "74423a1219e3272447a8698e834e2148b7d8fc07402db4fad8a5e9afcbe7ba10",
+  "passed": 12,
+  "results": [
+    {
+      "name": "neutral expansion sends a sufficient small force and leaves a real defensive reserve",
+      "status": "passed",
+      "sent": 3,
+      "held": 12
+    },
+    {
+      "name": "already committed capture strength prevents redundant attacks on the same target",
+      "status": "passed"
+    },
+    {
+      "name": "concealed defender counts do not alter decisions until reconnaissance makes them known",
+      "status": "passed"
+    },
+    {
+      "name": "timely relief can exceed production capacity while retaining the donor reserve",
+      "status": "passed",
+      "relief": 10
+    },
+    {
+      "name": "late relief is not reissued through the staging fallback after a base is about to fall",
+      "status": "passed"
+    },
+    {
+      "name": "a one-stock silo is a legal capture target at starting tank strength",
+      "status": "passed",
+      "committed": 14
+    },
+    {
+      "name": "legal above-capacity staging breaks a stocked missile bottleneck instead of stalling forever",
+      "status": "passed",
+      "assault": 40
+    },
+    {
+      "name": "recent transfers are not immediately reversed, and the short cooldown expires normally",
+      "status": "passed"
+    },
+    {
+      "name": "construction pays real supply, respects unlocks and continues while expansion orders are active",
+      "status": "passed"
+    },
+    {
+      "name": "AI decisions conserve mobile strength and use only legal next road legs",
+      "status": "passed",
+      "decisions": 49
+    },
+    {
+      "name": "dense decision work remains bounded with eight hundred visible convoys",
+      "status": "passed",
+      "groups": 800,
+      "medianMs": 0.328125,
+      "p95Ms": 0.6305100000008679,
+      "maximumMs": 1.9103779999995822
+    },
+    {
+      "name": "full rear garrisons and a revealed fortified choke keep staging decisions bounded",
+      "status": "passed",
+      "bases": 32,
+      "medianMs": 1.8308680000000095,
+      "maximumMs": 3.117034999999305
+    }
+  ]
+}

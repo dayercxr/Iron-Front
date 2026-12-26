@@ -1,0 +1,62 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 8,
+  "results": [
+    {
+      "name": "all factions retain dispatched figure counts and exact road poses through every partial loss, at all qualities",
+      "status": "passed",
+      "cases": 384
+    },
+    {
+      "name": "actual damage and moving-render queues retain the third vehicle until total destruction",
+      "status": "passed"
+    },
+    {
+      "name": "friendly, neutral and hostile admissions retain all displayed figures through center-only parking and ordered fades",
+      "status": "passed",
+      "cases": 120
+    },
+    {
+      "name": "actual gentle-road steering has lower angular-rate variation at 30/60/120Hz, with bounded visual aim error",
+      "status": "passed",
+      "traces": [
+        {
+          "hz": 30,
+          "hullRatio": 0.5576607105957673,
+          "turretRatio": 0.46259974511338453,
+          "tailRatio": 0.7898158654011298
+        },
+        {
+          "hz": 60,
+          "hullRatio": 0.5184253727382363,
+          "turretRatio": 0.3954632606957251,
+          "tailRatio": 0.7931519322223649
+        },
+        {
+          "hz": 120,
+          "hullRatio": 0.5262197597120643,
+          "turretRatio": 0.32964470561958026,
+          "tailRatio": 0.7921023002071065
+        }
+      ]
+    },
+    {
+      "name": "parking inherits each figure's displayed hull and turret bearings without a handoff snap",
+      "status": "passed"
+    },
+    {
+      "name": "presentation is stable across angular wrap, repeated paused draws, offscreen gaps and route replacement",
+      "status": "passed"
+    },
+    {
+      "name": "settled bearings finish exactly with zero angular rate and re-entry reuses the existing state object",
+      "status": "passed"
+    },
+    {
+      "name": "physical movement, targeting, health and supply remain exact to delivered v46 despite presentation updates",
+      "status": "passed",
+      "frames": 960
+    }
+  ]
+}

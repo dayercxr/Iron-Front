@@ -1,0 +1,40 @@
+{
+  "version": "25.0.0",
+  "bundleSha256": "0338ccdf5963e297fb231f79fbb5f5203f1aeb8e55bea9d4105ca036dad2e4c6",
+  "passed": 6,
+  "results": [
+    {
+      "name": "desert: complete edge props and river continue through the native-density surround",
+      "status": "passed",
+      "props": 112
+    },
+    {
+      "name": "green: complete edge props and river continue through the native-density surround",
+      "status": "passed",
+      "props": 158
+    },
+    {
+      "name": "snow: complete edge props and river continue through the native-density surround",
+      "status": "passed",
+      "props": 112
+    },
+    {
+      "name": "ash: complete edge props and river continue through the native-density surround",
+      "status": "passed",
+      "props": 112
+    },
+    {
+      "name": "urban: complete edge props and river continue through the native-density surround",
+      "status": "passed",
+      "props": 149
+    },
+    {
+      "name": "coast: complete edge props and river continue through the native-density surround",
+      "status": "passed",
+      "props": 158
+    }
+  ],
+  "nativeRatio": 2.25,
+  "tile": "1024px crop at original density, 1 megapixel, no regeneration during frames",
+  "note": "Four forced edge props exercise complete silhouettes on every side; actual decoration uses the same pass. Scratch contact sheet includes all six biomes."
+}

@@ -1,0 +1,21 @@
+{
+  "version": "34.0.0",
+  "bundleSha256": "90b20efa40930c94166091b238ee339517b8f3b860b69bee1fe7aad632b462e5",
+  "baselineBundleSha256": "74423a1219e3272447a8698e834e2148b7d8fc07402db4fad8a5e9afcbe7ba10",
+  "passed": true,
+  "changedSourceModules": [
+    "arrivals-v9.js",
+    "assembled-game.js",
+    "index.html",
+    "model-renderer.js",
+    "presentation-v30.js",
+    "render-pool-v32.js"
+  ],
+  "unchangedStylesheets": 19,
+  "unchangedArtSourceAssetAndFontFiles": 391,
+  "unchangedSourceModules": 92,
+  "preservedArrivalCurvesAndTimings": true,
+  "rendererChangesOnlyFigureCountAndOffscreenPainting": true,
+  "cacheOnlyNormalizesHeadingIdentity": true,
+  "note": "Only cosmetic formation capacity/spacing, shared visible figure counting, fully offscreen model/label painting guards and sub-1e-12-radian render-cache heading identities change. Offscreen particle lifecycle remains unchanged. Actual poses and painted angles stay continuous; pixel equivalence is checked separately. Leader physics, paths, combat, capture strength, production, AI, Survival generation/records, save format/key/slots, art, Retina quality, render workers/cache budgets/recycling, UI styling and generic center-only parking/turn/fade curves remain exact to v33. All one/two-figure poses and parking timelines are checked separately against v33."
+}

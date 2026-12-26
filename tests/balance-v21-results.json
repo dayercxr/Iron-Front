@@ -1,0 +1,86 @@
+{
+  "version": "21.0.0",
+  "bundleSha256": "8df406f577472e8c0d9b7d5d46bf95da5b95888afee0e83d88a1088aca4642d2",
+  "passed": 13,
+  "results": [
+    {
+      "name": "live tree is smaller, has unique meaningful nodes and no cross-branch prerequisites",
+      "status": "passed"
+    },
+    {
+      "name": "every program is reachable from a foundation with no cycles or redundant incoming edge",
+      "status": "passed"
+    },
+    {
+      "name": "platform unlocks and all six fortification stages remain available",
+      "status": "passed"
+    },
+    {
+      "name": "interception research no longer requires missile or aircraft technology",
+      "status": "passed"
+    },
+    {
+      "name": "starting missile damage, radius and cycle are increased cautiously and equally for both sides",
+      "status": "passed"
+    },
+    {
+      "name": "full specialization stays within a modest increase over the v20 complete missile stack",
+      "status": "passed"
+    },
+    {
+      "name": "each new research effect changes its promised stat and retired filler effects do not remain indexed",
+      "status": "passed"
+    },
+    {
+      "name": "payload, blast radius and assembly upgrades increase only their stated missile statistics",
+      "status": "passed"
+    },
+    {
+      "name": "direct hits are deadlier but a starting missile cannot erase or capture a full base",
+      "status": "passed"
+    },
+    {
+      "name": "falloff, friendly-fire exclusion and fortification still constrain wider blasts",
+      "status": "passed"
+    },
+    {
+      "name": "baseline Sentinel point defense still intercepts a lone starting missile",
+      "status": "passed"
+    },
+    {
+      "name": "the same direct-hit increase applies to hostile missiles without bypassing player fortifications",
+      "status": "passed"
+    },
+    {
+      "name": "all missile models and fortification tiers have finite bounded production, payload and capacity",
+      "status": "passed"
+    }
+  ],
+  "catalog": {
+    "programs": 112,
+    "previous": 154,
+    "newPrograms": 19,
+    "maximumDepth": 6
+  },
+  "basic": {
+    "model": "trident",
+    "damage": 3.6,
+    "capacity": 3,
+    "production": 0.021739130434782608,
+    "flightSpeed": 1,
+    "radius": 62,
+    "hp": 1,
+    "penetration": 0
+  },
+  "advanced": {
+    "model": "trident",
+    "damage": 6.0375000000000005,
+    "capacity": 5,
+    "production": 0.029217391304347827,
+    "flightSpeed": 1.4655599999999998,
+    "radius": 74.88,
+    "hp": 1.25,
+    "penetration": 0.025
+  },
+  "note": "Deterministic stat/impact/interception checks. Not a claim of human multiplayer balance or hardware FPS."
+}

@@ -1,0 +1,25 @@
+{
+  "version": "43.0.0",
+  "bundleSha256": "5a09f867ac4b6800a34c83b1549d797928f732be21bd2f2afefa962d03527684",
+  "passed": true,
+  "runtimeAndNonStyleHtmlByteExactExceptReleaseMarker": true,
+  "preservedExistingFiles": 1294,
+  "protectedOriginalArtFontStyles": 411,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/assembled-game.js"
+  ],
+  "newStylesheet": "src/interface-v43.css",
+  "reviewCoverage": [
+    "Campaign mission list and chapter screen",
+    "Research viewport, navigation and inspector",
+    "Arsenal and base hardware",
+    "Settings and all three audio ranges",
+    "Nation selection, manual and pause content"
+  ],
+  "browserValidation": "Chromium binary unavailable; rules and native-control compatibility reviewed; Canvas smoke regressions passed"
+}

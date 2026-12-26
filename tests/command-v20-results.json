@@ -1,0 +1,132 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 29,
+  "results": [
+    {
+      "name": "hq: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "armor: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "air: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "relay: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "fort: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "missile: both installations fit audited ground bays at all 3 families and 7 tiers",
+      "status": "passed"
+    },
+    {
+      "name": "silo installations clear every native shaft, paired tube and VLS aperture",
+      "status": "passed"
+    },
+    {
+      "name": "initial and delayed base volley shots emerge at the rendered scaled muzzle",
+      "status": "passed"
+    },
+    {
+      "name": "national flag compositing remains animated, bounded and cosmetic at multiple zoom densities",
+      "status": "passed"
+    },
+    {
+      "name": "ground bays preserve dense-map projection and source footprint metadata",
+      "status": "passed"
+    },
+    {
+      "name": "material denoising reduces isolated grain while preserving alpha and strong seams",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research -1: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 0: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 1: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 2: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 3: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 4: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research 5: unique cards, complete links, topological order and no overlaps",
+      "status": "passed"
+    },
+    {
+      "name": "research prices, prerequisites, inventory and save transaction remain intact",
+      "status": "passed"
+    },
+    {
+      "name": "large interface preference scales card geometry and survives save validation",
+      "status": "passed"
+    },
+    {
+      "name": "old saves receive readable interface and sound defaults without changing progression",
+      "status": "passed"
+    },
+    {
+      "name": "button sounds distinguish navigation, selection, command, return and confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "uiHover cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiSelect cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiNav cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiBack cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiCommand cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiConfirm cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    },
+    {
+      "name": "uiDenied cue has distinct finite non-silent PCM with clean one-shot edges",
+      "status": "passed"
+    }
+  ],
+  "validatedJavaScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+  "priorBundleSha256": "bd7659408e22da315b43dd26eddd935533d8dfabed9d7b82eb5e8fd25377263c",
+  "scope": "These Native Canvas/harness checks extract only the script, and do not load CSS. The final dispatch font/grid correction changed CSS only; the tested script and embedded art are byte-identical. Browser layout checks bind directly to the final whole HTML.",
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

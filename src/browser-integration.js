@@ -1,0 +1,8 @@
+function save(){
+ if(!TRAINING.active&&battle&&!home){profile.lastMode=battle.mode;if(battle.result||battle.settled)clearOperation(battle.mode);else profile.saves[battle.mode]=battle}
+ try{localStorage.setItem(KEY,JSON.stringify(profileSaveSnapshot()));lastSaveFailed=false;$('saveStatus').textContent='✓ PROGRESS SAVED'}catch(e){if(!lastSaveFailed)toast('Automatic storage is unavailable. Export a backup in Settings.');lastSaveFailed=true;$('saveStatus').textContent='STORAGE UNAVAILABLE · EXPORT A BACKUP'}
+}
+function importSaveText(raw){try{if(typeof raw!=='string'||raw.length>16*1024*1024)throw Error('The save exceeds the 16 MB limit.');const p=validProfile(JSON.parse(raw));discardTutorial();battle=null;profile=p;applyInterfaceScale();applyCommandIdentity();goHome();save();toast('Progress restored. Resume Campaign or Survival from the main menu.');return true}catch(err){toast('Could not import: '+err.message);return false}}
+function requestImport(){$('importInput').click()}
+async function toggleFullscreen(){try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else toast('Use Control-Command-F to enter full screen.')}catch(e){toast('Download the HTML and open it directly to use full screen.')}}
+function exportSave(){save();const data=JSON.stringify(profileSaveSnapshot(),null,2),blob=new Blob([data],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Iron-Front-save-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Progress backup exported.')}

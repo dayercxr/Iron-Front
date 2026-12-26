@@ -1,0 +1,34 @@
+{
+  "version": "39.0.0",
+  "bundleSha256": "a91d852e39c9dcff314eb8448b80ee89fe5a782fee7d9a30b4c6d69baa1228c8",
+  "passed": 4,
+  "results": [
+    {
+      "name": "real browser native-view transitions settle into a sharp single view",
+      "status": "passed",
+      "cases": 24
+    },
+    {
+      "name": "250 pointer moves preserve the latest subpixel pan and defer battlefield layout/clamping to one rendered frame",
+      "status": "passed",
+      "beforeDraw": 0,
+      "afterDraw": 3,
+      "pan": [
+        92.13,
+        -57.26999999999998
+      ],
+      "drag": null,
+      "focus": null
+    },
+    {
+      "name": "native mixed-faction live/parking figures keep global depth and exact capture handoff views",
+      "status": "passed",
+      "frames": 12
+    },
+    {
+      "name": "rapid input and mixed convoy capture rendering produce no browser errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

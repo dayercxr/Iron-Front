@@ -1,0 +1,1450 @@
+{
+  "version": "41.0.0",
+  "bundleSha256": "e74b7430a61c9d9d125a1b4259a7cf2184396a44fa4096f65e0b2006cb758c13",
+  "passed": 5,
+  "results": [
+    {
+      "name": "settled native model sampling matches supplied v40 exactly against the same 4x reference",
+      "status": "passed",
+      "cases": 150,
+      "errorRatio": 1,
+      "improved": 0,
+      "byModel": {
+        "abrams": {
+          "ratio": 1,
+          "improved": 0,
+          "cases": 30
+        },
+        "sep": {
+          "ratio": 1,
+          "improved": 0,
+          "cases": 30
+        },
+        "hunter": {
+          "ratio": 1,
+          "improved": 0,
+          "cases": 30
+        },
+        "huey": {
+          "ratio": 1,
+          "improved": 0,
+          "cases": 30
+        },
+        "ka52": {
+          "ratio": 1,
+          "improved": 0,
+          "cases": 30
+        }
+      }
+    },
+    {
+      "name": "stable sampling tiers always meet physical pixel demand up to the native source limit",
+      "status": "passed",
+      "cases": 48000
+    },
+    {
+      "name": "rapid continuous zoom rebuilds a fixed unit pose in a few stable tiers",
+      "status": "passed",
+      "sweep": {
+        "baseline": 0,
+        "current": 0
+      }
+    },
+    {
+      "name": "unit filtering retains an oversampling margin and bounded source/tint/view caches",
+      "status": "passed",
+      "cases": 28
+    },
+    {
+      "name": "continuous headings reuse layers and source revisions fully repaint them without allocations",
+      "status": "passed"
+    }
+  ],
+  "quality": {
+    "cases": 150,
+    "current": 24874158,
+    "baseline": 24874158,
+    "ratio": 1,
+    "improved": 0,
+    "byModel": {
+      "abrams": {
+        "ratio": 1,
+        "improved": 0,
+        "cases": 30
+      },
+      "sep": {
+        "ratio": 1,
+        "improved": 0,
+        "cases": 30
+      },
+      "hunter": {
+        "ratio": 1,
+        "improved": 0,
+        "cases": 30
+      },
+      "huey": {
+        "ratio": 1,
+        "improved": 0,
+        "cases": 30
+      },
+      "ka52": {
+        "ratio": 1,
+        "improved": 0,
+        "cases": 30
+      }
+    },
+    "rows": [
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 277649,
+        "baseline": 277649,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 316789,
+        "baseline": 316789,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 328687,
+        "baseline": 328687,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 316268,
+        "baseline": 316268,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 170944,
+        "baseline": 170944,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 167110,
+        "baseline": 167110,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 154188,
+        "baseline": 154188,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 174916,
+        "baseline": 174916,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 190099,
+        "baseline": 190099,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 197187,
+        "baseline": 197187,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 395571,
+        "baseline": 395571,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 420648,
+        "baseline": 420648,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 397566,
+        "baseline": 397566,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 368139,
+        "baseline": 368139,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 235302,
+        "baseline": 235302,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 230467,
+        "baseline": 230467,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 213643,
+        "baseline": 213643,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 240517,
+        "baseline": 240517,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 215952,
+        "baseline": 215952,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 215842,
+        "baseline": 215842,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 199875,
+        "baseline": 199875,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 202957,
+        "baseline": 202957,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 196118,
+        "baseline": 196118,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 199496,
+        "baseline": 199496,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 131246,
+        "baseline": 131246,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 129091,
+        "baseline": 129091,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 125509,
+        "baseline": 125509,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 120476,
+        "baseline": 120476,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 123458,
+        "baseline": 123458,
+        "ratio": 1
+      },
+      {
+        "id": "abrams",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 115633,
+        "baseline": 115633,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 324543,
+        "baseline": 324543,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 360593,
+        "baseline": 360593,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 319749,
+        "baseline": 319749,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 285731,
+        "baseline": 285731,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 186826,
+        "baseline": 186826,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 175373,
+        "baseline": 175373,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 197130,
+        "baseline": 197130,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 185092,
+        "baseline": 185092,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 172591,
+        "baseline": 172591,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 178119,
+        "baseline": 178119,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 441004,
+        "baseline": 441004,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 430485,
+        "baseline": 430485,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 401797,
+        "baseline": 401797,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 447554,
+        "baseline": 447554,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 242186,
+        "baseline": 242186,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 279897,
+        "baseline": 279897,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 259108,
+        "baseline": 259108,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 251853,
+        "baseline": 251853,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 216998,
+        "baseline": 216998,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 213218,
+        "baseline": 213218,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 214463,
+        "baseline": 214463,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 203872,
+        "baseline": 203872,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 200582,
+        "baseline": 200582,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 194199,
+        "baseline": 194199,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 128800,
+        "baseline": 128800,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 129633,
+        "baseline": 129633,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 137994,
+        "baseline": 137994,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 137270,
+        "baseline": 137270,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 131344,
+        "baseline": 131344,
+        "ratio": 1
+      },
+      {
+        "id": "sep",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 134761,
+        "baseline": 134761,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 109086,
+        "baseline": 109086,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 117457,
+        "baseline": 117457,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 85989,
+        "baseline": 85989,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 99095,
+        "baseline": 99095,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 61829,
+        "baseline": 61829,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 75423,
+        "baseline": 75423,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 66503,
+        "baseline": 66503,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 59788,
+        "baseline": 59788,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 67706,
+        "baseline": 67706,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 66705,
+        "baseline": 66705,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 106032,
+        "baseline": 106032,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 133308,
+        "baseline": 133308,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 124587,
+        "baseline": 124587,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 117804,
+        "baseline": 117804,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 83564,
+        "baseline": 83564,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 86010,
+        "baseline": 86010,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 78388,
+        "baseline": 78388,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 80079,
+        "baseline": 80079,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 70613,
+        "baseline": 70613,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 78273,
+        "baseline": 78273,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 58106,
+        "baseline": 58106,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 56128,
+        "baseline": 56128,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 55735,
+        "baseline": 55735,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 54167,
+        "baseline": 54167,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 41480,
+        "baseline": 41480,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 48479,
+        "baseline": 48479,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 44965,
+        "baseline": 44965,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 39821,
+        "baseline": 39821,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 44470,
+        "baseline": 44470,
+        "ratio": 1
+      },
+      {
+        "id": "hunter",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 40045,
+        "baseline": 40045,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 101717,
+        "baseline": 101717,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 114035,
+        "baseline": 114035,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 113753,
+        "baseline": 113753,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 92144,
+        "baseline": 92144,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 92067,
+        "baseline": 92067,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 95803,
+        "baseline": 95803,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 118668,
+        "baseline": 118668,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 96474,
+        "baseline": 96474,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 112744,
+        "baseline": 112744,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 95937,
+        "baseline": 95937,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 152788,
+        "baseline": 152788,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 160748,
+        "baseline": 160748,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 169941,
+        "baseline": 169941,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 165397,
+        "baseline": 165397,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 150522,
+        "baseline": 150522,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 159624,
+        "baseline": 159624,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 134098,
+        "baseline": 134098,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 148173,
+        "baseline": 148173,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 150747,
+        "baseline": 150747,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 165512,
+        "baseline": 165512,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 130157,
+        "baseline": 130157,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 129490,
+        "baseline": 129490,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 123911,
+        "baseline": 123911,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 125937,
+        "baseline": 125937,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 132866,
+        "baseline": 132866,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 134719,
+        "baseline": 134719,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 134350,
+        "baseline": 134350,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 141045,
+        "baseline": 141045,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 126284,
+        "baseline": 126284,
+        "ratio": 1
+      },
+      {
+        "id": "huey",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 125348,
+        "baseline": 125348,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 119841,
+        "baseline": 119841,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 147111,
+        "baseline": 147111,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 121439,
+        "baseline": 121439,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 108324,
+        "baseline": 108324,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 110555,
+        "baseline": 110555,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 102927,
+        "baseline": 102927,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 110141,
+        "baseline": 110141,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 116324,
+        "baseline": 116324,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 117163,
+        "baseline": 117163,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 0.55,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 105469,
+        "baseline": 105469,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 180656,
+        "baseline": 180656,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 197269,
+        "baseline": 197269,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 185826,
+        "baseline": 185826,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 199115,
+        "baseline": 199115,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 156312,
+        "baseline": 156312,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 146656,
+        "baseline": 146656,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 155999,
+        "baseline": 155999,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 155670,
+        "baseline": 155670,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 156790,
+        "baseline": 156790,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 153939,
+        "baseline": 153939,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.125,
+        "current": 199023,
+        "baseline": 199023,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.12,
+        "dx": 0.625,
+        "current": 193589,
+        "baseline": 193589,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.125,
+        "current": 205506,
+        "baseline": 205506,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.17,
+        "dx": 0.625,
+        "current": 201148,
+        "baseline": 201148,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.125,
+        "current": 187633,
+        "baseline": 187633,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.21,
+        "dx": 0.625,
+        "current": 197475,
+        "baseline": 197475,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.125,
+        "current": 181409,
+        "baseline": 181409,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.27,
+        "dx": 0.625,
+        "current": 186222,
+        "baseline": 186222,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.125,
+        "current": 187836,
+        "baseline": 187836,
+        "ratio": 1
+      },
+      {
+        "id": "ka52",
+        "scale": 1.75,
+        "angle": 0.31,
+        "dx": 0.625,
+        "current": 186049,
+        "baseline": 186049,
+        "ratio": 1
+      }
+    ]
+  },
+  "note": "Reference is the single native perspective reprojected at 4x pixel density followed by high-quality downsampling. Unlike the old test, it does not treat permanent crossfading of different native perspectives as ground truth. Error is summed RGB squared error over the same backgrounds. This tests sampling consistency, not changes to model geometry or art."
+}

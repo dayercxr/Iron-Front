@@ -1,0 +1,22 @@
+{
+  "version": "44.0.0",
+  "bundleSha256": "ef98d16e7a28b655d3422ad8d3d6284fb75b84c515601b4c22c6e839325b0c9f",
+  "passed": true,
+  "baseline": "recovered delivered v43 source ZIP",
+  "preservedFiles": 1297,
+  "protectedArtFontStyleFiles": 412,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/arsenal-ui.js",
+    "src/arsenal-v9.js",
+    "src/assembled-game.js",
+    "src/model-renderer.js"
+  ],
+  "simulationBalanceSaveAndRenderingSourcesPreserved": true,
+  "renderCacheChange": "temporary armory atlas pins only",
+  "originalPortraitRendererPreserved": true
+}

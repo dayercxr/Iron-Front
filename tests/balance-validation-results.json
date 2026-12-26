@@ -1,0 +1,247 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 40,
+  "results": [
+    {
+      "name": "all tier-zero tank and aircraft capacities stay exactly 15 and 10 even with full storage research",
+      "status": "passed"
+    },
+    {
+      "name": "seven fortification tiers strictly increase storage, generation, capture defense and blast protection",
+      "status": "passed"
+    },
+    {
+      "name": "standard depot, airfield and silo regeneration take 5, 7 and 50 seconds before research",
+      "status": "passed"
+    },
+    {
+      "name": "neutral bases never generate units at any fortification tier",
+      "status": "passed"
+    },
+    {
+      "name": "base production never exceeds capacity for any owner, base type or fortification tier",
+      "status": "passed"
+    },
+    {
+      "name": "fortification III, IV and V require their separate research programs and charge once",
+      "status": "passed"
+    },
+    {
+      "name": "captured higher-tier bases retain capacity and hardware without granting research unlocks",
+      "status": "passed"
+    },
+    {
+      "name": "reinforcements cost 18 supply, add four points and use a 55-second cooldown",
+      "status": "passed"
+    },
+    {
+      "name": "reinforcements clamp their gain at capacity and refuse a full base without charging",
+      "status": "passed"
+    },
+    {
+      "name": "all reinforcement research and reactive gun installations respect garrison capacity",
+      "status": "passed"
+    },
+    {
+      "name": "field supply grows at the documented rate and every faction has the same base economy",
+      "status": "passed"
+    },
+    {
+      "name": "field supply, reserve delivery and capture rewards never exceed the field supply cap",
+      "status": "passed"
+    },
+    {
+      "name": "air support costs 40, deals 3.5 before blast armor and has a 55-second cooldown",
+      "status": "passed"
+    },
+    {
+      "name": "fortification protects against air support and researched suppression uses advertised durations",
+      "status": "passed"
+    },
+    {
+      "name": "first capture supply is awarded once and retakes cannot farm supply",
+      "status": "passed"
+    },
+    {
+      "name": "salvage research awards three supply per destroyed convoy with no repeated reward",
+      "status": "passed"
+    },
+    {
+      "name": "allied arrivals merge above production capacity and never lose strength",
+      "status": "passed"
+    },
+    {
+      "name": "over-limit garrisons survive saving and production pauses without discarding them",
+      "status": "passed"
+    },
+    {
+      "name": "v12 holding formations merge once when their old save is prepared",
+      "status": "passed"
+    },
+    {
+      "name": "missile capture uses twelve points per displayed whole defender",
+      "status": "passed"
+    },
+    {
+      "name": "campaign starting defenses and all architecture stay fixed across replays",
+      "status": "passed"
+    },
+    {
+      "name": "mixed theaters give the player and each rival both tank and air mobility",
+      "status": "passed"
+    },
+    {
+      "name": "survival starting defenses use deterministic per-faction budgets across early and late levels",
+      "status": "passed"
+    },
+    {
+      "name": "survival advances each pressure axis gradually and bounds the eventual pressure multipliers",
+      "status": "passed"
+    },
+    {
+      "name": "survival reserve deliveries only fill available occupied capacity",
+      "status": "passed"
+    },
+    {
+      "name": "new survival waves pass their difficulty level into defense generation before initialization",
+      "status": "passed"
+    },
+    {
+      "name": "old active battles migrate once while research, currencies, road positions and identity survive",
+      "status": "passed"
+    },
+    {
+      "name": "new fortification and balance markers reject malformed imports",
+      "status": "passed"
+    },
+    {
+      "name": "all balanced research descriptions, prices and module multipliers are finite and connected",
+      "status": "passed"
+    },
+    {
+      "name": "balanced hardware retains meaningful payload, rate, mobility and coverage tradeoffs",
+      "status": "passed"
+    },
+    {
+      "name": "command controls display research gates, current regeneration and the smaller support prices",
+      "status": "passed"
+    },
+    {
+      "name": "merged reinforcements redeploy with normal fractions and fresh base orders",
+      "status": "passed"
+    },
+    {
+      "name": "over-limit production resumes only after deploying below the production threshold",
+      "status": "passed"
+    },
+    {
+      "name": "building or upgrading a gun never clamps an over-limit garrison",
+      "status": "passed"
+    },
+    {
+      "name": "reinforcements routed toward a farther base still stop at an allied airfield and return",
+      "status": "passed"
+    },
+    {
+      "name": "missile fraction previews remain accurate after removing field holding controls",
+      "status": "passed"
+    },
+    {
+      "name": "wreckage lasts three active seconds and stays paused with the battlefield",
+      "status": "passed"
+    },
+    {
+      "name": "terrain-contact artwork differs by biome and stays within its bounded cache",
+      "status": "passed"
+    },
+    {
+      "name": "legacy holding formations at newly hostile bases resume their assault without disappearing",
+      "status": "passed"
+    },
+    {
+      "name": "the raised badge on a tall missile silo remains selectable through pointer controls",
+      "status": "passed"
+    }
+  ],
+  "generation": [
+    {
+      "wave": 1,
+      "maps": 16,
+      "maxFort": 1,
+      "fortified": 57,
+      "guns": 21,
+      "bases": 220
+    },
+    {
+      "wave": 2,
+      "maps": 16,
+      "maxFort": 1,
+      "fortified": 58,
+      "guns": 23,
+      "bases": 228
+    },
+    {
+      "wave": 5,
+      "maps": 16,
+      "maxFort": 1,
+      "fortified": 74,
+      "guns": 37,
+      "bases": 265
+    },
+    {
+      "wave": 6,
+      "maps": 16,
+      "maxFort": 2,
+      "fortified": 77,
+      "guns": 40,
+      "bases": 271
+    },
+    {
+      "wave": 10,
+      "maps": 16,
+      "maxFort": 2,
+      "fortified": 101,
+      "guns": 52,
+      "bases": 318
+    },
+    {
+      "wave": 11,
+      "maps": 16,
+      "maxFort": 3,
+      "fortified": 107,
+      "guns": 60,
+      "bases": 330
+    },
+    {
+      "wave": 16,
+      "maps": 16,
+      "maxFort": 4,
+      "fortified": 90,
+      "guns": 103,
+      "bases": 352
+    },
+    {
+      "wave": 21,
+      "maps": 16,
+      "maxFort": 5,
+      "fortified": 85,
+      "guns": 109,
+      "bases": 352
+    },
+    {
+      "wave": 30,
+      "maps": 16,
+      "maxFort": 6,
+      "fortified": 85,
+      "guns": 109,
+      "bases": 352
+    }
+  ],
+  "testedBundleSha256": "1c5f1493ca8e348e10c5536feaae9163cea5bb654844539d95142ff8cfe909cf",
+  "componentReuse": {
+    "priorScriptSha256": "ce63ffd155fdc3cb0ee609036400256a39227970b301d4e29e932047dce2f738",
+    "onlyExecutableDelta": "if(!modalOpen&&!MATERIALS.pending.size){ART.frameUse.clear();trimArt()}",
+    "scope": "Only idle-home source eviction changed. All remaining executable bytes, battle rendering, simulation, flags, materials, assets, markup and CSS are exact. Home-budget Native and browser checks exercise the new branch. Prior scenario results are retained, not represented as reruns."
+  }
+}

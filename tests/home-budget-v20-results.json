@@ -1,0 +1,23 @@
+{
+  "version": "20.0.0",
+  "bundleSha256": "f3b232e9ebd5a6897c2fe846a19a63a49c045c5acb346889262d319bbcc10546",
+  "passed": 4,
+  "results": [
+    {
+      "name": "idle menu defers source eviction while finish jobs retain their input images",
+      "status": "passed"
+    },
+    {
+      "name": "open asset previews retain their sources during preparation",
+      "status": "passed"
+    },
+    {
+      "name": "returning to the idle menu clears old frame pins and restores the decoded-source budget",
+      "status": "passed"
+    },
+    {
+      "name": "source housekeeping changes neither profile, worker health nor Retina resolution",
+      "status": "passed"
+    }
+  ]
+}

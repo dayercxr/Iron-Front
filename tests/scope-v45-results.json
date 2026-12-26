@@ -1,0 +1,23 @@
+{
+  "version": "45.0.0",
+  "bundleSha256": "b20857868264b0efe93e384187fb3776a948b9a778484d205652dc193932c20f",
+  "passed": true,
+  "baseline": "delivered v44 source ZIP",
+  "preservedFiles": 1304,
+  "protectedArtFontStyleFiles": 412,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/assembled-game.js",
+    "src/materials-v20.js",
+    "src/model-renderer.js",
+    "src/unit-views-v37.js",
+    "tests/harness.cjs"
+  ],
+  "physicalMotionRoadGenerationBalanceCombatSaveArmorySourcesByteExact": true,
+  "rendererChange": "tank display heading arguments only; positions, depth and model drawing preserved",
+  "newRuntimeSource": "src/road-bearing-v45.js"
+}

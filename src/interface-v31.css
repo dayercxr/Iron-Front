@@ -1,0 +1,27 @@
+                                                                            
+#app .campaign-screen{max-height:calc(100dvh - 40px);display:flex;flex-direction:column}
+#app .campaign-chapters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+#app .campaign-chapters button{min-width:0;flex:1 1 60px;white-space:nowrap;padding:9px 10px}
+#app .campaign-chapters .active{border-color:#c8ae78;color:#e7d8b8;background:#353c36}
+#app .campaign-missions{overflow-y:auto;min-height:0;scrollbar-gutter:stable}
+#app .campaign-footer{flex-shrink:0;gap:12px}
+#app .arsenal-category span{min-width:0}
+#app .arsenal-category strong,#app .arsenal-category small,#app .arsenal-category em{overflow-wrap:anywhere}
+#app .arsenal-card-actions button{white-space:normal;overflow-wrap:anywhere;min-width:0;height:auto;min-height:38px}
+#app .arsenal-card-top{gap:8px;flex-wrap:wrap}
+#app .arsenal-card-top b{overflow-wrap:anywhere}
+@media(max-width:650px){#app .campaign-screen{max-height:calc(100dvh - 20px)}#app .campaign-chapters{gap:5px}#app .campaign-chapters button{flex-basis:45px;padding:8px 5px}}
+#app .hardware-sections{display:flex;flex-wrap:wrap;gap:10px;padding:0 0 15px;flex-shrink:0}
+#app .hardware-sections .active{color:#e7d8b8;border-color:#c8ae78;background:#353c36}
+                                                                             
+#app .hardware-sections,#app .campaign-chapters{height:auto;flex-shrink:0;align-items:center}
+#app .hardware-sections button{height:auto;min-height:38px;padding:10px 14px;flex:0 1 auto}
+@media(max-height:600px){
+ #app .hardware-workspace .workspace-head{padding:10px 20px;min-height:60px}
+ #app .hardware-workspace .arsenal-layout{padding-top:12px;gap:12px}
+ #app .hardware-workspace .arsenal-toolbar{min-height:0;padding:0 0 8px;flex-direction:row;align-items:center}
+ #app .hardware-workspace .arsenal-toolbar p{display:none}
+ #app .hardware-workspace .hardware-sections{padding-bottom:8px;gap:8px}
+ #app .hardware-workspace .hardware-sections button{min-height:32px;padding:7px 12px;font-size:calc(14px * var(--ui-scale,1))}
+ #app .hardware-workspace .arsenal-footer{padding:8px 20px}
+}

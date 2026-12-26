@@ -1,0 +1,2125 @@
+{
+  "version": "15.3.0",
+  "bundleSha256": "61fc7412ba1e32e43b116e39cf049cad253ab33f2d9359bdb863d39013251fd8",
+  "passed": 214,
+  "results": [
+    {
+      "name": "hq variant 0 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 0 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 0 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 0 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq 0: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq 0: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq 0: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 0 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 0 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 0 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq 0: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq 1: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq 1: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq 1: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 1 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq 1: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq 2: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq 2: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq 2: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq variant 2 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "hq 2: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor 0: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor 0: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor 0: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 0 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor 0: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor 1: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor 1: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor 1: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 1 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor 1: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor 2: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor 2: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor 2: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor variant 2 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "armor 2: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air 0: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air 0: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air 0: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 0 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air 0: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air 1: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air 1: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air 1: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 1 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air 1: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air 2: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air 2: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air 2: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air variant 2 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "air 2: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay 0: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay 0: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay 0: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 0 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay 0: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay 1: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay 1: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay 1: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 1 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay 1: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay 2: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay 2: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay 2: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay variant 2 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "relay 2: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort 0: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort 0: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort 0: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 0 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort 0: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort 1: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort 1: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort 1: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 1 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort 1: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort 2: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort 2: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort 2: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort variant 2 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "fort 2: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile 0: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile 0: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile 0: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 0 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile 0: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile 1: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile 1: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile 1: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 1 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile 1: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 0: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 1: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 2: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 3: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile 2: faction 2 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile 2: faction 3 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile 2: faction 4 preserves native rendered luminance",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 4: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 5: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile variant 2 tier 6: native shadows, grain and unpainted materials retained",
+      "status": "passed"
+    },
+    {
+      "name": "missile 2: foreground walls retain native transparency",
+      "status": "passed"
+    },
+    {
+      "name": "army #000000 keeps a distinct readable ownership badge",
+      "status": "passed"
+    },
+    {
+      "name": "army #ffffff keeps a distinct readable ownership badge",
+      "status": "passed"
+    },
+    {
+      "name": "army #91c9f5 keeps a distinct readable ownership badge",
+      "status": "passed"
+    },
+    {
+      "name": "army #cf795b keeps a distinct readable ownership badge",
+      "status": "passed"
+    },
+    {
+      "name": "army #72d5b7 keeps a distinct readable ownership badge",
+      "status": "passed"
+    },
+    {
+      "name": "repeated draws reuse the existing bounded tint cache",
+      "status": "passed"
+    },
+    {
+      "name": "warm concrete, deep shadows and transparent edges are never covered by faction paint",
+      "status": "passed"
+    },
+    {
+      "name": "recognition accents follow panel boundaries while leaving broad panel centres unpainted",
+      "status": "passed"
+    },
+    {
+      "name": "accents are measurably more prevalent than 15.2 while most native material pixels remain untouched",
+      "status": "passed"
+    },
+    {
+      "name": "tank arrivals turn, park and fade for the longer requested duration",
+      "status": "passed"
+    },
+    {
+      "name": "tank reinforcements merge once above capacity while the longer parking animation plays",
+      "status": "passed"
+    },
+    {
+      "name": "tank failed assaults still explode on the first contact tick without a parking delay",
+      "status": "passed"
+    },
+    {
+      "name": "heli arrivals turn, park and fade for the longer requested duration",
+      "status": "passed"
+    },
+    {
+      "name": "heli reinforcements merge once above capacity while the longer parking animation plays",
+      "status": "passed"
+    },
+    {
+      "name": "heli failed assaults still explode on the first contact tick without a parking delay",
+      "status": "passed"
+    },
+    {
+      "name": "staggered followers finish fading before their bounded arrival record is removed",
+      "status": "passed"
+    }
+  ],
+  "stats": [
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.027944912333533713,
+      "meanRGBChange": 2.297996274732879,
+      "unchangedFraction": 0.8730258314930067,
+      "strongAccentFraction": 0.12117713979789868,
+      "neutralMaterialMeanError": 0.028729035493397226
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.027378293512019435,
+      "meanRGBChange": 2.1004893769071757,
+      "unchangedFraction": 0.880552362785617,
+      "strongAccentFraction": 0.11273874446699762,
+      "neutralMaterialMeanError": 0.02467214698117662
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.048712058943018076,
+      "meanRGBChange": 2.695304768155349,
+      "unchangedFraction": 0.7755883364065381,
+      "strongAccentFraction": 0.20555052036128388,
+      "neutralMaterialMeanError": 0.025727826675693975
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.046258398542172764,
+      "meanRGBChange": 2.6488241989903467,
+      "unchangedFraction": 0.7800024501171462,
+      "strongAccentFraction": 0.20183605653645315,
+      "neutralMaterialMeanError": 0.025224188929057704
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.045729618666722795,
+      "meanRGBChange": 2.557207522727131,
+      "unchangedFraction": 0.7812022203643868,
+      "strongAccentFraction": 0.19913234064667737,
+      "neutralMaterialMeanError": 0.046192302424325433
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.0550363871903783,
+      "meanRGBChange": 2.5191458280897407,
+      "unchangedFraction": 0.7724634677168618,
+      "strongAccentFraction": 0.20482507439705078,
+      "neutralMaterialMeanError": 0.043318399855190516
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.05555649321021009,
+      "meanRGBChange": 2.55456575532621,
+      "unchangedFraction": 0.7701973565091436,
+      "strongAccentFraction": 0.20640956002172733,
+      "neutralMaterialMeanError": 0.04752385580491253
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.024897082684856874,
+      "meanRGBChange": 1.8675425234831253,
+      "unchangedFraction": 0.8894748170469221,
+      "strongAccentFraction": 0.1042004702142455,
+      "neutralMaterialMeanError": 0.024450814366669748
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.023891863088355288,
+      "meanRGBChange": 1.7076894879694278,
+      "unchangedFraction": 0.8963459501419088,
+      "strongAccentFraction": 0.09729039144180932,
+      "neutralMaterialMeanError": 0.03565098495974072
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.03901885994245393,
+      "meanRGBChange": 2.5902325219690754,
+      "unchangedFraction": 0.8017497472587293,
+      "strongAccentFraction": 0.18133602924022085,
+      "neutralMaterialMeanError": 0.031298815643727454
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.03854224585873644,
+      "meanRGBChange": 2.5535038926489473,
+      "unchangedFraction": 0.8049580723185741,
+      "strongAccentFraction": 0.17739338771087831,
+      "neutralMaterialMeanError": 0.03181104129263914
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.038679242136264134,
+      "meanRGBChange": 2.4487733295270515,
+      "unchangedFraction": 0.807341241520235,
+      "strongAccentFraction": 0.1755226840756962,
+      "neutralMaterialMeanError": 0.04240889034155908
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.04038842794437256,
+      "meanRGBChange": 2.4543546694648852,
+      "unchangedFraction": 0.8022774633108198,
+      "strongAccentFraction": 0.17875352851632353,
+      "neutralMaterialMeanError": 0.04989389991673158
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.039547827470954644,
+      "meanRGBChange": 2.47975296495116,
+      "unchangedFraction": 0.802765036968443,
+      "strongAccentFraction": 0.178765210597138,
+      "neutralMaterialMeanError": 0.03354630492108681
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.03141091478847742,
+      "meanRGBChange": 2.4152692405554657,
+      "unchangedFraction": 0.8615563858422723,
+      "strongAccentFraction": 0.13186292234140853,
+      "neutralMaterialMeanError": 0.02677894016947885
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.03031260973977364,
+      "meanRGBChange": 2.2885371966982615,
+      "unchangedFraction": 0.8653675052163301,
+      "strongAccentFraction": 0.12774300224400614,
+      "neutralMaterialMeanError": 0.01622949290607414
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.05353583131044565,
+      "meanRGBChange": 2.550912010227178,
+      "unchangedFraction": 0.7774801579752384,
+      "strongAccentFraction": 0.20320668427020158,
+      "neutralMaterialMeanError": 0.019485828488372093
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.048279734891028325,
+      "meanRGBChange": 2.5447689657754626,
+      "unchangedFraction": 0.7772485583763948,
+      "strongAccentFraction": 0.2012506552834569,
+      "neutralMaterialMeanError": 0.021794871794871794
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.0456447760532112,
+      "meanRGBChange": 2.4667110125646503,
+      "unchangedFraction": 0.7852180339985219,
+      "strongAccentFraction": 0.19519586104951958,
+      "neutralMaterialMeanError": 0.01991057859612801
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.05351089259029452,
+      "meanRGBChange": 2.4487711241509715,
+      "unchangedFraction": 0.7769799905237453,
+      "strongAccentFraction": 0.20030615592083684,
+      "neutralMaterialMeanError": 0.024125360465748952
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.04868617940960776,
+      "meanRGBChange": 2.5065423195844496,
+      "unchangedFraction": 0.7780461928861235,
+      "strongAccentFraction": 0.20047741251021492,
+      "neutralMaterialMeanError": 0.018594754119395644
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.02309697932961322,
+      "meanRGBChange": 1.850656249215754,
+      "unchangedFraction": 0.8954853065424156,
+      "strongAccentFraction": 0.09826589595375723,
+      "neutralMaterialMeanError": 0.013991321981669668
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.027114160871939748,
+      "meanRGBChange": 2.060490697187823,
+      "unchangedFraction": 0.8811354131850753,
+      "strongAccentFraction": 0.11129951332447481,
+      "neutralMaterialMeanError": 0.028858862467094123
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.05815777753468377,
+      "meanRGBChange": 2.6058335416926273,
+      "unchangedFraction": 0.7508829228653582,
+      "strongAccentFraction": 0.22123077884735592,
+      "neutralMaterialMeanError": 0.03263007770237041
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.056480061558713726,
+      "meanRGBChange": 2.5683615732693448,
+      "unchangedFraction": 0.7522797399833087,
+      "strongAccentFraction": 0.2209605916987604,
+      "neutralMaterialMeanError": 0.021735967996120743
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.06309026359391626,
+      "meanRGBChange": 2.4831400311291985,
+      "unchangedFraction": 0.7551965657478535,
+      "strongAccentFraction": 0.2153938846211779,
+      "neutralMaterialMeanError": 0.037924996180469864
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.055661452060448716,
+      "meanRGBChange": 2.4582201755421274,
+      "unchangedFraction": 0.7533356948872358,
+      "strongAccentFraction": 0.21791238635021845,
+      "neutralMaterialMeanError": 0.024378189508528342
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.05834328682102463,
+      "meanRGBChange": 2.4932787434684864,
+      "unchangedFraction": 0.7508300601115427,
+      "strongAccentFraction": 0.21771084250197117,
+      "neutralMaterialMeanError": 0.04008735689117538
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.022749578805597748,
+      "meanRGBChange": 1.7568979122922845,
+      "unchangedFraction": 0.8979931571594683,
+      "strongAccentFraction": 0.09549861553776529,
+      "neutralMaterialMeanError": 0.017557870939204797
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.02744980557435023,
+      "meanRGBChange": 2.026366346292327,
+      "unchangedFraction": 0.880556619846905,
+      "strongAccentFraction": 0.11169081022915325,
+      "neutralMaterialMeanError": 0.03396128484305144
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.0572505596825446,
+      "meanRGBChange": 2.5578703161249114,
+      "unchangedFraction": 0.7503729915090729,
+      "strongAccentFraction": 0.22103750224576038,
+      "neutralMaterialMeanError": 0.020134228187919462
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.06054738379205347,
+      "meanRGBChange": 2.4978465851173013,
+      "unchangedFraction": 0.7451834862385321,
+      "strongAccentFraction": 0.2221559633027523,
+      "neutralMaterialMeanError": 0.03419254378627408
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.05671819408017808,
+      "meanRGBChange": 2.435621331335069,
+      "unchangedFraction": 0.750558261521169,
+      "strongAccentFraction": 0.21964780816785312,
+      "neutralMaterialMeanError": 0.01946803893607787
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.059431155720080064,
+      "meanRGBChange": 2.3975156188274522,
+      "unchangedFraction": 0.7458703381274965,
+      "strongAccentFraction": 0.22291395379460693,
+      "neutralMaterialMeanError": 0.024621052504845954
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.05938063123043683,
+      "meanRGBChange": 2.4201317162702622,
+      "unchangedFraction": 0.7472271205959622,
+      "strongAccentFraction": 0.22190232842696225,
+      "neutralMaterialMeanError": 0.02194660996928892
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.030503995248530556,
+      "meanRGBChange": 2.383639223034555,
+      "unchangedFraction": 0.8668668752405012,
+      "strongAccentFraction": 0.1262234193839822,
+      "neutralMaterialMeanError": 0.01858610814756584
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.033118649373515635,
+      "meanRGBChange": 2.424239212841032,
+      "unchangedFraction": 0.8609917746129829,
+      "strongAccentFraction": 0.13125565546307544,
+      "neutralMaterialMeanError": 0.03148498782796862
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.05927045301830365,
+      "meanRGBChange": 2.5829387589268014,
+      "unchangedFraction": 0.7456987483005953,
+      "strongAccentFraction": 0.224860531620646,
+      "neutralMaterialMeanError": 0.03120733607993331
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.06361996232944593,
+      "meanRGBChange": 2.527898156797251,
+      "unchangedFraction": 0.7440393243801969,
+      "strongAccentFraction": 0.22483653124665023,
+      "neutralMaterialMeanError": 0.018953489763440346
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.06091668461682988,
+      "meanRGBChange": 2.469159605849511,
+      "unchangedFraction": 0.7472491056298249,
+      "strongAccentFraction": 0.21808322349839954,
+      "neutralMaterialMeanError": 0.041148002512855116
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.06372107666461434,
+      "meanRGBChange": 2.4551969469339605,
+      "unchangedFraction": 0.7385084479836591,
+      "strongAccentFraction": 0.2246060937974112,
+      "neutralMaterialMeanError": 0.03666880969875092
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.06386726632772279,
+      "meanRGBChange": 2.4760980508601023,
+      "unchangedFraction": 0.7415591187589623,
+      "strongAccentFraction": 0.22244673300598214,
+      "neutralMaterialMeanError": 0.03160235211792192
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.034091514306240536,
+      "meanRGBChange": 2.94422273162468,
+      "unchangedFraction": 0.7998991935483871,
+      "strongAccentFraction": 0.1898130247459125,
+      "neutralMaterialMeanError": 0.018825094010822708
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.03539089139796667,
+      "meanRGBChange": 2.9041851738830946,
+      "unchangedFraction": 0.7998440307869664,
+      "strongAccentFraction": 0.18900077984606517,
+      "neutralMaterialMeanError": 0.02063591161452875
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.05939459413613778,
+      "meanRGBChange": 2.783221771334872,
+      "unchangedFraction": 0.674075862158953,
+      "strongAccentFraction": 0.2821605187959133,
+      "neutralMaterialMeanError": 0.02071704872919858
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.06598340748896206,
+      "meanRGBChange": 2.7391727431614665,
+      "unchangedFraction": 0.6674903811066368,
+      "strongAccentFraction": 0.2839126009103538,
+      "neutralMaterialMeanError": 0.028881234851384104
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.06244554461673127,
+      "meanRGBChange": 2.645483806707924,
+      "unchangedFraction": 0.6784197779385399,
+      "strongAccentFraction": 0.27353820023275566,
+      "neutralMaterialMeanError": 0.024762614038354124
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.06722195774369019,
+      "meanRGBChange": 2.6368419538814916,
+      "unchangedFraction": 0.6659434939105566,
+      "strongAccentFraction": 0.28018219022730634,
+      "neutralMaterialMeanError": 0.039796239382426254
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.06318310167317012,
+      "meanRGBChange": 2.619824112509567,
+      "unchangedFraction": 0.6750518120544315,
+      "strongAccentFraction": 0.274315199620754,
+      "neutralMaterialMeanError": 0.029227115615227256
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.03836288964559682,
+      "meanRGBChange": 2.9269507318051935,
+      "unchangedFraction": 0.8091228700294932,
+      "strongAccentFraction": 0.1812279405162351,
+      "neutralMaterialMeanError": 0.016248424182999495
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.037259436329358166,
+      "meanRGBChange": 2.8835926091694004,
+      "unchangedFraction": 0.8122634983928063,
+      "strongAccentFraction": 0.17806621366860614,
+      "neutralMaterialMeanError": 0.010775817061710347
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.06502153959011032,
+      "meanRGBChange": 2.8141785163014505,
+      "unchangedFraction": 0.7014416054808518,
+      "strongAccentFraction": 0.26034045730529154,
+      "neutralMaterialMeanError": 0.017312488010742373
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.07020966732350678,
+      "meanRGBChange": 2.775285602050428,
+      "unchangedFraction": 0.7130842445552078,
+      "strongAccentFraction": 0.24971343199000554,
+      "neutralMaterialMeanError": 0.022288033603133774
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.07101291231453305,
+      "meanRGBChange": 2.679413145837848,
+      "unchangedFraction": 0.7039013617960986,
+      "strongAccentFraction": 0.25208457604101886,
+      "neutralMaterialMeanError": 0.029246266860724967
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.06733554738316248,
+      "meanRGBChange": 2.6278353180561558,
+      "unchangedFraction": 0.703367357150005,
+      "strongAccentFraction": 0.2527394175923146,
+      "neutralMaterialMeanError": 0.028428338303978392
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.0704684232826204,
+      "meanRGBChange": 2.6551428401832213,
+      "unchangedFraction": 0.7055774910808039,
+      "strongAccentFraction": 0.25103315300489404,
+      "neutralMaterialMeanError": 0.024934311662541838
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.03724959945857827,
+      "meanRGBChange": 2.5595310442621577,
+      "unchangedFraction": 0.8494102372862629,
+      "strongAccentFraction": 0.14331095826082152,
+      "neutralMaterialMeanError": 0.015094452415112387
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.038107846926941684,
+      "meanRGBChange": 2.6240559522760663,
+      "unchangedFraction": 0.8452519005282825,
+      "strongAccentFraction": 0.14702391851294258,
+      "neutralMaterialMeanError": 0.01556700029151686
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.07248171189402997,
+      "meanRGBChange": 2.7600776387004116,
+      "unchangedFraction": 0.72181721718968,
+      "strongAccentFraction": 0.24646794128627852,
+      "neutralMaterialMeanError": 0.016958651378100587
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.0696087038277126,
+      "meanRGBChange": 2.71685298713794,
+      "unchangedFraction": 0.7159149451342023,
+      "strongAccentFraction": 0.24807454536087786,
+      "neutralMaterialMeanError": 0.019702788445483385
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.06865991331991347,
+      "meanRGBChange": 2.5779475562268184,
+      "unchangedFraction": 0.7169508411013319,
+      "strongAccentFraction": 0.24478555247444334,
+      "neutralMaterialMeanError": 0.02866073263321833
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.07040355332795752,
+      "meanRGBChange": 2.5437963257340908,
+      "unchangedFraction": 0.7221484543023321,
+      "strongAccentFraction": 0.24044185945029392,
+      "neutralMaterialMeanError": 0.020504664970313825
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.06913919461109365,
+      "meanRGBChange": 2.533157057377579,
+      "unchangedFraction": 0.7249972392976773,
+      "strongAccentFraction": 0.2388805045336867,
+      "neutralMaterialMeanError": 0.022219918088029447
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.021531157250171077,
+      "meanRGBChange": 1.568963209583255,
+      "unchangedFraction": 0.9093122082615315,
+      "strongAccentFraction": 0.08481537869535394,
+      "neutralMaterialMeanError": 0.01952071784474019
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.020365194424064318,
+      "meanRGBChange": 1.425224858020169,
+      "unchangedFraction": 0.9153501263552621,
+      "strongAccentFraction": 0.07874786011249695,
+      "neutralMaterialMeanError": 0.018746685798059826
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.042819502133046354,
+      "meanRGBChange": 2.6612728475509644,
+      "unchangedFraction": 0.8095104152016627,
+      "strongAccentFraction": 0.17512852968293408,
+      "neutralMaterialMeanError": 0.019331189265829787
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.04416143303421293,
+      "meanRGBChange": 2.6221759415228587,
+      "unchangedFraction": 0.8107868059171235,
+      "strongAccentFraction": 0.17374659275366758,
+      "neutralMaterialMeanError": 0.02594044065711226
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.042323639376367406,
+      "meanRGBChange": 2.508234791996099,
+      "unchangedFraction": 0.8117119831287188,
+      "strongAccentFraction": 0.17254650900052723,
+      "neutralMaterialMeanError": 0.046033789934063006
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.03429946403718922,
+      "meanRGBChange": 2.484769970290089,
+      "unchangedFraction": 0.797163246572503,
+      "strongAccentFraction": 0.18328595540552545,
+      "neutralMaterialMeanError": 0.040535192066668134
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.034860382687793214,
+      "meanRGBChange": 2.524889674285584,
+      "unchangedFraction": 0.7985312436629103,
+      "strongAccentFraction": 0.18223297314522438,
+      "neutralMaterialMeanError": 0.03278231299814419
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.025151812221259704,
+      "meanRGBChange": 1.9627931615966567,
+      "unchangedFraction": 0.8937878586167876,
+      "strongAccentFraction": 0.09923949943420089,
+      "neutralMaterialMeanError": 0.015323318546659099
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.024704063086255373,
+      "meanRGBChange": 1.8431316814609608,
+      "unchangedFraction": 0.8986380580348079,
+      "strongAccentFraction": 0.09449132239123549,
+      "neutralMaterialMeanError": 0.023754506993514394
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.03283365811418917,
+      "meanRGBChange": 2.666736875498926,
+      "unchangedFraction": 0.7985396562887611,
+      "strongAccentFraction": 0.18557754565524343,
+      "neutralMaterialMeanError": 0.0306720738768231
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.033153129087778996,
+      "meanRGBChange": 2.637827500478095,
+      "unchangedFraction": 0.7981870338496845,
+      "strongAccentFraction": 0.18421877988143048,
+      "neutralMaterialMeanError": 0.02444302068348585
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.0422999450437788,
+      "meanRGBChange": 2.5611005297378817,
+      "unchangedFraction": 0.7996281044619936,
+      "strongAccentFraction": 0.18323759909058743,
+      "neutralMaterialMeanError": 0.04156579782358333
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.04252167445027961,
+      "meanRGBChange": 2.5478402028919094,
+      "unchangedFraction": 0.7893614974132763,
+      "strongAccentFraction": 0.1918468245098547,
+      "neutralMaterialMeanError": 0.04583459840717472
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.042787214565579254,
+      "meanRGBChange": 2.5601382783286204,
+      "unchangedFraction": 0.792053824260025,
+      "strongAccentFraction": 0.1886311459381948,
+      "neutralMaterialMeanError": 0.036915046385995305
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.03006510912026244,
+      "meanRGBChange": 2.3763540699474053,
+      "unchangedFraction": 0.8717408216015459,
+      "strongAccentFraction": 0.12160070934444193,
+      "neutralMaterialMeanError": 0.027914834004594102
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.029118340330140803,
+      "meanRGBChange": 2.2245418110182804,
+      "unchangedFraction": 0.8781984919502751,
+      "strongAccentFraction": 0.11553291216629305,
+      "neutralMaterialMeanError": 0.026344139650872817
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.04698520463174978,
+      "meanRGBChange": 2.7463889279557114,
+      "unchangedFraction": 0.776577125623115,
+      "strongAccentFraction": 0.20515525135561702,
+      "neutralMaterialMeanError": 0.02425624773831325
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.044182982405089555,
+      "meanRGBChange": 2.7364873487181387,
+      "unchangedFraction": 0.7771465323185764,
+      "strongAccentFraction": 0.20399522227156486,
+      "neutralMaterialMeanError": 0.020825678158435102
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.04649511779946628,
+      "meanRGBChange": 2.6367849682654323,
+      "unchangedFraction": 0.7773333935888166,
+      "strongAccentFraction": 0.20168263436972764,
+      "neutralMaterialMeanError": 0.04378004903365492
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.052831581051365636,
+      "meanRGBChange": 2.616247535429274,
+      "unchangedFraction": 0.7729436412226738,
+      "strongAccentFraction": 0.2063650698469807,
+      "neutralMaterialMeanError": 0.04365841121985503
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.0435374918524283,
+      "meanRGBChange": 2.677044858702953,
+      "unchangedFraction": 0.7794435029476093,
+      "strongAccentFraction": 0.20028534596387548,
+      "neutralMaterialMeanError": 0.03922333285441596
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.01894975447754331,
+      "meanRGBChange": 1.6025798679950758,
+      "unchangedFraction": 0.9151839117959528,
+      "strongAccentFraction": 0.08072544148032892,
+      "neutralMaterialMeanError": 0.026102544211839444
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.018689933071925142,
+      "meanRGBChange": 1.4678307749580854,
+      "unchangedFraction": 0.9184961155630191,
+      "strongAccentFraction": 0.07578116720605858,
+      "neutralMaterialMeanError": 0.03276514768103326
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.033901858782530846,
+      "meanRGBChange": 2.711939493854789,
+      "unchangedFraction": 0.7968543680217522,
+      "strongAccentFraction": 0.1866517693203216,
+      "neutralMaterialMeanError": 0.03313014698507862
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.03850157269302916,
+      "meanRGBChange": 2.663167539534338,
+      "unchangedFraction": 0.8020121895194634,
+      "strongAccentFraction": 0.18098220575173807,
+      "neutralMaterialMeanError": 0.020951121397476166
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.037264630077354095,
+      "meanRGBChange": 2.531042170353569,
+      "unchangedFraction": 0.8058235608679606,
+      "strongAccentFraction": 0.17670274382206957,
+      "neutralMaterialMeanError": 0.053505951676899755
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.03589406077654631,
+      "meanRGBChange": 2.5347966095420964,
+      "unchangedFraction": 0.7972313728393234,
+      "strongAccentFraction": 0.18392123477810268,
+      "neutralMaterialMeanError": 0.04733527029033147
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.043166387589260696,
+      "meanRGBChange": 2.5821347007158333,
+      "unchangedFraction": 0.7977316511435897,
+      "strongAccentFraction": 0.18246737256833293,
+      "neutralMaterialMeanError": 0.04023387690361908
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.021801064034463847,
+      "meanRGBChange": 1.6421877396238553,
+      "unchangedFraction": 0.9038437408507257,
+      "strongAccentFraction": 0.08955623405412187,
+      "neutralMaterialMeanError": 0.02412092327301948
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.02311200273901118,
+      "meanRGBChange": 1.6598734837615772,
+      "unchangedFraction": 0.9001076040172167,
+      "strongAccentFraction": 0.09191991652536846,
+      "neutralMaterialMeanError": 0.03639507867779068
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.03371704001187353,
+      "meanRGBChange": 2.6109031906886577,
+      "unchangedFraction": 0.795276082727152,
+      "strongAccentFraction": 0.18529225624477486,
+      "neutralMaterialMeanError": 0.03790323791224462
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.04430377476953557,
+      "meanRGBChange": 2.5757429583577065,
+      "unchangedFraction": 0.7899375210560167,
+      "strongAccentFraction": 0.18915194021622614,
+      "neutralMaterialMeanError": 0.026114715575720853
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.03914033713450831,
+      "meanRGBChange": 2.4830152298028425,
+      "unchangedFraction": 0.8018167301869454,
+      "strongAccentFraction": 0.17784673786963529,
+      "neutralMaterialMeanError": 0.048479751400510314
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.036517714641040214,
+      "meanRGBChange": 2.4956348795088665,
+      "unchangedFraction": 0.7921990435722429,
+      "strongAccentFraction": 0.18507469315843242,
+      "neutralMaterialMeanError": 0.04794376689023622
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.034735918420554374,
+      "meanRGBChange": 2.525389766840007,
+      "unchangedFraction": 0.7944942567029274,
+      "strongAccentFraction": 0.18398105363790432,
+      "neutralMaterialMeanError": 0.0437110935928453
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.021013661636219066,
+      "meanRGBChange": 1.787607007325041,
+      "unchangedFraction": 0.9035279322213396,
+      "strongAccentFraction": 0.09190495101932751,
+      "neutralMaterialMeanError": 0.018892420647356405
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.024206276106510334,
+      "meanRGBChange": 1.8886419612900394,
+      "unchangedFraction": 0.8945195590990567,
+      "strongAccentFraction": 0.0988133957321178,
+      "neutralMaterialMeanError": 0.01741884402216944
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.03517595730882798,
+      "meanRGBChange": 2.6802824201038074,
+      "unchangedFraction": 0.793724460695841,
+      "strongAccentFraction": 0.18950066021298706,
+      "neutralMaterialMeanError": 0.029185649202733484
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.03340469197433216,
+      "meanRGBChange": 2.6344425217830683,
+      "unchangedFraction": 0.7964794879255165,
+      "strongAccentFraction": 0.1866836133102614,
+      "neutralMaterialMeanError": 0.01719025767737381
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.035884788274104455,
+      "meanRGBChange": 2.548807676664166,
+      "unchangedFraction": 0.7972221803775063,
+      "strongAccentFraction": 0.1849343958543603,
+      "neutralMaterialMeanError": 0.03215426693327817
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.04513571650651702,
+      "meanRGBChange": 2.569535949938018,
+      "unchangedFraction": 0.7834490620789719,
+      "strongAccentFraction": 0.19506832684364034,
+      "neutralMaterialMeanError": 0.029900033696506796
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.04397604200615176,
+      "meanRGBChange": 2.5894212082804904,
+      "unchangedFraction": 0.7858844830707948,
+      "strongAccentFraction": 0.19440159333695456,
+      "neutralMaterialMeanError": 0.028895271084997697
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.03449458706467619,
+      "meanRGBChange": 2.625883084577046,
+      "unchangedFraction": 0.8565547263681592,
+      "strongAccentFraction": 0.1382960199004975,
+      "neutralMaterialMeanError": 0.022738474682088523
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.0345499562952748,
+      "meanRGBChange": 2.540561575764794,
+      "unchangedFraction": 0.8582530084415974,
+      "strongAccentFraction": 0.13584386038436208,
+      "neutralMaterialMeanError": 0.026032974060613622
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.06523013532483632,
+      "meanRGBChange": 2.6506560353379736,
+      "unchangedFraction": 0.7388848335111461,
+      "strongAccentFraction": 0.23224212476837555,
+      "neutralMaterialMeanError": 0.02727537672935489
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.06515473687657584,
+      "meanRGBChange": 2.6318673521739133,
+      "unchangedFraction": 0.737815327853642,
+      "strongAccentFraction": 0.2301361190250079,
+      "neutralMaterialMeanError": 0.036594586420686526
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.06410534741688587,
+      "meanRGBChange": 2.6050706487176107,
+      "unchangedFraction": 0.7477537011969602,
+      "strongAccentFraction": 0.22282857782372817,
+      "neutralMaterialMeanError": 0.03334846470607308
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.0644740618170442,
+      "meanRGBChange": 2.6223575120547182,
+      "unchangedFraction": 0.7458632532001249,
+      "strongAccentFraction": 0.22421688000832554,
+      "neutralMaterialMeanError": 0.030796873029882738
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.05976012941057124,
+      "meanRGBChange": 2.6140632898594336,
+      "unchangedFraction": 0.7501263775149125,
+      "strongAccentFraction": 0.22016985138004247,
+      "neutralMaterialMeanError": 0.025442932096418524
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.03648229872526928,
+      "meanRGBChange": 2.585966824820607,
+      "unchangedFraction": 0.8198035256370552,
+      "strongAccentFraction": 0.16648291069459759,
+      "neutralMaterialMeanError": 0.03843790660691051
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.03853030994871881,
+      "meanRGBChange": 2.543256951832138,
+      "unchangedFraction": 0.8228522932380258,
+      "strongAccentFraction": 0.16450112958557955,
+      "neutralMaterialMeanError": 0.03300205620287868
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.05771587517265921,
+      "meanRGBChange": 2.603403293243804,
+      "unchangedFraction": 0.7192619959349137,
+      "strongAccentFraction": 0.24782428046849558,
+      "neutralMaterialMeanError": 0.039904475772282566
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.05575831723265093,
+      "meanRGBChange": 2.558477329869259,
+      "unchangedFraction": 0.7218237984521509,
+      "strongAccentFraction": 0.2405497156455011,
+      "neutralMaterialMeanError": 0.03419957250534368
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.054675646751585906,
+      "meanRGBChange": 2.5371635665937577,
+      "unchangedFraction": 0.7273783510099664,
+      "strongAccentFraction": 0.23724351116559186,
+      "neutralMaterialMeanError": 0.03444651820175041
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.054950862221482204,
+      "meanRGBChange": 2.5392847603089423,
+      "unchangedFraction": 0.7265451820707886,
+      "strongAccentFraction": 0.23588548116850003,
+      "neutralMaterialMeanError": 0.031344098328901726
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.06296030572939013,
+      "meanRGBChange": 2.57428058220704,
+      "unchangedFraction": 0.7372890780600742,
+      "strongAccentFraction": 0.2276288784867204,
+      "neutralMaterialMeanError": 0.02915717539863326
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.03384659894816621,
+      "meanRGBChange": 2.186457957752598,
+      "unchangedFraction": 0.862217304273228,
+      "strongAccentFraction": 0.1314294239783168,
+      "neutralMaterialMeanError": 0.019063163566063447
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.033015908900409924,
+      "meanRGBChange": 2.0707155373015667,
+      "unchangedFraction": 0.8670266904553782,
+      "strongAccentFraction": 0.1258247218995845,
+      "neutralMaterialMeanError": 0.018426196717833708
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.06734112705792146,
+      "meanRGBChange": 2.577458092820903,
+      "unchangedFraction": 0.7525660894369203,
+      "strongAccentFraction": 0.21820182826853537,
+      "neutralMaterialMeanError": 0.019974989578991246
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.06793467815000072,
+      "meanRGBChange": 2.565845440685768,
+      "unchangedFraction": 0.7556406981694338,
+      "strongAccentFraction": 0.2138280337514054,
+      "neutralMaterialMeanError": 0.02160768993856478
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.062124073758261456,
+      "meanRGBChange": 2.5504050309102673,
+      "unchangedFraction": 0.7613515241952675,
+      "strongAccentFraction": 0.21177787252185035,
+      "neutralMaterialMeanError": 0.019850804868472714
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.05786811393604045,
+      "meanRGBChange": 2.544984337437197,
+      "unchangedFraction": 0.7665705751959121,
+      "strongAccentFraction": 0.20740147155241495,
+      "neutralMaterialMeanError": 0.021880508114021757
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.05116282201641564,
+      "meanRGBChange": 2.5819380973564425,
+      "unchangedFraction": 0.772060905083512,
+      "strongAccentFraction": 0.20210700853318236,
+      "neutralMaterialMeanError": 0.0178812217857771
+    }
+  ]
+}

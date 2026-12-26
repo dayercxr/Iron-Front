@@ -1,0 +1,86 @@
+{
+  "version": "21.0.0",
+  "bundleSha256": "8df406f577472e8c0d9b7d5d46bf95da5b95888afee0e83d88a1088aca4642d2",
+  "passed": 18,
+  "results": [
+    {
+      "name": "hq: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "armor: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "air: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "relay: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "fort: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "missile: all 3 families and 7 tiers render with installed guns, interceptors, details and flags",
+      "status": "passed"
+    },
+    {
+      "name": "M1A1 Abrams: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "M8 Lancer: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "M1A2 SEP: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "XM-140 Vanguard: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "XM-220 Aegis: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "MX-340 Bastion: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "X-510 Obsidian: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "Leopard 2A7: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "Challenger 3: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "Leclerc XLR: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "K2 Black Panther: native detail in every hull/turret heading with silhouette alpha preserved",
+      "status": "passed"
+    },
+    {
+      "name": "moving tanks reuse baked details without adding render-time geometry or new per-frame caches",
+      "status": "passed"
+    }
+  ],
+  "baseViews": 126,
+  "tankVariants": 11,
+  "stats": {
+    "sheets": 24,
+    "faces": 56024
+  },
+  "review": "QA contact sheets are internal scratch images, not new production atlases."
+}

@@ -1,0 +1,40 @@
+{
+  "version": "33.0.0",
+  "bundleSha256": "74423a1219e3272447a8698e834e2148b7d8fc07402db4fad8a5e9afcbe7ba10",
+  "passed": 8,
+  "results": [
+    {
+      "name": "real Campaign and Survival launches, Pause → Home, cold reload and Campaign Resume preserve both exact battlefields",
+      "status": "passed"
+    },
+    {
+      "name": "Home Survival resumes its own run while Campaign remains paused",
+      "status": "passed"
+    },
+    {
+      "name": "retiring Survival leaves the paused Campaign intact",
+      "status": "passed"
+    },
+    {
+      "name": "chapter navigation reaches operation 50 and restarting retains that operation",
+      "status": "passed"
+    },
+    {
+      "name": "winning the final operation offers no invalid operation 51",
+      "status": "passed"
+    },
+    {
+      "name": "Base defenses opens the shared full-screen Arsenal with separate six-model gun and interception sections",
+      "status": "passed"
+    },
+    {
+      "name": "real loading prepares the native backdrop before the first live battlefield frame",
+      "status": "passed"
+    },
+    {
+      "name": "full mode-switching, final mission and Arsenal browser flows produce no page errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

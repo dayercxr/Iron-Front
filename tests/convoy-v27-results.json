@@ -1,0 +1,178 @@
+{
+  "version": "27.0.0",
+  "bundleSha256": "f388dcf750f6f4b7866fe04b565a7e5233bce414971fe4f926be6e629fc0ff2d",
+  "passed": 7,
+  "results": [
+    {
+      "name": "columns keep full spacing in transit and finish almost merged without changing route coordinates",
+      "status": "passed"
+    },
+    {
+      "name": "real tank and helicopter followers approach without a suction-speed surge on short, long and turning roads",
+      "status": "passed",
+      "cases": 20
+    },
+    {
+      "name": "Low, Balanced and High give identical logical movement and capture timing",
+      "status": "passed"
+    },
+    {
+      "name": "every moving arrival coasts and brakes with no positive acceleration or initial position jump",
+      "status": "passed"
+    },
+    {
+      "name": "a four-figure tank convoy completes a snappier ordered parking sequence at its exact center",
+      "status": "passed"
+    },
+    {
+      "name": "stationary capture effects start at rest and roll gently below half cruise speed",
+      "status": "passed"
+    },
+    {
+      "name": "helicopter landing starts at its flying height and eases down without a center snap",
+      "status": "passed"
+    }
+  ],
+  "samples": [
+    {
+      "kind": "tank",
+      "L": 60,
+      "bend": false,
+      "time": 2.8416666666666592,
+      "maxApproachCruiseRatio": 0.8736077723967223
+    },
+    {
+      "kind": "tank",
+      "L": 60,
+      "bend": true,
+      "time": 4.35833333333334,
+      "maxApproachCruiseRatio": 0.8713592637191471
+    },
+    {
+      "kind": "tank",
+      "L": 200,
+      "bend": false,
+      "time": 5.991666666666754,
+      "maxApproachCruiseRatio": 1.0236683722926119
+    },
+    {
+      "kind": "tank",
+      "L": 200,
+      "bend": true,
+      "time": 7.391666666666824,
+      "maxApproachCruiseRatio": 0.9790985283986002
+    },
+    {
+      "kind": "tank",
+      "L": 450,
+      "bend": false,
+      "time": 10.716666666666699,
+      "maxApproachCruiseRatio": 0.9832731502898872
+    },
+    {
+      "kind": "tank",
+      "L": 450,
+      "bend": true,
+      "time": 12.274999999999944,
+      "maxApproachCruiseRatio": 0.983047739093103
+    },
+    {
+      "kind": "tank",
+      "L": 900,
+      "bend": false,
+      "time": 19.499999999999535,
+      "maxApproachCruiseRatio": 0.9832611840406278
+    },
+    {
+      "kind": "tank",
+      "L": 900,
+      "bend": true,
+      "time": 21.108333333332777,
+      "maxApproachCruiseRatio": 0.9831491408559604
+    },
+    {
+      "kind": "tank",
+      "L": 1500,
+      "bend": false,
+      "time": 30.6499999999989,
+      "maxApproachCruiseRatio": 1.0000000000001907
+    },
+    {
+      "kind": "tank",
+      "L": 1500,
+      "bend": true,
+      "time": 32.26666666666548,
+      "maxApproachCruiseRatio": 0.9999999999995306
+    },
+    {
+      "kind": "heli",
+      "L": 60,
+      "bend": false,
+      "time": 2.116666666666662,
+      "maxApproachCruiseRatio": 0.644283881257718
+    },
+    {
+      "kind": "heli",
+      "L": 60,
+      "bend": true,
+      "time": 2.0583333333333287,
+      "maxApproachCruiseRatio": 0.6356787144745008
+    },
+    {
+      "kind": "heli",
+      "L": 200,
+      "bend": false,
+      "time": 4.124999999999995,
+      "maxApproachCruiseRatio": 0.9718174056261853
+    },
+    {
+      "kind": "heli",
+      "L": 200,
+      "bend": true,
+      "time": 4.008333333333322,
+      "maxApproachCruiseRatio": 0.9647717565056642
+    },
+    {
+      "kind": "heli",
+      "L": 450,
+      "bend": false,
+      "time": 6.71666666666679,
+      "maxApproachCruiseRatio": 1.0188651196361926
+    },
+    {
+      "kind": "heli",
+      "L": 450,
+      "bend": true,
+      "time": 6.616666666666785,
+      "maxApproachCruiseRatio": 1.0265703735297498
+    },
+    {
+      "kind": "heli",
+      "L": 900,
+      "bend": false,
+      "time": 10.616666666666704,
+      "maxApproachCruiseRatio": 0.9999999999999851
+    },
+    {
+      "kind": "heli",
+      "L": 900,
+      "bend": true,
+      "time": 10.533333333333376,
+      "maxApproachCruiseRatio": 0.9999999999999851
+    },
+    {
+      "kind": "heli",
+      "L": 1500,
+      "bend": false,
+      "time": 17.524999999999647,
+      "maxApproachCruiseRatio": 0.9817095882800593
+    },
+    {
+      "kind": "heli",
+      "L": 1500,
+      "bend": true,
+      "time": 17.44166666666632,
+      "maxApproachCruiseRatio": 0.9816411444685177
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "bundleSha256": "8fbf1db626aad9ab4a20708eb1e0d2fe4d8e62851cee491db5496e63b60d0654",
+  "passed": true,
+  "handoverDocumentsRemoved": 31,
+  "otherOriginalFilesDeleted": 0,
+  "personalIdentifiersDetected": 0,
+  "credentialsDetected": 0,
+  "privatePathsOrPlatformIdentifiersDetected": 0,
+  "sourceCommentsRemaining": 0,
+  "pythonDocstringsRemaining": 0,
+  "sourceFilesChecked": {
+    "python": 119,
+    "css": 22,
+    "html": 2,
+    "javascript": 488
+  },
+  "binaryAndAttributionFilesPreservedExactly": 457,
+  "gameplayASTIdenticalToV49ExceptVersion": true,
+  "artAndFontBinaryChanges": 0,
+  "encodedAssetsCheckedThroughMetadataAndExactV49Hashes": true,
+  "archiveMetadataPolicy": "fixed timestamps, neutral modes, no extra fields or archive comments",
+  "scope": "all packaged files, textual content, image/font metadata, standalone HTML and original-file preservation; no claim about future Git commits or account settings"
+}

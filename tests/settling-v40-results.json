@@ -1,0 +1,22 @@
+{
+  "version": "40.0.0",
+  "bundleSha256": "a6cdff588a9a655062503161098692c684003c8cc908e2ed28582f1fc179acc2",
+  "passed": 3,
+  "results": [
+    {
+      "name": "short and long arrivals turn at their actual center with continuous hull/turret headings and snappy ordered fades",
+      "status": "passed",
+      "figures": 600,
+      "maxAngleJumpRadians": 0.0000013074929687828531,
+      "maxArtificialWait": 0
+    },
+    {
+      "name": "more than 48 simultaneous successful arrivals remain visible until completion",
+      "status": "passed"
+    },
+    {
+      "name": "actual capture simulation and rendering share one animation clock at both game speeds; pause freezes and survival completion finishes parking",
+      "status": "passed"
+    }
+  ]
+}

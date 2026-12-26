@@ -1,0 +1,61 @@
+{
+  "version": "25.0.0",
+  "bundleSha256": "0338ccdf5963e297fb231f79fbb5f5203f1aeb8e55bea9d4105ca036dad2e4c6",
+  "passed": 7,
+  "results": [
+    {
+      "name": "base-armor-0-0: deck repair preserves alpha, intact architecture and landing paint",
+      "status": "passed",
+      "changedPixels": 65732,
+      "paintPixels": 0,
+      "legacyRimDeviation": 5.845726030709766,
+      "currentRimDeviation": 1.6698464514569007
+    },
+    {
+      "name": "base-hq-2-6: deck repair preserves alpha, intact architecture and landing paint",
+      "status": "passed",
+      "changedPixels": 69387,
+      "paintPixels": 0,
+      "legacyRimDeviation": 21.24088985612349,
+      "currentRimDeviation": 5.472711884899078
+    },
+    {
+      "name": "base-air-0-6: deck repair preserves alpha, intact architecture and landing paint",
+      "status": "passed",
+      "changedPixels": 67186,
+      "paintPixels": 764,
+      "legacyRimDeviation": 27.329010080559538,
+      "currentRimDeviation": 5.5212366611834565
+    },
+    {
+      "name": "base-air-2-6: deck repair preserves alpha, intact architecture and landing paint",
+      "status": "passed",
+      "changedPixels": 67698,
+      "paintPixels": 1118,
+      "legacyRimDeviation": 18.55267467248898,
+      "currentRimDeviation": 4.062645560407633
+    },
+    {
+      "name": "base-missile-0-6: deck repair preserves alpha, intact architecture and landing paint",
+      "status": "passed",
+      "changedPixels": 69890,
+      "paintPixels": 0,
+      "legacyRimDeviation": 18.59526371156744,
+      "currentRimDeviation": 4.7759527566592865
+    },
+    {
+      "name": "base-fort-1-6: deck repair preserves alpha, intact architecture and landing paint",
+      "status": "passed",
+      "changedPixels": 69542,
+      "paintPixels": 0,
+      "legacyRimDeviation": 20.77881755531338,
+      "currentRimDeviation": 5.599359206867532
+    },
+    {
+      "name": "obsolete cover-rim contrast falls by at least twenty percent across native representative sheets",
+      "status": "passed",
+      "ratio": 0.24757155885750157
+    }
+  ],
+  "note": "Compares native deck repair against the exact v24 reference; all pixels outside the two small repair masks and every alpha value are checked. Final material appearance is also reviewed in armed and unarmed contact sheets."
+}

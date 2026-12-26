@@ -1,0 +1,32 @@
+{
+  "version": "30.0.0",
+  "bundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": 6,
+  "results": [
+    {
+      "name": "nine-nation interface confirms Singapore and persists its identity",
+      "status": "passed"
+    },
+    {
+      "name": "real research purchases unlock both Singapore platforms through one explicit parent each",
+      "status": "passed"
+    },
+    {
+      "name": "origin filter, explicit AFV role, model portraits and fleet equipment work for both platforms",
+      "status": "passed"
+    },
+    {
+      "name": "new tank and Ka-52M portraits decode native sixteen-angle 1280-pixel art without worker errors",
+      "status": "passed"
+    },
+    {
+      "name": "seven nation choices retain readable responsive controls at tablet and narrow widths",
+      "status": "passed"
+    },
+    {
+      "name": "Singapore equipment/research/navigation produces no page errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

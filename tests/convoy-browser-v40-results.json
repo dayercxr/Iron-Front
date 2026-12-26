@@ -1,0 +1,58 @@
+{
+  "version": "40.0.0",
+  "bundleSha256": "a6cdff588a9a655062503161098692c684003c8cc908e2ed28582f1fc179acc2",
+  "passed": 12,
+  "results": [
+    {
+      "name": "actual tank and helicopter draw calls match one/two/three strength buckets at every quality",
+      "status": "passed",
+      "cases": 18
+    },
+    {
+      "name": "native figures emerge sequentially and all three remain visible through spread and approach",
+      "status": "passed"
+    },
+    {
+      "name": "three full-size native models park at center and fade completely in leader-to-tail order",
+      "status": "passed"
+    },
+    {
+      "name": "three-vehicle parking freezes under Pause and respects 2x simulation time",
+      "status": "passed"
+    },
+    {
+      "name": "native neutral/enemy captures keep dispatched figures, depth order, center-only fades, recoil, hover, bank and rotor phase continuous",
+      "status": "passed",
+      "cases": 24
+    },
+    {
+      "name": "Pause → Home → cold reload → Campaign Resume preserves all three exact poses and real strength",
+      "status": "passed"
+    },
+    {
+      "name": "native simulation resolves four-command contests independently of convoy storage order",
+      "status": "passed"
+    },
+    {
+      "name": "native combat credits moving-unit and interception supply to the correct player or rival treasury",
+      "status": "passed"
+    },
+    {
+      "name": "compact Campaign and Survival saves coexist and survive native cold reload with exact paths and deployed statistics",
+      "status": "passed"
+    },
+    {
+      "name": "native Campaign victory pays locked Veteran rewards once even after settings change",
+      "status": "passed"
+    },
+    {
+      "name": "High / DPR 2 retains native model rendering without reduced size or image density",
+      "status": "passed"
+    },
+    {
+      "name": "native three-vehicle movement, parking and resume produce no page errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

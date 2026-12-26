@@ -1,0 +1,28 @@
+{
+  "version": 48,
+  "standardFinish": true,
+  "source": "Native game portrait renderer; lossless WebP, same dimensions and RGBA as the PNG runtime composite",
+  "entries": {
+    "gun:vulcan": {
+      "file": "gun-vulcan.webp",
+      "width": 1000,
+      "height": 600,
+      "sha256": "caa4a9c8a43b89fc7733b2eaf290a69a688fae4be74e90a3264791a439740a18",
+      "pixelSha256": "849042cc2356b88876fad497c008332b89aa40b13e4996de4d74553f8b067740"
+    },
+    "gun:coyote": {
+      "file": "gun-coyote.webp",
+      "width": 1000,
+      "height": 600,
+      "sha256": "e60a7d8e8484e1554cde9a4b829a2c9b4c1a5f627902e5fc8694f3d77f032154",
+      "pixelSha256": "81e0041606655507868e8b4ff3ad62af820480a16460cbd92cd43ff687004b45"
+    },
+    "gun:argus": {
+      "file": "gun-argus.webp",
+      "width": 1000,
+      "height": 600,
+      "sha256": "3cf4ab1ac3dbd937169566770974d35fa2cc21d14ebf5f42ddae91191656a62e",
+      "pixelSha256": "486a073b3d6667144677cea7a8c073460a114a5c6356964364366ce46a09c5a5"
+    }
+  }
+}

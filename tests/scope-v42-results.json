@@ -1,0 +1,21 @@
+{
+  "version": "42.0.0",
+  "bundleSha256": "40889187d01762c7d9a4c39e99697651d821edbbe2965f2c43c8b2780c52513b",
+  "passed": true,
+  "baseline": "delivered v41 source ZIP",
+  "preservedFiles": 1250,
+  "protectedArtFontStyleFiles": 411,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/arrivals-v9.js",
+    "src/assembled-game.js",
+    "src/model-renderer.js",
+    "src/presentation-v30.js",
+    "src/unit-views-v37.js",
+    "tests/harness.cjs"
+  ]
+}

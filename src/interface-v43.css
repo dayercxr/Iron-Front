@@ -1,0 +1,131 @@
+                                                                             
+                                                                                
+#app {
+  --control-rail: #151c1f;
+  --control-edge: #39433e;
+  --control-metal: #69766d;
+  --control-hover: #a39b7d;
+  --control-active: #c3ad7e;
+  color-scheme: dark;
+}
+                                                                                 
+#app, #app * {
+  scrollbar-width: thin !important;
+  scrollbar-color: var(--control-metal) var(--control-rail) !important;
+}
+                                                                              
+                                                                                  
+@supports selector(::-webkit-scrollbar) {
+  #app, #app * { scrollbar-width: auto !important; scrollbar-color: auto !important; }
+  #app::-webkit-scrollbar, #app *::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+    background: var(--control-rail);
+  }
+  #app::-webkit-scrollbar-track, #app *::-webkit-scrollbar-track {
+    background: var(--control-rail);
+    border: 1px solid #29332f;
+    border-radius: 2px;
+  }
+  #app::-webkit-scrollbar-thumb, #app *::-webkit-scrollbar-thumb {
+    background: var(--control-metal);
+    background-clip: padding-box;
+    border: 3px solid var(--control-rail);
+    border-radius: 4px;
+    min-height: 32px;
+    min-width: 32px;
+  }
+  #app::-webkit-scrollbar-thumb:hover, #app *::-webkit-scrollbar-thumb:hover {
+    background-color: var(--control-hover);
+  }
+  #app::-webkit-scrollbar-thumb:active, #app *::-webkit-scrollbar-thumb:active {
+    background-color: var(--control-active);
+  }
+  #app::-webkit-scrollbar-corner, #app *::-webkit-scrollbar-corner {
+    background: var(--control-rail);
+  }
+}
+                                                                                
+#app input[type="range"] {
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  height: 28px;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  box-shadow: none;
+  accent-color: var(--control-active);
+  cursor: pointer;
+  vertical-align: middle;
+}
+#app input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  border: 1px solid var(--control-edge);
+  border-radius: 2px;
+  background: var(--control-rail);
+}
+#app input[type="range"]::-moz-range-track {
+  height: 2px;
+  border: 1px solid var(--control-edge);
+  border-radius: 2px;
+  background: var(--control-rail);
+}
+#app input[type="range"]::-moz-range-progress {
+  height: 2px;
+  border-radius: 1px;
+  background: var(--control-metal);
+}
+                                                                              
+                                                                 
+#app input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  width: 12px;
+  height: 16px;
+  margin-top: -7px;
+  border: 1px solid var(--control-active);
+  border-radius: 2px;
+  background: #a9a58e;
+  box-shadow: inset 0 1px #e2dac340, 0 1px 2px #05090980;
+}
+#app input[type="range"]::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 12px;
+  height: 16px;
+  border: 1px solid var(--control-active);
+  border-radius: 2px;
+  background: #a9a58e;
+  box-shadow: inset 0 1px #e2dac340, 0 1px 2px #05090980;
+}
+#app input[type="range"]:hover::-webkit-slider-thumb,
+#app input[type="range"]:active::-webkit-slider-thumb { background: #d0c09c; }
+#app input[type="range"]:hover::-moz-range-thumb,
+#app input[type="range"]:active::-moz-range-thumb { background: #d0c09c; }
+#app input[type="range"]:focus-visible {
+  outline: 2px solid #dfc389;
+  outline-offset: 3px;
+}
+#app input[type="range"]:disabled { opacity: .45; cursor: not-allowed; }
+@media (forced-colors: active) {
+  #app { color-scheme: light dark; }
+  #app, #app * { scrollbar-color: auto !important; }
+  #app input[type="range"] {
+    appearance: auto;
+    -webkit-appearance: auto;
+    accent-color: auto;
+    forced-color-adjust: auto;
+  }
+  #app::-webkit-scrollbar-track, #app *::-webkit-scrollbar-track,
+  #app::-webkit-scrollbar-corner, #app *::-webkit-scrollbar-corner { background: Canvas; }
+  #app::-webkit-scrollbar-thumb, #app *::-webkit-scrollbar-thumb {
+    background: ButtonText;
+    border-color: Canvas;
+  }
+  #app input[type="range"]::-webkit-slider-thumb { background: ButtonText; border-color: CanvasText; }
+  #app input[type="range"]::-moz-range-thumb { background: ButtonText; border-color: CanvasText; }
+}

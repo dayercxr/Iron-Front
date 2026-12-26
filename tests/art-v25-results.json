@@ -1,0 +1,15 @@
+{
+  "version": "25.0.0",
+  "bundleSha256": "0338ccdf5963e297fb231f79fbb5f5203f1aeb8e55bea9d4105ca036dad2e4c6",
+  "passed": true,
+  "originalFrames": 1234,
+  "originalAtlases": 314,
+  "originalAtlasBytesUnchanged": true,
+  "newOverlays": 12,
+  "newCellResolution": 2048,
+  "newCyclesSamples": 64,
+  "totalFrames": 1246,
+  "baseFamilies": 18,
+  "originalDistinctStagesPerFamily": 7,
+  "note": "Original production geometry was missing from supplied source. Original native atlases remain exact; the 12 new service/telemetry overlays have original reproducible Blender geometry in art-source/render_details_v21.py."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "iron-front-armored-command",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python build.py",
+    "test": "python tests/verify-1.0.0.py",
+    "verify": "python tests/verify-1.0.0.py",
+    "package": "python package_browser.py"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "playwright-core": "1.56.1"
+  }
+}

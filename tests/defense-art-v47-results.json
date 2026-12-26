@@ -1,0 +1,23 @@
+{
+  "version": "47.0.0",
+  "bundleSha256": "df3c62ff2755ec0626430285215851866a024f521114270036b035e63e560585",
+  "passed": 3,
+  "results": [
+    {
+      "name": "all six original mount models have eight distinct native 1024px views with safe transparent margins and valid packed frames",
+      "status": "passed",
+      "frames": 48,
+      "decodedPixels": 5902520,
+      "priorDecodedPixels": 13870576
+    },
+    {
+      "name": "native portraits are distinct, reuse cached images, refresh with faction color and keep a bounded cache",
+      "status": "passed"
+    },
+    {
+      "name": "interceptors retain their existing supported socket registration across base types, variants and all seven fortification tiers",
+      "status": "passed",
+      "cases": 63
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "version": "27.0.0",
+  "bundleSha256": "f388dcf750f6f4b7866fe04b565a7e5233bce414971fe4f926be6e629fc0ff2d",
+  "passed": 16,
+  "results": [
+    {
+      "name": "UH-1 Gunship four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-1Z Viper four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-64E Apache four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "RAH-66 Comanche four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AV-72 Kestrel four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-95 Valkyrie four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "RA-110 Wraith four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Tiger HAD four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-2 Rooivalk four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Mi-28NM four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Z-10 four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "LCH Prachand four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AW249 Fenice four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Ka-52M four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "XQ-88 Peregrine four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "X-97 Archangel four cockpit/airframe views rendered",
+      "status": "passed"
+    }
+  ],
+  "views": 64,
+  "review": "Manual review completed against these exact contact-sheet hashes; images are internal QA files.",
+  "manualReview": {
+    "completed": true,
+    "viewsReviewed": 64,
+    "notes": "All sixteen aircraft inspected at four headings. UH-1 front/side/overhead glazing follows the shell without opaque surfaces hiding it; supported skids/guns and the existing main rotor align. Other aircraft layouts, including the Ka-52M side-by-side cabin, retained.",
+    "contactSheets": {
+      "aircraft-review-v27-0.jpg": "51a9d6771803fdda0a231c6a5df28c2d3ed28436122b8f43038a2c5ad42d66f2",
+      "aircraft-review-v27-8.jpg": "b5707443b73d63e26a0c0b48f7ffd37e813ab13c60b9da5be6ccfb76f80d9052"
+    }
+  }
+}

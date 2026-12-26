@@ -1,0 +1,82 @@
+{
+  "version": "26.0.0",
+  "bundleSha256": "7de4e7f4c8d633cf660e7cb2a60c27b4ba4d55d88dcb0fe5895437ca0eaa77ab",
+  "passed": 16,
+  "results": [
+    {
+      "name": "UH-1 Gunship four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-1Z Viper four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-64E Apache four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "RAH-66 Comanche four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AV-72 Kestrel four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-95 Valkyrie four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "RA-110 Wraith four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Tiger HAD four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AH-2 Rooivalk four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Mi-28NM four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Z-10 four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "LCH Prachand four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "AW249 Fenice four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "Ka-52M four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "XQ-88 Peregrine four cockpit/airframe views rendered",
+      "status": "passed"
+    },
+    {
+      "name": "X-97 Archangel four cockpit/airframe views rendered",
+      "status": "passed"
+    }
+  ],
+  "views": 64,
+  "review": "Manual visual review completed; images are internal QA artifacts, not production dependencies.",
+  "manualReview": {
+    "completed": true,
+    "viewsReviewed": 64,
+    "notes": "Reviewed all sixteen aircraft in four headings. Ka-52M now has a continuous framed side-by-side cabin ahead of the engines, a separate chin sensor and supported gear/pylons. Coaxial rotor hubs align with the existing dynamic rotors. Existing crewed tandem layouts and unmanned prototypes retained.",
+    "contactSheets": {
+      "aircraft-review-v26-0.jpg": "747045d372d6ecd426b0dc6d76a1ed08391f531c581ff33ce6c929b7d8401fb8",
+      "aircraft-review-v26-8.jpg": "b5707443b73d63e26a0c0b48f7ffd37e813ab13c60b9da5be6ccfb76f80d9052"
+    }
+  }
+}

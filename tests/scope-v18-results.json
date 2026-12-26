@@ -1,0 +1,28 @@
+{
+  "version": "18.0.0",
+  "passed": true,
+  "bundleSha256": "220a3a4aed468c825904812bbba6b031b6de48e45373ecda79398c750d044aa8",
+  "sourceZIPsha256": "a84f40b9f9c334ede52f9f5c55ee445d5ee1d6a975121f670cc3030583639b4b",
+  "suppliedV17HTMLSha256": "204c210cb0fdfaa0d06b713188a0370b4654485f2efaef62dfb6e7f0f482679f",
+  "originalFunctions": 361,
+  "unchangedFunctions": 355,
+  "changedFunctions": [
+    "sprite",
+    "paintBaseFinish",
+    "drawSiloLaunchWells",
+    "drawTheaterMissiles",
+    "makeBattle",
+    "showPauseScreen"
+  ],
+  "newFunctions": [
+    "enhanceBaseRelief",
+    "siloExhaustArt",
+    "drawSiloGroundExhaust",
+    "drawMissileMotor",
+    "drawMissileWake",
+    "showOperationRestart",
+    "restartOrRetireOperation"
+  ],
+  "saveFormat": 7,
+  "balanceVersion": 12
+}

@@ -1,0 +1,228 @@
+{
+  "version": "19.0.0",
+  "bundleSha256": "896f211f7eab56bd260622caee87feb9287fefa20612772d2f59986f96fe3adf",
+  "engine": "158.0.8127.0",
+  "rendering": "Software Chromium at DPR 2. Screenshots freeze test-only simulation; normal release clocks are unchanged. No native M3 Pro / Safari / Firefox timing measurements.",
+  "passed": 24,
+  "results": [
+    {
+      "name": "self-contained offline game boots at native DPR 2 without page errors",
+      "status": "passed"
+    },
+    {
+      "name": "main menu has a readable game layout with full-width manual entry",
+      "status": "passed",
+      "cols": "156px 156px",
+      "flow": "row",
+      "manual": 320,
+      "width": 320
+    },
+    {
+      "name": "campaign selection, locked operations and mission briefing remain accessible",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research opens with large cards, status and an inspector",
+      "status": "passed"
+    },
+    {
+      "name": "selecting a program highlights its required path and lists exact prerequisites",
+      "status": "passed"
+    },
+    {
+      "name": "program search, keyboard selection and Escape clear work",
+      "status": "passed"
+    },
+    {
+      "name": "research purchase deducts exact existing costs once and updates states",
+      "status": "passed"
+    },
+    {
+      "name": "cross-branch support cards jump to the actual prerequisite program",
+      "status": "passed"
+    },
+    {
+      "name": "all 154 programs and every connection remain available without unreadable fit-to-height shrinking",
+      "status": "passed"
+    },
+    {
+      "name": "six command buttons have readable costs, usable targets and no overlap",
+      "status": "passed",
+      "commands": [
+        {
+          "id": "upgradeBtn",
+          "x": 1041,
+          "y": 811,
+          "w": 126,
+          "h": 65,
+          "text": "16px",
+          "small": "12px"
+        },
+        {
+          "id": "gunBtn",
+          "x": 1173,
+          "y": 811,
+          "w": 126,
+          "h": 65,
+          "text": "16px",
+          "small": "12px"
+        },
+        {
+          "id": "loadoutBtn",
+          "x": 1305,
+          "y": 811,
+          "w": 126,
+          "h": 65,
+          "text": "16px",
+          "small": "12px"
+        },
+        {
+          "id": "missileBtn",
+          "x": 1041,
+          "y": 882,
+          "w": 126,
+          "h": 65,
+          "text": "16px",
+          "small": "12px"
+        },
+        {
+          "id": "strikeBtn",
+          "x": 1173,
+          "y": 882,
+          "w": 126,
+          "h": 65,
+          "text": "16px",
+          "small": "12px"
+        },
+        {
+          "id": "reinforceBtn",
+          "x": 1305,
+          "y": 882,
+          "w": 126,
+          "h": 65,
+          "text": "16px",
+          "small": "12px"
+        }
+      ]
+    },
+    {
+      "name": "High quality retains native DPR 2 battlefield resolution",
+      "status": "passed"
+    },
+    {
+      "name": "minimap changes camera focus without issuing orders or exposing garrison data",
+      "status": "passed"
+    },
+    {
+      "name": "command help explains tactical actions in readable game tooltips",
+      "status": "passed"
+    },
+    {
+      "name": "dispatch fraction buttons retain their original order settings",
+      "status": "passed"
+    },
+    {
+      "name": "arsenal portraits, readable comparisons and unlocked filters remain functional",
+      "status": "passed"
+    },
+    {
+      "name": "campaign pause and restart cancellation retain the current operation",
+      "status": "passed"
+    },
+    {
+      "name": "restart still loads a fresh campaign opening",
+      "status": "passed"
+    },
+    {
+      "name": "interface scale and separate interface sound volume work and zero volume starts no voice",
+      "status": "passed"
+    },
+    {
+      "name": "130 percent interface enlarges research geometry and text",
+      "status": "passed"
+    },
+    {
+      "name": "real user gestures play the categorized cached interface sounds",
+      "status": "passed",
+      "enabled": true,
+      "voices": 3,
+      "voiceLimit": 24,
+      "buffers": 13,
+      "bufferBytes": 1539624,
+      "totalStarted": 54,
+      "state": "running",
+      "loopCount": 4,
+      "motionEnabled": true,
+      "motionMix": {
+        "engine": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        },
+        "rotor": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        },
+        "drone": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        },
+        "missileFlight": {
+          "weight": 0,
+          "pan": 0,
+          "speed": 0
+        }
+      },
+      "kinds": [
+        "uiHover",
+        "uiNav",
+        "engine",
+        "rotor",
+        "drone",
+        "missileFlight",
+        "uiBack",
+        "uiSelect",
+        "select",
+        "uiCommand",
+        "upgrade",
+        "order",
+        "uiConfirm"
+      ],
+      "uiVolume": 0.8
+    },
+    {
+      "name": "1280 by 800 desktop keeps tactical controls accessible",
+      "status": "passed"
+    },
+    {
+      "name": "compact tree, pause and command layouts remain accessible",
+      "status": "passed"
+    },
+    {
+      "name": "survival retirement clears the run and the next run starts at level one",
+      "status": "passed"
+    },
+    {
+      "name": "all tested interactions finish with zero JavaScript page errors",
+      "status": "passed"
+    }
+  ],
+  "screenshots": [
+    "qa-v19/final/home.jpg",
+    "qa-v19/final/operations.jpg",
+    "qa-v19/final/briefing.jpg",
+    "qa-v19/final/research.jpg",
+    "qa-v19/final/battle-command.jpg",
+    "qa-v19/final/command-tooltip.jpg",
+    "qa-v19/final/arsenal.jpg",
+    "qa-v19/final/pause.jpg",
+    "qa-v19/final/options-large.jpg",
+    "qa-v19/final/research-large.jpg",
+    "qa-v19/final/battle-1280.jpg",
+    "qa-v19/final/battle-760.jpg",
+    "qa-v19/final/research-760.jpg",
+    "qa-v19/final/pause-760.jpg"
+  ]
+}

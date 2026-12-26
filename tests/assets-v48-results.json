@@ -1,0 +1,19 @@
+{
+  "version": "48.0.0",
+  "bundleSha256": "90c89a7364fc0b2efdfccc21f100476e135a43822df29dc7ff4bcb3afb513d06",
+  "passed": 2,
+  "results": [
+    {
+      "name": "all conventional gun models, tiers and angles have distinct native 1024px frames with safe margins and lossless packing",
+      "status": "passed",
+      "views": 288,
+      "priorAtlasPixels": 38955846,
+      "currentAtlasPixels": 35670975
+    },
+    {
+      "name": "all three affected research portraits have updated lossless native composites",
+      "status": "passed",
+      "images": 3
+    }
+  ]
+}

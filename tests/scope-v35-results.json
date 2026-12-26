@@ -1,0 +1,32 @@
+{
+  "version": "35.0.0",
+  "bundleSha256": "60ffba3d9c6d83c9710026dd4f9e17a8a2015264054aa46f187e72cf7882124c",
+  "baselineBundleSha256": "90b20efa40930c94166091b238ee339517b8f3b860b69bee1fe7aad632b462e5",
+  "passed": true,
+  "changedSourceModules": [
+    "advancements.js",
+    "assembled-game.js",
+    "browser-integration.js",
+    "index.html",
+    "motion.js",
+    "persistence.js",
+    "polish-v14.js",
+    "research-v14.js",
+    "survival-v16.js",
+    "tactics.js",
+    "theater-ui.js",
+    "training-v14.js",
+    "wrecks-v10.js"
+  ],
+  "addedSourceModules": [
+    "combat-v35.js",
+    "interface-v35.css"
+  ],
+  "unchangedSourceModules": 85,
+  "unchangedStylesheets": 19,
+  "unchangedArtSourceAssetAndFontFiles": 391,
+  "nativeAssetsByteExact": true,
+  "leaderIntegratorByteExact": true,
+  "formationAndParkingModuleByteExact": true,
+  "note": "Intentional changes are arrival resolution and crossing observations, shared combat supply, difficulty payouts, compact save serialization/stat interning, interceptor lookups, upward wreck raster tiers/recycling, manual/tutorial wording and contained research/Arsenal text. Native art/fonts, weapons/vehicle/research balance values and topology, AI rules, campaign/Survival generation, independent save slots, formation/path/parking curves, native model renderer/view blending, worker preparation and existing cache budgets remain exact to v34."
+}

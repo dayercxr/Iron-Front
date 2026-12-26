@@ -1,0 +1,1266 @@
+{
+  "version": "15.2.0",
+  "bundleSha256": "9a7db1b15185a8bae0e2bf97305560a8935fb6c090f2b3f21cb84dc941f972be",
+  "stats": [
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.016378861339757654,
+      "meanRGBChange": 0.8674658145396946,
+      "unchangedFraction": 0.9291139664056749,
+      "strongAccentFraction": 0.06384260188717125,
+      "neutralMaterialMeanError": 0.023157073605616536
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.01564644053703746,
+      "meanRGBChange": 0.7969452664128741,
+      "unchangedFraction": 0.9332289908944918,
+      "strongAccentFraction": 0.06231200019564207,
+      "neutralMaterialMeanError": 0.01961752269751669
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.02624294152576797,
+      "meanRGBChange": 1.0079252221562567,
+      "unchangedFraction": 0.8852861205738038,
+      "strongAccentFraction": 0.09220395662093321,
+      "neutralMaterialMeanError": 0.022734561522289136
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.0261716766457895,
+      "meanRGBChange": 0.9885252846985357,
+      "unchangedFraction": 0.8862150284060457,
+      "strongAccentFraction": 0.08882440316677641,
+      "neutralMaterialMeanError": 0.022148927179679798
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.026229949311219664,
+      "meanRGBChange": 0.9648567834843627,
+      "unchangedFraction": 0.8852460251109052,
+      "strongAccentFraction": 0.08834760602842488,
+      "neutralMaterialMeanError": 0.03918413002785007
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.02633215581185206,
+      "meanRGBChange": 0.9450769633171846,
+      "unchangedFraction": 0.8812090075951616,
+      "strongAccentFraction": 0.09083842885273086,
+      "neutralMaterialMeanError": 0.036666214137025976
+    },
+    {
+      "type": "hq",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.02651595582111081,
+      "meanRGBChange": 0.9505703422053154,
+      "unchangedFraction": 0.8798841209487598,
+      "strongAccentFraction": 0.09045084193373167,
+      "neutralMaterialMeanError": 0.03996951758261177
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.014781630186429981,
+      "meanRGBChange": 0.7156473172400827,
+      "unchangedFraction": 0.9370260604655783,
+      "strongAccentFraction": 0.05400841087453227,
+      "neutralMaterialMeanError": 0.017964941944176586
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.01466847522863068,
+      "meanRGBChange": 0.6611223865470991,
+      "unchangedFraction": 0.9400021023522087,
+      "strongAccentFraction": 0.05140251150229237,
+      "neutralMaterialMeanError": 0.02697878158707652
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.025809002255229776,
+      "meanRGBChange": 0.9743837001322135,
+      "unchangedFraction": 0.8978925266350416,
+      "strongAccentFraction": 0.08153822225678513,
+      "neutralMaterialMeanError": 0.02624329006788037
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.024887224837668427,
+      "meanRGBChange": 0.9528939892211462,
+      "unchangedFraction": 0.8976262599287343,
+      "strongAccentFraction": 0.08050572642855508,
+      "neutralMaterialMeanError": 0.02534504039497307
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.025381738549030478,
+      "meanRGBChange": 0.933794602499669,
+      "unchangedFraction": 0.8981226194679628,
+      "strongAccentFraction": 0.08077469179857412,
+      "neutralMaterialMeanError": 0.03468704036607289
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.026418374887308284,
+      "meanRGBChange": 0.9247914911645558,
+      "unchangedFraction": 0.893989329471055,
+      "strongAccentFraction": 0.08225322554424132,
+      "neutralMaterialMeanError": 0.03972709446936528
+    },
+    {
+      "type": "hq",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.02608032786885178,
+      "meanRGBChange": 0.9173069224796223,
+      "unchangedFraction": 0.8939273363911275,
+      "strongAccentFraction": 0.08127269833461144,
+      "neutralMaterialMeanError": 0.027380187082639097
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.018457133903820422,
+      "meanRGBChange": 0.9379186586852016,
+      "unchangedFraction": 0.9209111727130288,
+      "strongAccentFraction": 0.07193764814591619,
+      "neutralMaterialMeanError": 0.02133980188286084
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.01780129758670908,
+      "meanRGBChange": 0.8599871396139301,
+      "unchangedFraction": 0.9244517932364867,
+      "strongAccentFraction": 0.0677847328845321,
+      "neutralMaterialMeanError": 0.01285093946585692
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.027476318172478722,
+      "meanRGBChange": 0.970375838006909,
+      "unchangedFraction": 0.8834057513335819,
+      "strongAccentFraction": 0.08916926027105385,
+      "neutralMaterialMeanError": 0.016703760901162792
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.027694149629296397,
+      "meanRGBChange": 0.9498964028058683,
+      "unchangedFraction": 0.8842731970343743,
+      "strongAccentFraction": 0.08808507451509025,
+      "neutralMaterialMeanError": 0.018556005398110663
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.027293024390243645,
+      "meanRGBChange": 0.9256146834195745,
+      "unchangedFraction": 0.8856245380635624,
+      "strongAccentFraction": 0.08497413155949742,
+      "neutralMaterialMeanError": 0.016738982005594344
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.027376583445710746,
+      "meanRGBChange": 0.9183729999635448,
+      "unchangedFraction": 0.8804023763530998,
+      "strongAccentFraction": 0.08851550825527572,
+      "neutralMaterialMeanError": 0.01983785842537679
+    },
+    {
+      "type": "hq",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.027316735243938038,
+      "meanRGBChange": 0.9176284210979002,
+      "unchangedFraction": 0.881442559963298,
+      "strongAccentFraction": 0.08768333070493613,
+      "neutralMaterialMeanError": 0.015301376161503833
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.014141592565018473,
+      "meanRGBChange": 0.743040858380107,
+      "unchangedFraction": 0.9394778447922505,
+      "strongAccentFraction": 0.054716712814635735,
+      "neutralMaterialMeanError": 0.010218763099162786
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.01627929957854059,
+      "meanRGBChange": 0.7975636333004561,
+      "unchangedFraction": 0.9320203148309679,
+      "strongAccentFraction": 0.06210207958000799,
+      "neutralMaterialMeanError": 0.022807458301019125
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.02983716714589332,
+      "meanRGBChange": 0.9751323082051923,
+      "unchangedFraction": 0.8677022127765971,
+      "strongAccentFraction": 0.1003641080135017,
+      "neutralMaterialMeanError": 0.02649503294973935
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.028812950301285733,
+      "meanRGBChange": 0.955857394065146,
+      "unchangedFraction": 0.8682689289241771,
+      "strongAccentFraction": 0.09821066252191689,
+      "neutralMaterialMeanError": 0.01687477269972118
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.029571822563638935,
+      "meanRGBChange": 0.9326756037555765,
+      "unchangedFraction": 0.8688281367675855,
+      "strongAccentFraction": 0.09560927850579906,
+      "neutralMaterialMeanError": 0.0308147939216585
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.03017625605148244,
+      "meanRGBChange": 0.9168659227771861,
+      "unchangedFraction": 0.8662327311370882,
+      "strongAccentFraction": 0.09665397331444091,
+      "neutralMaterialMeanError": 0.01889568295710542
+    },
+    {
+      "type": "armor",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.030344231534327946,
+      "meanRGBChange": 0.9211364529608514,
+      "unchangedFraction": 0.8645790383599893,
+      "strongAccentFraction": 0.09615676743126234,
+      "neutralMaterialMeanError": 0.031216579797593184
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.013536856810634004,
+      "meanRGBChange": 0.7036330631331489,
+      "unchangedFraction": 0.9420868154022469,
+      "strongAccentFraction": 0.051865050484770914,
+      "neutralMaterialMeanError": 0.012999459379761144
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.016727952457426157,
+      "meanRGBChange": 0.7704554532930096,
+      "unchangedFraction": 0.9328110606591723,
+      "strongAccentFraction": 0.060740692432480904,
+      "neutralMaterialMeanError": 0.026494284736885566
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.030698547871800885,
+      "meanRGBChange": 0.9643125890167323,
+      "unchangedFraction": 0.8654027917730962,
+      "strongAccentFraction": 0.10091470797303526,
+      "neutralMaterialMeanError": 0.01639689432820108
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.03032611773700383,
+      "meanRGBChange": 0.9408562691131483,
+      "unchangedFraction": 0.8660244648318043,
+      "strongAccentFraction": 0.09935779816513761,
+      "neutralMaterialMeanError": 0.028504510533156602
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.029324514050206505,
+      "meanRGBChange": 0.92190833021107,
+      "unchangedFraction": 0.8666916448107905,
+      "strongAccentFraction": 0.09635069314349944,
+      "neutralMaterialMeanError": 0.01582243164486329
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.03048005033139807,
+      "meanRGBChange": 0.9033656683297472,
+      "unchangedFraction": 0.8636297130817739,
+      "strongAccentFraction": 0.09727566681785595,
+      "neutralMaterialMeanError": 0.019480128583296213
+    },
+    {
+      "type": "armor",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.030505112462663304,
+      "meanRGBChange": 0.9073067741509762,
+      "unchangedFraction": 0.8633893547342283,
+      "strongAccentFraction": 0.09624644617986829,
+      "neutralMaterialMeanError": 0.01793054571226081
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.01898722290073763,
+      "meanRGBChange": 0.9607139471203984,
+      "unchangedFraction": 0.9209650164795636,
+      "strongAccentFraction": 0.07143096150307005,
+      "neutralMaterialMeanError": 0.014531978213262957
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.01956728757876861,
+      "meanRGBChange": 0.9290611319893357,
+      "unchangedFraction": 0.9204770561429538,
+      "strongAccentFraction": 0.071778525951952,
+      "neutralMaterialMeanError": 0.02485258317554774
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.03169681215132991,
+      "meanRGBChange": 0.9854072580855292,
+      "unchangedFraction": 0.8628365602487772,
+      "strongAccentFraction": 0.10204241088869095,
+      "neutralMaterialMeanError": 0.0260242361270524
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.033216859868613086,
+      "meanRGBChange": 0.9562909309934802,
+      "unchangedFraction": 0.8587584031361499,
+      "strongAccentFraction": 0.10011025527158017,
+      "neutralMaterialMeanError": 0.015232192215189117
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.03415081905479224,
+      "meanRGBChange": 0.9272252557584977,
+      "unchangedFraction": 0.8586857465637356,
+      "strongAccentFraction": 0.09610242892110714,
+      "neutralMaterialMeanError": 0.03299285697666302
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.035026392640668945,
+      "meanRGBChange": 0.9296161711848405,
+      "unchangedFraction": 0.851962315258176,
+      "strongAccentFraction": 0.09854870819487718,
+      "neutralMaterialMeanError": 0.028816127847171198
+    },
+    {
+      "type": "armor",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.0358419588927997,
+      "meanRGBChange": 0.9319804748040887,
+      "unchangedFraction": 0.8536551804052782,
+      "strongAccentFraction": 0.09763322180216978,
+      "neutralMaterialMeanError": 0.02490942540151917
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.02985137676756379,
+      "meanRGBChange": 1.1505997753719153,
+      "unchangedFraction": 0.8838033031374282,
+      "strongAccentFraction": 0.09357048166151127,
+      "neutralMaterialMeanError": 0.014468494909657893
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.02851245651510392,
+      "meanRGBChange": 1.1362673628770623,
+      "unchangedFraction": 0.8858101922490083,
+      "strongAccentFraction": 0.09156070932085579,
+      "neutralMaterialMeanError": 0.01616535485741042
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.04739297746578006,
+      "meanRGBChange": 1.0773996703157993,
+      "unchangedFraction": 0.8191390806247472,
+      "strongAccentFraction": 0.11266457025796266,
+      "neutralMaterialMeanError": 0.016420467821075313
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.04980243913369265,
+      "meanRGBChange": 1.0478650644780612,
+      "unchangedFraction": 0.8109831437296339,
+      "strongAccentFraction": 0.10445381970896846,
+      "neutralMaterialMeanError": 0.023076923076923078
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.04541792470040467,
+      "meanRGBChange": 1.0173916690256617,
+      "unchangedFraction": 0.8217028905733966,
+      "strongAccentFraction": 0.10460164187085208,
+      "neutralMaterialMeanError": 0.019450133432632036
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.05002467087421918,
+      "meanRGBChange": 1.0135225087520197,
+      "unchangedFraction": 0.8104383413046694,
+      "strongAccentFraction": 0.0992184803510675,
+      "neutralMaterialMeanError": 0.03127798078551896
+    },
+    {
+      "type": "air",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.04850432790193272,
+      "meanRGBChange": 1.0081541942946934,
+      "unchangedFraction": 0.8148258446428462,
+      "strongAccentFraction": 0.09977087220503594,
+      "neutralMaterialMeanError": 0.022102565308377814
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.028342302405736087,
+      "meanRGBChange": 1.1533118292938351,
+      "unchangedFraction": 0.8899080667776404,
+      "strongAccentFraction": 0.08841061203627598,
+      "neutralMaterialMeanError": 0.012541887101466453
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.02822561202208046,
+      "meanRGBChange": 1.1260550740755828,
+      "unchangedFraction": 0.8900801562436425,
+      "strongAccentFraction": 0.08819899363903921,
+      "neutralMaterialMeanError": 0.007914795865093452
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.04241945021188362,
+      "meanRGBChange": 1.0967489100082601,
+      "unchangedFraction": 0.8326728976859645,
+      "strongAccentFraction": 0.11762740949848373,
+      "neutralMaterialMeanError": 0.014015442163821216
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.03983368494261995,
+      "meanRGBChange": 1.0642856836203198,
+      "unchangedFraction": 0.8381438120629033,
+      "strongAccentFraction": 0.11389951444431565,
+      "neutralMaterialMeanError": 0.0178398659650282
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.042982922340815646,
+      "meanRGBChange": 1.0354917314989776,
+      "unchangedFraction": 0.833259299683982,
+      "strongAccentFraction": 0.11117104311296688,
+      "neutralMaterialMeanError": 0.023332836727443587
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.045246109776842375,
+      "meanRGBChange": 1.0329293005103355,
+      "unchangedFraction": 0.8277606824777344,
+      "strongAccentFraction": 0.10913264284999499,
+      "neutralMaterialMeanError": 0.02219346125710427
+    },
+    {
+      "type": "air",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.044378014258430847,
+      "meanRGBChange": 1.0288198005129168,
+      "unchangedFraction": 0.829666382153011,
+      "strongAccentFraction": 0.11080067055160853,
+      "neutralMaterialMeanError": 0.019668342037265186
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.02191537388469899,
+      "meanRGBChange": 1.0362674143439903,
+      "unchangedFraction": 0.9121156874119499,
+      "strongAccentFraction": 0.07782934173089141,
+      "neutralMaterialMeanError": 0.012045671927307508
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.022307921523948764,
+      "meanRGBChange": 1.0419257782389253,
+      "unchangedFraction": 0.9112702513919123,
+      "strongAccentFraction": 0.07866593425969252,
+      "neutralMaterialMeanError": 0.012136818579341171
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.036592990247129906,
+      "meanRGBChange": 1.0718747475541266,
+      "unchangedFraction": 0.8476220418803587,
+      "strongAccentFraction": 0.11375947286029618,
+      "neutralMaterialMeanError": 0.013472768642747459
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.038823122198753404,
+      "meanRGBChange": 1.0481234866828102,
+      "unchangedFraction": 0.8432267786306733,
+      "strongAccentFraction": 0.11260367832672197,
+      "neutralMaterialMeanError": 0.015951466577614516
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.03871463344987988,
+      "meanRGBChange": 1.0073481353630547,
+      "unchangedFraction": 0.8441789188468884,
+      "strongAccentFraction": 0.10915597971965404,
+      "neutralMaterialMeanError": 0.0231665242642844
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.03840331145231417,
+      "meanRGBChange": 0.9933255617271296,
+      "unchangedFraction": 0.8451995785877703,
+      "strongAccentFraction": 0.1082642927942249,
+      "neutralMaterialMeanError": 0.01606234096692112
+    },
+    {
+      "type": "air",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.0382886713046461,
+      "meanRGBChange": 0.984194467961534,
+      "unchangedFraction": 0.8465233555416498,
+      "strongAccentFraction": 0.10787597698187752,
+      "neutralMaterialMeanError": 0.01726372543936959
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.012906789245620753,
+      "meanRGBChange": 0.6748060653717264,
+      "unchangedFraction": 0.9452911947265397,
+      "strongAccentFraction": 0.04968964882635392,
+      "neutralMaterialMeanError": 0.015023403291559717
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.01223343930871445,
+      "meanRGBChange": 0.6022254830031796,
+      "unchangedFraction": 0.949563870546996,
+      "strongAccentFraction": 0.045936251732289886,
+      "neutralMaterialMeanError": 0.013745490085987295
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.025281862078664567,
+      "meanRGBChange": 1.0203173263742418,
+      "unchangedFraction": 0.9000906349131936,
+      "strongAccentFraction": 0.08478271060897286,
+      "neutralMaterialMeanError": 0.016287996680153544
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.024474951762579918,
+      "meanRGBChange": 0.9921263258909983,
+      "unchangedFraction": 0.8992909864935223,
+      "strongAccentFraction": 0.08371106551101039,
+      "neutralMaterialMeanError": 0.020825263733509534
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.025570086615952198,
+      "meanRGBChange": 0.9627225025733773,
+      "unchangedFraction": 0.8977027943059426,
+      "strongAccentFraction": 0.08273706409580478,
+      "neutralMaterialMeanError": 0.03693137668450148
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.024529181842408654,
+      "meanRGBChange": 0.9466258032039272,
+      "unchangedFraction": 0.8901646382991324,
+      "strongAccentFraction": 0.0856059933078677,
+      "neutralMaterialMeanError": 0.03272939158732602
+    },
+    {
+      "type": "relay",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.02616389814305047,
+      "meanRGBChange": 0.9487866585551815,
+      "unchangedFraction": 0.891146904603262,
+      "strongAccentFraction": 0.0836713114516643,
+      "neutralMaterialMeanError": 0.026142178264554124
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.013797570392065273,
+      "meanRGBChange": 0.7068134416117513,
+      "unchangedFraction": 0.9437029887505824,
+      "strongAccentFraction": 0.05092191972309126,
+      "neutralMaterialMeanError": 0.012115034920487844
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.013053410539822702,
+      "meanRGBChange": 0.6684668881074387,
+      "unchangedFraction": 0.9457253538856358,
+      "strongAccentFraction": 0.04863846409979453,
+      "neutralMaterialMeanError": 0.018742395320540728
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.024909053038871757,
+      "meanRGBChange": 1.0138883471540572,
+      "unchangedFraction": 0.8983376108714476,
+      "strongAccentFraction": 0.08479666742076153,
+      "neutralMaterialMeanError": 0.026787677424083257
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.02681950812774837,
+      "meanRGBChange": 0.997511315101667,
+      "unchangedFraction": 0.8961178045515394,
+      "strongAccentFraction": 0.0851176133103844,
+      "neutralMaterialMeanError": 0.020828548287658812
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.02610204542545764,
+      "meanRGBChange": 0.9650337892943456,
+      "unchangedFraction": 0.8942055061618724,
+      "strongAccentFraction": 0.08433898203006783,
+      "neutralMaterialMeanError": 0.03466754412767058
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.025896504407421334,
+      "meanRGBChange": 0.9607143650129922,
+      "unchangedFraction": 0.8885747485438115,
+      "strongAccentFraction": 0.08757114415341233,
+      "neutralMaterialMeanError": 0.03819744494009389
+    },
+    {
+      "type": "relay",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.024215912629725306,
+      "meanRGBChange": 0.9531403520207046,
+      "unchangedFraction": 0.8896718545180657,
+      "strongAccentFraction": 0.08486446164876629,
+      "neutralMaterialMeanError": 0.030931594903239042
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.017763013710088957,
+      "meanRGBChange": 1.0154221073441079,
+      "unchangedFraction": 0.9221645043372063,
+      "strongAccentFraction": 0.070608212669494,
+      "neutralMaterialMeanError": 0.021569617123845038
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.017452206235989285,
+      "meanRGBChange": 0.9361782487602744,
+      "unchangedFraction": 0.9262604442632973,
+      "strongAccentFraction": 0.06647646219686162,
+      "neutralMaterialMeanError": 0.020129675810473816
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.02762388386229719,
+      "meanRGBChange": 1.064887305382362,
+      "unchangedFraction": 0.8808307158595471,
+      "strongAccentFraction": 0.09476817776944353,
+      "neutralMaterialMeanError": 0.020209884530610903
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.026982853773945215,
+      "meanRGBChange": 1.052853620813746,
+      "unchangedFraction": 0.8783057439933847,
+      "strongAccentFraction": 0.09607521859638914,
+      "neutralMaterialMeanError": 0.016837782340862424
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.027807589178114538,
+      "meanRGBChange": 1.0214635052623076,
+      "unchangedFraction": 0.8769583032055918,
+      "strongAccentFraction": 0.09318510484454086,
+      "neutralMaterialMeanError": 0.03515139936956729
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.028242399745337557,
+      "meanRGBChange": 1.0127873892948218,
+      "unchangedFraction": 0.8745493444673936,
+      "strongAccentFraction": 0.09770434035874771,
+      "neutralMaterialMeanError": 0.034427416055637726
+    },
+    {
+      "type": "relay",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.027788499254043857,
+      "meanRGBChange": 1.0164351550090058,
+      "unchangedFraction": 0.877221570416721,
+      "strongAccentFraction": 0.09504048436391026,
+      "neutralMaterialMeanError": 0.030746495351080642
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.010923243071414918,
+      "meanRGBChange": 0.6010294933676894,
+      "unchangedFraction": 0.9527944387281351,
+      "strongAccentFraction": 0.0426380906969157,
+      "neutralMaterialMeanError": 0.02089251831895422
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.01047493009643845,
+      "meanRGBChange": 0.5429706500148095,
+      "unchangedFraction": 0.9552780246027929,
+      "strongAccentFraction": 0.04089052653889736,
+      "neutralMaterialMeanError": 0.025851772374840577
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.02469064201832968,
+      "meanRGBChange": 1.0365245428572232,
+      "unchangedFraction": 0.8992788330064773,
+      "strongAccentFraction": 0.08503207356997194,
+      "neutralMaterialMeanError": 0.029731325985936682
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.02480678692842459,
+      "meanRGBChange": 0.9989484752891805,
+      "unchangedFraction": 0.9003629291599032,
+      "strongAccentFraction": 0.08308321337784448,
+      "neutralMaterialMeanError": 0.018779963630352125
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.024831169457185345,
+      "meanRGBChange": 0.9615151903151561,
+      "unchangedFraction": 0.9014393203335066,
+      "strongAccentFraction": 0.08033380783454218,
+      "neutralMaterialMeanError": 0.04691448295142959
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.02538047599659388,
+      "meanRGBChange": 0.9539154359600923,
+      "unchangedFraction": 0.8948143761335455,
+      "strongAccentFraction": 0.08362882629455529,
+      "neutralMaterialMeanError": 0.0397853795092571
+    },
+    {
+      "type": "fort",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.026604393296347704,
+      "meanRGBChange": 0.9622376406854289,
+      "unchangedFraction": 0.8960050407752365,
+      "strongAccentFraction": 0.08286136419601084,
+      "neutralMaterialMeanError": 0.034283285472885415
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.012890309088627799,
+      "meanRGBChange": 0.6218132641822496,
+      "unchangedFraction": 0.9452340122966247,
+      "strongAccentFraction": 0.04684428457902882,
+      "neutralMaterialMeanError": 0.01715204078805176
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.013705743772009987,
+      "meanRGBChange": 0.5942486196252336,
+      "unchangedFraction": 0.9449833702882483,
+      "strongAccentFraction": 0.04657134472414243,
+      "neutralMaterialMeanError": 0.028368887950153132
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.027025893254783055,
+      "meanRGBChange": 0.9813470638945113,
+      "unchangedFraction": 0.894950268386633,
+      "strongAccentFraction": 0.08265683233453397,
+      "neutralMaterialMeanError": 0.03285948031283306
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.025706630731064047,
+      "meanRGBChange": 0.9483425724582298,
+      "unchangedFraction": 0.8919405224954825,
+      "strongAccentFraction": 0.08172797157820587,
+      "neutralMaterialMeanError": 0.022360817581248246
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.025718150731361692,
+      "meanRGBChange": 0.9245514664899194,
+      "unchangedFraction": 0.8966301613364868,
+      "strongAccentFraction": 0.07900366057574981,
+      "neutralMaterialMeanError": 0.04079654469516628
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.02611898790400105,
+      "meanRGBChange": 0.9247047559826197,
+      "unchangedFraction": 0.8919873265919488,
+      "strongAccentFraction": 0.08101505707475239,
+      "neutralMaterialMeanError": 0.0407466009493538
+    },
+    {
+      "type": "fort",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.026591026550979165,
+      "meanRGBChange": 0.9241662683295429,
+      "unchangedFraction": 0.8917681822790677,
+      "strongAccentFraction": 0.08101452844127062,
+      "neutralMaterialMeanError": 0.036833664066110314
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.012106033227429265,
+      "meanRGBChange": 0.6765179595799152,
+      "unchangedFraction": 0.9452525152237226,
+      "strongAccentFraction": 0.050196915541435,
+      "neutralMaterialMeanError": 0.01484084702511528
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.01317358974151007,
+      "meanRGBChange": 0.6655771211666479,
+      "unchangedFraction": 0.9438735370215665,
+      "strongAccentFraction": 0.05110590220044934,
+      "neutralMaterialMeanError": 0.013568476881528
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.026705770027111133,
+      "meanRGBChange": 1.0079433909684912,
+      "unchangedFraction": 0.8956629085312019,
+      "strongAccentFraction": 0.08424161451374727,
+      "neutralMaterialMeanError": 0.025412870159453302
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.026394719997549283,
+      "meanRGBChange": 0.9818053279839069,
+      "unchangedFraction": 0.8958240815889009,
+      "strongAccentFraction": 0.08301303156057149,
+      "neutralMaterialMeanError": 0.014637016119543475
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.026401837819923196,
+      "meanRGBChange": 0.9549206875254178,
+      "unchangedFraction": 0.89581670005875,
+      "strongAccentFraction": 0.08110510220990313,
+      "neutralMaterialMeanError": 0.02753453308510883
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.025934740831766143,
+      "meanRGBChange": 0.9539281149292752,
+      "unchangedFraction": 0.887168174348193,
+      "strongAccentFraction": 0.0867521430792236,
+      "neutralMaterialMeanError": 0.025126361900482983
+    },
+    {
+      "type": "fort",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.026512638783269434,
+      "meanRGBChange": 0.9598961916832685,
+      "unchangedFraction": 0.8869527430744161,
+      "strongAccentFraction": 0.08562737642585551,
+      "neutralMaterialMeanError": 0.024313244031306865
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 0,
+      "meanLuminanceError": 0.023066228855721266,
+      "meanRGBChange": 1.0303026533996718,
+      "unchangedFraction": 0.8997636815920398,
+      "strongAccentFraction": 0.0858955223880597,
+      "neutralMaterialMeanError": 0.014310123878684322
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 1,
+      "meanLuminanceError": 0.022535829491708157,
+      "meanRGBChange": 1.011830210141887,
+      "unchangedFraction": 0.9038615817517811,
+      "strongAccentFraction": 0.0822965934263306,
+      "neutralMaterialMeanError": 0.01709535025190685
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 2,
+      "meanLuminanceError": 0.03860583749789295,
+      "meanRGBChange": 1.0212851180114912,
+      "unchangedFraction": 0.8458082991745747,
+      "strongAccentFraction": 0.1116963333146162,
+      "neutralMaterialMeanError": 0.02069225626167904
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 3,
+      "meanLuminanceError": 0.03745896671796942,
+      "meanRGBChange": 1.0095876404944129,
+      "unchangedFraction": 0.8481077599851546,
+      "strongAccentFraction": 0.11091462815600747,
+      "neutralMaterialMeanError": 0.027471142698724735
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 4,
+      "meanLuminanceError": 0.03513236482237358,
+      "meanRGBChange": 0.9969303247673703,
+      "unchangedFraction": 0.8526982232122873,
+      "strongAccentFraction": 0.10656462838810074,
+      "neutralMaterialMeanError": 0.02535585746246879
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 5,
+      "meanLuminanceError": 0.037645625975646704,
+      "meanRGBChange": 0.9990286883824172,
+      "unchangedFraction": 0.849859506712457,
+      "strongAccentFraction": 0.10711832656884171,
+      "neutralMaterialMeanError": 0.023152818055730676
+    },
+    {
+      "type": "missile",
+      "variant": 0,
+      "level": 6,
+      "meanLuminanceError": 0.03287534930745049,
+      "meanRGBChange": 0.9997573551713561,
+      "unchangedFraction": 0.8549893842887474,
+      "strongAccentFraction": 0.10759276109594582,
+      "neutralMaterialMeanError": 0.019162040909436545
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 0,
+      "meanLuminanceError": 0.025739120201182134,
+      "meanRGBChange": 1.0209316634251275,
+      "unchangedFraction": 0.8873307483616814,
+      "strongAccentFraction": 0.09204315994202396,
+      "neutralMaterialMeanError": 0.02589634234494723
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 1,
+      "meanLuminanceError": 0.025699111870809244,
+      "meanRGBChange": 1.0036377835419066,
+      "unchangedFraction": 0.8901732031221985,
+      "strongAccentFraction": 0.0894703498726975,
+      "neutralMaterialMeanError": 0.02342357779300891
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 2,
+      "meanLuminanceError": 0.03944359748907757,
+      "meanRGBChange": 0.9955231646285112,
+      "unchangedFraction": 0.8390697465497299,
+      "strongAccentFraction": 0.10799429540375739,
+      "neutralMaterialMeanError": 0.03108389184192281
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 3,
+      "meanLuminanceError": 0.03753951163069826,
+      "meanRGBChange": 0.9859332758438832,
+      "unchangedFraction": 0.8427590573184442,
+      "strongAccentFraction": 0.10711595769067034,
+      "neutralMaterialMeanError": 0.026624667191660106
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 4,
+      "meanLuminanceError": 0.03887416937589757,
+      "meanRGBChange": 0.9711346799552301,
+      "unchangedFraction": 0.840739753770719,
+      "strongAccentFraction": 0.10270212652560891,
+      "neutralMaterialMeanError": 0.026238063312011888
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 5,
+      "meanLuminanceError": 0.0381201698425409,
+      "meanRGBChange": 0.9717275997599444,
+      "unchangedFraction": 0.842208785605012,
+      "strongAccentFraction": 0.10264442339914039,
+      "neutralMaterialMeanError": 0.024071563154836325
+    },
+    {
+      "type": "missile",
+      "variant": 1,
+      "level": 6,
+      "meanLuminanceError": 0.035583726784684536,
+      "meanRGBChange": 0.9667782147587418,
+      "unchangedFraction": 0.8502492139398045,
+      "strongAccentFraction": 0.10512480917188179,
+      "neutralMaterialMeanError": 0.022525942799291317
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 0,
+      "meanLuminanceError": 0.023670169462023327,
+      "meanRGBChange": 0.937950955891797,
+      "unchangedFraction": 0.9059815245365593,
+      "strongAccentFraction": 0.07652522037522845,
+      "neutralMaterialMeanError": 0.013041549139542991
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 1,
+      "meanLuminanceError": 0.022122043274699632,
+      "meanRGBChange": 0.9322700258243195,
+      "unchangedFraction": 0.9098463712236419,
+      "strongAccentFraction": 0.0745033707327003,
+      "neutralMaterialMeanError": 0.013061991423332777
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 2,
+      "meanLuminanceError": 0.033703061339083046,
+      "meanRGBChange": 0.9741369629180474,
+      "unchangedFraction": 0.8553556588729421,
+      "strongAccentFraction": 0.10276710913460459,
+      "neutralMaterialMeanError": 0.01523968320133389
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 3,
+      "meanLuminanceError": 0.031992686467782416,
+      "meanRGBChange": 0.978368682072394,
+      "unchangedFraction": 0.8604861861566843,
+      "strongAccentFraction": 0.10235670388927094,
+      "neutralMaterialMeanError": 0.016436757387625425
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 4,
+      "meanLuminanceError": 0.0306538477936473,
+      "meanRGBChange": 0.9734882398919967,
+      "unchangedFraction": 0.8620017053933063,
+      "strongAccentFraction": 0.09925389042848007,
+      "neutralMaterialMeanError": 0.015107970160973695
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 5,
+      "meanLuminanceError": 0.030149396913278198,
+      "meanRGBChange": 0.9734794478729762,
+      "unchangedFraction": 0.8650313771607572,
+      "strongAccentFraction": 0.09845039494635181,
+      "neutralMaterialMeanError": 0.016820640612654227
+    },
+    {
+      "type": "missile",
+      "variant": 2,
+      "level": 6,
+      "meanLuminanceError": 0.027866241355602978,
+      "meanRGBChange": 0.9754182337795367,
+      "unchangedFraction": 0.8709710033566547,
+      "strongAccentFraction": 0.09647349051643953,
+      "neutralMaterialMeanError": 0.013396259600164155
+    }
+  ]
+}

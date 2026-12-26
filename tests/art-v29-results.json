@@ -1,0 +1,30 @@
+{
+  "version": "29.0.0",
+  "bundleSha256": "b9eb9293801a3120dcb5ac4158ca4aab63276804f4eb2d20110dcd53c1f3060d",
+  "passed": true,
+  "originalProductionFilesByteExact": true,
+  "v26ArtByteExact": true,
+  "runtimeUniqueSheets": 330,
+  "runtimeFrames": 1310,
+  "replacement": "airframes-0 (UH-1)",
+  "replacementFrames": 16,
+  "nativeCell": 1280,
+  "losslessWebP": true,
+  "geometryReview": {
+    "version": 27,
+    "cockpitGlazedFaces": 24,
+    "overheadGlazedFaces": 2,
+    "cockpitFrameEdges": 42,
+    "opaqueFacesBehindGlazing": 0,
+    "mainRotorHub": [
+      -0.6,
+      0,
+      3.28
+    ],
+    "mainRotorBladesBaked": false,
+    "tailRotorBlades": 2,
+    "crewLayout": "side-by-side",
+    "originalGeometry": true
+  },
+  "note": "Original native art and all v26 models remain exact on disk. The UH-1 sheet is replaced at build time using the new original cabin geometry; base/terrain/mount art is unchanged."
+}

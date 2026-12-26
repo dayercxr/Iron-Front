@@ -1,0 +1,12 @@
+                                                                             
+@media(min-width:1400px){
+ #missionHud{position:fixed;left:43%;top:12px;transform:translateX(-50%);z-index:6;background:none;border:0;box-shadow:none;text-align:center;padding:0;max-width:230px}
+ #missionHud .mission-title{font-size:20px;margin-top:2px}#missionHud .mission-sub{display:none}#missionHud .eyebrow{font-size:8px;letter-spacing:1.1px}
+ #battleHud{position:fixed;left:61%;right:auto;top:7px;transform:translateX(-50%);z-index:6;width:176px;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none}
+ #battleHud .hudline{font-size:6px}#battleHud .teams{font-size:6px;letter-spacing:.2px}#battleHud .teams b{display:inline;font-size:24px;margin-right:7px}#battleHud .powerbar{margin:5px 0 4px;height:2px}
+}
+@media(max-width:1399px){
+ #missionHud{display:none!important}#battleHud{left:50%;right:auto;top:10px;transform:translateX(-50%);width:176px;padding:7px 11px}
+ #battleHud .hudline{display:none}#battleHud .teams b{display:inline;font-size:23px;margin-right:5px}#battleHud .teams{font-size:6px;letter-spacing:.1px}#battleHud .powerbar{height:2px;margin:0 0 5px}
+ #waveHud{left:12px;top:12px;transform:none}
+}

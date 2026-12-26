@@ -1,0 +1,22 @@
+{
+  "version": "42.0.0",
+  "bundleSha256": "40889187d01762c7d9a4c39e99697651d821edbbe2965f2c43c8b2780c52513b",
+  "passed": 3,
+  "results": [
+    {
+      "name": "real render queues reproduce the v41 reversal and preserve the entire approach-to-parking stack in v42",
+      "status": "passed",
+      "baselineReversals": 3,
+      "currentReversals": 0
+    },
+    {
+      "name": "both platforms retain positions, view identity and depth ranks through handoff at every quality; return routes clear the lock",
+      "status": "passed",
+      "cohorts": 12
+    },
+    {
+      "name": "scalar monotone depth keys keep global ordering transitive across overlapping formations",
+      "status": "passed"
+    }
+  ]
+}

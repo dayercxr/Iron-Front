@@ -1,0 +1,17 @@
+{
+  "version": "25.0.0",
+  "bundleSha256": "0338ccdf5963e297fb231f79fbb5f5203f1aeb8e55bea9d4105ca036dad2e4c6",
+  "passed": true,
+  "changedModules": [
+    "assembled-game.js",
+    "deck-v20.js",
+    "index.html",
+    "interface-v24.css",
+    "readability-v15.js",
+    "terrain-hd.js"
+  ],
+  "nativeGeometryAndCoreMechanicsUnchanged": true,
+  "unchangedSourceModules": 80,
+  "unchangedAssetAndFontFiles": 335,
+  "note": "Home portrait framing, cached deck-cover material repair, one-time terrain/road baking and version stamps change. Native base geometry, mounting bays, accent masks, all original artwork/fonts, movement/combat/capture/AI/balance, convoy animation and save mechanisms stay exact v24 sources."
+}

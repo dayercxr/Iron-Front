@@ -1,0 +1,50 @@
+{
+  "version": "32.0.0",
+  "bundleSha256": "d8afe97b90fdf82cab5395574392e057dc4e4ed6b6867fe05a0e228f43e6b7c8",
+  "baselineBundleSha256": "327d61a710ea0810db0daf7493a26d52c5ff8f04a28aeff04d6a5dd98d3cf521",
+  "passed": true,
+  "changedSourceModules": [
+    "assembled-game.js",
+    "index.html",
+    "loading-v14.js",
+    "model-renderer.js",
+    "presentation-v30.js",
+    "retina-v17.js",
+    "tank-details-v21.js"
+  ],
+  "newSourceModules": [
+    "render-pool-v32.js",
+    "tank-finish-v32.js"
+  ],
+  "protectedModules": [
+    "motion.js",
+    "arrivals-v9.js",
+    "road-doctrine.js",
+    "topology-v16.js",
+    "tactics.js",
+    "balance-v14.js",
+    "ai-v12.js",
+    "operations.js",
+    "theater.js",
+    "browser-integration.js",
+    "persistence.js",
+    "save-slots-v31.js",
+    "missiles-v22.js",
+    "missile-config-v22.js",
+    "ai-missiles-v23.js",
+    "flags-v14.js",
+    "garrisons-v22.js",
+    "hardpoints-v19.js",
+    "base-details-v21.js",
+    "base-definition-v18.js",
+    "materials-v20.js",
+    "terrain-hd.js",
+    "terrain-v17.js",
+    "terrain-surround-v23.js",
+    "catalogue-v30.js",
+    "research-v21-config.js"
+  ],
+  "unchangedStylesheets": 18,
+  "unchangedNativeArtAndFontFiles": 356,
+  "note": "Simulation, convoy physics, parking, AI, maps, balance, save slots, research, base/terrain geometry, native encoded artwork and CSS stay exact to v31. Native tank decode finishing intentionally repairs roof labels and refines two Abrams engine decks. Renderer caches and loading preparation change only presentation scheduling."
+}

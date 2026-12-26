@@ -1,0 +1,22 @@
+{
+  "version": "37.0.0",
+  "bundleSha256": "bdf535cd194ed0c3d997106867e3d7de1201c3d86ae083bd3a3cb00277070c6f",
+  "baselineBundleSha256": "3b01060f6d50aeedb2047661bb5a6f5fc4444884609f3cadab094f40b918fd91",
+  "passed": true,
+  "changedSourceModules": [
+    "src/arrivals-v9.js",
+    "src/assembled-game.js",
+    "src/index.html",
+    "src/model-renderer.js",
+    "src/presentation-v30.js",
+    "src/render-pool-v32.js",
+    "src/theater-ui.js"
+  ],
+  "addedSourceModules": [
+    "unit-views-v37.js"
+  ],
+  "unchangedAssetFontArtSourceFiles": 391,
+  "unchangedStylesheets": 20,
+  "approachGeometryAndCenterTimesExact": true,
+  "note": "Combat, ownership, supply, rewards, AI, balance, terrain, map generation, source art/fonts, base designs, UI layout, worker preparation, save format and slots are byte-exact to v36. Only per-figure scene ordering, transient native view selection, the authorized small parking turn/fade-onset adjustment and deferred pointer clamping change."
+}

@@ -1,0 +1,220 @@
+{
+  "version": "30.0.0",
+  "bundleSha256": "2aee78ae45488ec89983caedf6e1539bc27576a6df70604937a2b5b6869b178f",
+  "passed": 32,
+  "results": [
+    {
+      "name": "offline title boots at DPR 2 and exposes working menu buttons",
+      "status": "passed"
+    },
+    {
+      "name": "minimal home retains the actual three-model loadout and a main-menu Choose Nation button",
+      "status": "passed",
+      "visibleText": "IRON\nFRONT\nCAMPAIGN\nSURVIVAL\nCURRENT STREAK\nNo active run\nLIFETIME BEST\n—\nRESEARCH\nARSENAL\nCHOOSE NATION\nUSA\nTRAINING\nFIELD MANUAL\nLOADOUT\nEDIT IN ARSENAL\nARMOR\nM1A1 ABRAMS\n↗\nAVIATION\nUH-1 GUNSHIP\n↗\nMISSILES\nMGM-140 ATACMS\n↗\n30.0"
+    },
+    {
+      "name": "the larger warm-metal wordmark is visually distinct from condensed menu lettering",
+      "status": "passed",
+      "title": {
+        "font": "UIBody, Arial, sans-serif",
+        "size": 132,
+        "color": "rgb(230, 207, 154)",
+        "right": 532.09375,
+        "menuRight": 613.390625
+      }
+    },
+    {
+      "name": "command typography uses the embedded bold display face and a static low-contrast vector backdrop",
+      "status": "passed",
+      "font": {
+        "family": "UIDisplay, Arial, sans-serif",
+        "weight": "700",
+        "transform": "uppercase"
+      }
+    },
+    {
+      "name": "Research occupies the viewport and preserves search, branch, zoom, links and Back navigation",
+      "status": "passed"
+    },
+    {
+      "name": "full-screen Arsenal retains origin and availability filters, missile cycles and the twelve defense systems",
+      "status": "passed"
+    },
+    {
+      "name": "Choose Nation has a dedicated main-menu entry and supports draft cancellation, doctrine and custom army color",
+      "status": "passed"
+    },
+    {
+      "name": "1280px full-screen layouts keep primary decisions inside the viewport",
+      "status": "passed"
+    },
+    {
+      "name": "760px full-screen layouts keep primary decisions inside the viewport",
+      "status": "passed"
+    },
+    {
+      "name": "390px full-screen layouts keep primary decisions inside the viewport",
+      "status": "passed"
+    },
+    {
+      "name": "campaign shows six mission names, progression locks and difficulty without revealing level characteristics",
+      "status": "passed"
+    },
+    {
+      "name": "selecting the first mission deploys directly through the real loading path with saved difficulty",
+      "status": "passed"
+    },
+    {
+      "name": "battlefield header and floating command dock are substantially reduced",
+      "status": "passed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1512,
+        "h": 43
+      },
+      "dock": {
+        "x": 296,
+        "y": 874.8125,
+        "w": 920,
+        "h": 97.1875
+      }
+    },
+    {
+      "name": "all combat commands remain accessible in the compact HUD",
+      "status": "passed"
+    },
+    {
+      "name": "dispatch fractions and read-only minimap focus work",
+      "status": "passed"
+    },
+    {
+      "name": "campaign pause, restart cancellation and Escape resume work",
+      "status": "passed"
+    },
+    {
+      "name": "dedicated Settings retains audio controls and returns to the paused operation before resuming",
+      "status": "passed"
+    },
+    {
+      "name": "vertical research and highlighted prerequisite links remain functional",
+      "status": "passed"
+    },
+    {
+      "name": "on-demand arsenal decodes portraits after lazy title startup",
+      "status": "passed"
+    },
+    {
+      "name": "arrival silhouettes remain full-size through the merge, rotation and fade",
+      "status": "passed",
+      "frames": 10
+    },
+    {
+      "name": "1280px viewport retains compact commands and expandable minimap",
+      "status": "passed"
+    },
+    {
+      "name": "760px viewport retains compact commands and expandable minimap",
+      "status": "passed"
+    },
+    {
+      "name": "130 percent text scaling keeps the compact HUD inside a narrow window",
+      "status": "passed",
+      "dock": {
+        "x": 12,
+        "y": 652.734375,
+        "w": 736,
+        "h": 137.265625
+      }
+    },
+    {
+      "name": "Survival menu resumes the same saved battlefield and streak without replacement confirmation",
+      "status": "passed"
+    },
+    {
+      "name": "survival retirement clears the active run and returns to the new menu",
+      "status": "passed"
+    },
+    {
+      "name": "full zoom-out fills wide and tall windows with native-density scenery beyond the world rectangle",
+      "status": "passed"
+    },
+    {
+      "name": "compact selected-base HUD displays native unit portraits and fractional missile production countdown",
+      "status": "passed"
+    },
+    {
+      "name": "Campaign mission selection resumes the same mission, resources, units and moving orders without a replacement prompt",
+      "status": "passed"
+    },
+    {
+      "name": "main-menu Resume campaign preserves the current battlefield exactly",
+      "status": "passed"
+    },
+    {
+      "name": "campaign Continue restores the same moving battle after a real page reload",
+      "status": "passed"
+    },
+    {
+      "name": "manual, command identity and training remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "tested flows have no JavaScript or material-worker errors and respect the finish cache budget",
+      "status": "passed",
+      "material": {
+        "pixels": 1779309,
+        "budget": 83886080,
+        "entries": 15,
+        "queued": 0,
+        "pending": 0,
+        "builds": 15,
+        "synchronous": 0,
+        "evictions": 0,
+        "errors": 0,
+        "worker": true
+      }
+    }
+  ],
+  "screenshots": [
+    "qa/home-v30.jpg",
+    "qa/research-home-v30.jpg",
+    "qa/arsenal-v30.jpg",
+    "qa/defense-v30.jpg",
+    "qa/nation-v30.jpg",
+    "qa/researchNav-1280-v30.jpg",
+    "qa/arsenalNav-1280-v30.jpg",
+    "qa/armyCommandBtn-1280-v30.jpg",
+    "qa/researchNav-760-v30.jpg",
+    "qa/arsenalNav-760-v30.jpg",
+    "qa/armyCommandBtn-760-v30.jpg",
+    "qa/researchNav-390-v30.jpg",
+    "qa/arsenalNav-390-v30.jpg",
+    "qa/armyCommandBtn-390-v30.jpg",
+    "qa/campaign-v30.jpg",
+    "qa/battle-v30.jpg",
+    "qa/pause-v30.jpg",
+    "qa/settings-v30.jpg",
+    "qa/research-v30.jpg",
+    "qa/parking-0-v30.jpg",
+    "qa/parking-0_12-v30.jpg",
+    "qa/parking-0_24-v30.jpg",
+    "qa/parking-0_38-v30.jpg",
+    "qa/parking-0_55-v30.jpg",
+    "qa/parking-0_75-v30.jpg",
+    "qa/parking-1-v30.jpg",
+    "qa/parking-1_3-v30.jpg",
+    "qa/parking-1_6-v30.jpg",
+    "qa/parking-2-v30.jpg",
+    "qa/battle-1280-v30.jpg",
+    "qa/battle-760-v30.jpg",
+    "qa/settings-v30.jpg",
+    "qa/battle-760-large-v30.jpg",
+    "qa/home-return-v30.jpg",
+    "qa/silo-hud-v30.jpg",
+    "qa/edge-fit-1920-v30.jpg",
+    "qa/edge-fit-760-v30.jpg"
+  ],
+  "engine": "158.0.8127.0",
+  "note": "Software Chromium, DPR 2. Test-only simulation freeze; real UI deployment and native terrain generation remain enabled. Native M3 Pro and Safari/Firefox performance not measured."
+}

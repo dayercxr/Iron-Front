@@ -1,0 +1,28 @@
+{
+  "version": "26.0.0",
+  "bundleSha256": "7de4e7f4c8d633cf660e7cb2a60c27b4ba4d55d88dcb0fe5895437ca0eaa77ab",
+  "passed": true,
+  "originalProductionFilesByteExact": true,
+  "originalAtlases": 314,
+  "serviceOverlays": 12,
+  "newNativeSheets": 5,
+  "newNativeFrames": 80,
+  "replacement": "airframes-13 (Ka-52M)",
+  "runtimeUniqueSheets": 330,
+  "runtimeFrames": 1310,
+  "nativeCell": 1280,
+  "losslessWebP": true,
+  "nativeBaseAndRoadArtUnchanged": true,
+  "renderSettings": {
+    "version": 26,
+    "cell": 1280,
+    "angles": 16,
+    "span": 17,
+    "cameraElevation": 60,
+    "samples": 40,
+    "denoising": true,
+    "renderer": "4.5.4 LTS",
+    "originalGeometry": true
+  },
+  "note": "Four new armor sheets and one replacement airframe. Native source files remain exact. Complete procedural Blender sources and packer included; original images informed proportions and are not embedded."
+}

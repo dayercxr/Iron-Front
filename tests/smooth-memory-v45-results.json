@@ -1,0 +1,167 @@
+{
+  "version": "45.0.0",
+  "bundleSha256": "b20857868264b0efe93e384187fb3776a948b9a778484d205652dc193932c20f",
+  "passed": 10,
+  "results": [
+    {
+      "name": "gentle and subtle arcs have lower display angular-rate variation at 30/60/120/144Hz with exact physical travel, positions and 1.5-degree hull bounds",
+      "status": "passed",
+      "frames": 22973,
+      "traces": [
+        {
+          "hz": 30,
+          "bend": 3,
+          "leader": 0.7808602566339974,
+          "followers": 0.6211198559652139
+        },
+        {
+          "hz": 30,
+          "bend": 12,
+          "leader": 0.9475243640108374,
+          "followers": 0.844356018381352
+        },
+        {
+          "hz": 30,
+          "bend": 35,
+          "leader": 0.9209793149293466,
+          "followers": 0.9673117451580131
+        },
+        {
+          "hz": 60,
+          "bend": 3,
+          "leader": 0.7833712714416585,
+          "followers": 0.6214929454911279
+        },
+        {
+          "hz": 60,
+          "bend": 12,
+          "leader": 0.9240085785288636,
+          "followers": 0.7532456415162706
+        },
+        {
+          "hz": 60,
+          "bend": 35,
+          "leader": 0.8186670418938463,
+          "followers": 0.7961248018784093
+        },
+        {
+          "hz": 120,
+          "bend": 3,
+          "leader": 0.7915217048432848,
+          "followers": 0.6213371310934385
+        },
+        {
+          "hz": 120,
+          "bend": 12,
+          "leader": 0.9206933333891423,
+          "followers": 0.5710780630257893
+        },
+        {
+          "hz": 120,
+          "bend": 35,
+          "leader": 0.8651065303406202,
+          "followers": 0.5980957238103163
+        },
+        {
+          "hz": 144,
+          "bend": 3,
+          "leader": 0.8020026036666966,
+          "followers": 0.6212942721657109
+        },
+        {
+          "hz": 144,
+          "bend": 12,
+          "leader": 0.9237801619271615,
+          "followers": 0.5426773260614967
+        },
+        {
+          "hz": 144,
+          "bend": 35,
+          "leader": 0.8937776133657938,
+          "followers": 0.5611419447063257
+        }
+      ]
+    },
+    {
+      "name": "arc-length cubic bearings are C1 at sampled joins, shape-preserving and cached; wrap and coincident points remain finite",
+      "status": "passed",
+      "joins": 29
+    },
+    {
+      "name": "v44 fallback LRU reproduces full-resolution aliasing; v45 touches the stored fallback without replacing it",
+      "status": "passed",
+      "baseline": {
+        "replaced": true,
+        "before": 147456,
+        "actual": 409600
+      },
+      "current": {
+        "replaced": false,
+        "before": 147456,
+        "actual": 147456
+      }
+    },
+    {
+      "name": "full-resolution material selection and existing fallback pixels remain exact during replacement",
+      "status": "passed"
+    },
+    {
+      "name": "identical small full/fallback finishes share one backing store without reducing cache coverage",
+      "status": "passed",
+      "baseline": {
+        "surfaces": 240,
+        "bytes": 78643200,
+        "cacheEntries": 120,
+        "fallbackEntries": 120
+      },
+      "current": {
+        "surfaces": 120,
+        "bytes": 39321600,
+        "cacheEntries": 120,
+        "fallbackEntries": 120
+      },
+      "bytesSaved": 39321600
+    },
+    {
+      "name": "promotion-pressure accounting remains exact and bounded instead of negative and unbounded on Canvas fallback",
+      "status": "passed",
+      "baseline": {
+        "minimumTracked": -37171200,
+        "tracked": -37171200,
+        "actual": 88473600,
+        "budget": 20971520,
+        "entries": 600
+      },
+      "current": {
+        "minimumTracked": 0,
+        "tracked": 20938752,
+        "actual": 20938752,
+        "budget": 20971520,
+        "entries": 142
+      },
+      "backingBytesSaved": 270139392
+    },
+    {
+      "name": "shared native surfaces survive full-cache eviction and release only after their last fallback reference",
+      "status": "passed"
+    },
+    {
+      "name": "ImageBitmap-like zero-dimension close occurs exactly once after final cache ownership and leaves correct counters",
+      "status": "passed"
+    },
+    {
+      "name": "shared small finishes retain native full-finish RGBA pixels without a redundant resampling copy",
+      "status": "passed"
+    },
+    {
+      "name": "cached continuous bearing queries keep software CPU cost within the baseline guard",
+      "status": "passed",
+      "samples": 6,
+      "queriesPerSample": 24000,
+      "baselineMedianMs": 136.49377300000015,
+      "currentMedianMs": 116.02170000000024,
+      "ratio": 0.8500146010323864,
+      "scope": "path/formation query microbenchmark, not GPU frame rate"
+    }
+  ]
+}

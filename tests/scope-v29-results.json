@@ -1,0 +1,16 @@
+{
+  "version": "29.0.0",
+  "bundleSha256": "b9eb9293801a3120dcb5ac4158ca4aab63276804f4eb2d20110dcd53c1f3060d",
+  "passed": true,
+  "changedModules": [
+    "arrivals-v9.js",
+    "assembled-game.js",
+    "index.html",
+    "interface-v24.css",
+    "model-renderer.js"
+  ],
+  "unchangedSourceModules": 83,
+  "unchangedArtAndFontFiles": 346,
+  "combatCaptureAIResearchAndMissileSourcesUnchanged": true,
+  "note": "Time-headway visual spacing and variable parking/fade cadence; command-label wrapping, contained Home symbol and three-column narrow action layout. Logical motion, terrain seam repair, flags, records, saves, combat, research, AI, fonts and native artwork remain exact to v28."
+}

@@ -1,0 +1,22 @@
+{
+  "version": "46.0.0",
+  "bundleSha256": "5c0514eea4a8edf2c264d5671f77924d6c6eb0a175254f3d7e7691b9be85a685",
+  "passed": true,
+  "baseline": "delivered V45 source ZIP",
+  "preservedFiles": 1335,
+  "protectedExistingArtFontStyleFiles": 412,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/assembled-game.js",
+    "src/defenses-v10.js",
+    "src/research-v14.js",
+    "tests/harness.cjs"
+  ],
+  "simulationMotionBalanceAIMapsSaveMaterialCachesAndArmorySourcesByteExact": true,
+  "newArtwork": "two replacement atlases, six models x eight views, native 1024px; originals retained as historical source",
+  "researchEconomyPrerequisitesAndModuleEffectsPreserved": true
+}

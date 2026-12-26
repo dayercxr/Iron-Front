@@ -1,0 +1,37 @@
+{
+  "version": "34.0.0",
+  "bundleSha256": "90b20efa40930c94166091b238ee339517b8f3b860b69bee1fe7aad632b462e5",
+  "passed": 7,
+  "results": [
+    {
+      "name": "actual tank and helicopter draw calls match one/two/three strength buckets at every quality",
+      "status": "passed",
+      "cases": 18
+    },
+    {
+      "name": "native figures emerge sequentially and all three remain visible through spread and approach",
+      "status": "passed"
+    },
+    {
+      "name": "three full-size native models park at center and fade completely in leader-to-tail order",
+      "status": "passed"
+    },
+    {
+      "name": "three-vehicle parking freezes under Pause and respects 2x simulation time",
+      "status": "passed"
+    },
+    {
+      "name": "Pause → Home → cold reload → Campaign Resume preserves all three exact poses and real strength",
+      "status": "passed"
+    },
+    {
+      "name": "High / DPR 2 retains native model rendering without reduced size or image density",
+      "status": "passed"
+    },
+    {
+      "name": "native three-vehicle movement, parking and resume produce no page errors",
+      "status": "passed"
+    }
+  ],
+  "engine": "158.0.8127.0"
+}

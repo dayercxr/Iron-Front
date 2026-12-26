@@ -1,0 +1,240 @@
+{
+  "version": "27.0.0",
+  "bundleSha256": "f388dcf750f6f4b7866fe04b565a7e5233bce414971fe4f926be6e629fc0ff2d",
+  "passed": 6,
+  "results": [
+    {
+      "name": "repeated full-screen transitions release observers, restore the HUD and keep the operation paused while covered",
+      "status": "passed"
+    },
+    {
+      "name": "the translucent Pause panel retains a cached DPR 2 battlefield without continuous redraw",
+      "status": "passed",
+      "draw": {
+        "n": 70,
+        "median": 0,
+        "p95": 0.2999999998137355,
+        "max": 0.8999999999068677,
+        "over100ms": 0
+      }
+    },
+    {
+      "name": "warmed high-quality DPR 2 combat shows no material regression against v26 in the same software Chromium run",
+      "status": "passed",
+      "baseline": {
+        "n": 140,
+        "median": 46.300000000046566,
+        "p95": 70.30000000004657,
+        "max": 192,
+        "over100ms": 2
+      },
+      "current": {
+        "n": 140,
+        "median": 52.799999999813735,
+        "p95": 80.10000000009313,
+        "max": 176.79999999981374,
+        "over100ms": 3
+      }
+    },
+    {
+      "name": "opaque Research screen skips hidden battlefield drawing without reducing pixel density",
+      "status": "passed",
+      "baseline": {
+        "n": 90,
+        "median": 0,
+        "p95": 0.10000000009313226,
+        "max": 0.10000000009313226,
+        "over100ms": 0
+      },
+      "current": {
+        "n": 90,
+        "median": 0,
+        "p95": 0.10000000009313226,
+        "max": 2.099999999627471,
+        "over100ms": 0
+      }
+    },
+    {
+      "name": "stress and repeated navigation produce no page or material-worker errors",
+      "status": "passed"
+    },
+    {
+      "name": "warmed camera pans and zooms retain comparable background rebuild cost at High and DPR 2",
+      "status": "passed",
+      "baseline": {
+        "n": 24,
+        "median": 96.80000000004657,
+        "p95": 120.80000000004657,
+        "max": 123.5
+      },
+      "current": {
+        "n": 24,
+        "median": 100.5,
+        "p95": 125.8000000002794,
+        "max": 129.60000000009313
+      }
+    }
+  ],
+  "runs": {
+    "baseline": {
+      "created": 24,
+      "battle": {
+        "draw": {
+          "n": 140,
+          "median": 46.300000000046566,
+          "p95": 70.30000000004657,
+          "max": 192,
+          "over100ms": 2
+        },
+        "frame": {
+          "n": 140,
+          "median": 66.70000000000073,
+          "p95": 100,
+          "max": 233.39999999999964,
+          "over100ms": 6
+        },
+        "time": 13.569500000000032,
+        "groups": 4,
+        "materials": {
+          "pixels": 1026449,
+          "budget": 83886080,
+          "entries": 33,
+          "queued": 0,
+          "pending": 0,
+          "builds": 33,
+          "synchronous": 0,
+          "evictions": 0,
+          "errors": 0,
+          "worker": true
+        },
+        "density": 2,
+        "canvas": {
+          "w": 2560,
+          "h": 1514
+        }
+      },
+      "covered": {
+        "draw": {
+          "n": 90,
+          "median": 0,
+          "p95": 0.10000000009313226,
+          "max": 0.10000000009313226,
+          "over100ms": 0
+        },
+        "frame": {
+          "n": 90,
+          "median": 16.700000000000728,
+          "p95": 16.700000000000728,
+          "max": 16.799999999999272,
+          "over100ms": 0
+        },
+        "time": 21.402600000000096,
+        "groups": 2,
+        "materials": {
+          "pixels": 5494195,
+          "budget": 83886080,
+          "entries": 68,
+          "queued": 0,
+          "pending": 0,
+          "builds": 68,
+          "synchronous": 0,
+          "evictions": 0,
+          "errors": 0,
+          "worker": true
+        },
+        "density": 2,
+        "canvas": {
+          "w": 2560,
+          "h": 1514
+        }
+      },
+      "cameraMotion": {
+        "n": 24,
+        "median": 96.80000000004657,
+        "p95": 120.80000000004657,
+        "max": 123.5
+      }
+    },
+    "current": {
+      "created": 24,
+      "battle": {
+        "draw": {
+          "n": 140,
+          "median": 52.799999999813735,
+          "p95": 80.10000000009313,
+          "max": 176.79999999981374,
+          "over100ms": 3
+        },
+        "frame": {
+          "n": 140,
+          "median": 83.29999999999927,
+          "p95": 116.70000000000073,
+          "max": 216.60000000000036,
+          "over100ms": 15
+        },
+        "time": 15.426300000000053,
+        "groups": 4,
+        "materials": {
+          "pixels": 1026449,
+          "budget": 83886080,
+          "entries": 33,
+          "queued": 0,
+          "pending": 0,
+          "builds": 33,
+          "synchronous": 0,
+          "evictions": 0,
+          "errors": 0,
+          "worker": true
+        },
+        "density": 2,
+        "canvas": {
+          "w": 2560,
+          "h": 1514
+        }
+      },
+      "covered": {
+        "draw": {
+          "n": 90,
+          "median": 0,
+          "p95": 0.10000000009313226,
+          "max": 2.099999999627471,
+          "over100ms": 0
+        },
+        "frame": {
+          "n": 90,
+          "median": 16.69999999999709,
+          "p95": 16.799999999995634,
+          "max": 16.80000000000291,
+          "over100ms": 0
+        },
+        "time": 23.48280000000011,
+        "groups": 2,
+        "materials": {
+          "pixels": 5494195,
+          "budget": 83886080,
+          "entries": 68,
+          "queued": 0,
+          "pending": 0,
+          "builds": 68,
+          "synchronous": 0,
+          "evictions": 0,
+          "errors": 0,
+          "worker": true
+        },
+        "density": 2,
+        "canvas": {
+          "w": 2560,
+          "h": 1514
+        }
+      },
+      "cameraMotion": {
+        "n": 24,
+        "median": 100.5,
+        "p95": 125.8000000002794,
+        "max": 129.60000000009313
+      }
+    }
+  },
+  "engine": "158.0.8127.0",
+  "note": "Relative software Chromium measurements on this executor at DPR 2 / High, 1280x800; 24 test convoys plus AI. Native Mac/Safari GPU FPS is not measured. Samples exclude initial deployment and warm-up. Frame times include software raster scheduling; draw times measure game JavaScript/canvas work."
+}

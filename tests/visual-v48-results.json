@@ -1,0 +1,27 @@
+{
+  "version": "48.0.0",
+  "bundleSha256": "90c89a7364fc0b2efdfccc21f100476e135a43822df29dc7ff4bcb3afb513d06",
+  "passed": 4,
+  "results": [
+    {
+      "name": "all names, stats, unlocks, research copy, costs and module effects remain exact to V47",
+      "status": "passed"
+    },
+    {
+      "name": "the compiled game replaces only eighteen gun sheets and their three research portraits; every other embedded asset remains exact",
+      "status": "passed",
+      "gunSheets": 18,
+      "portraits": 3
+    },
+    {
+      "name": "every gun tier renders at all authored angles for all owners, including neutral sites",
+      "status": "passed",
+      "draws": 1440
+    },
+    {
+      "name": "Coyote and the retained interceptor mounts compose on supported sockets across base categories and fortification 0/III/VI",
+      "status": "passed",
+      "cases": 9
+    }
+  ]
+}

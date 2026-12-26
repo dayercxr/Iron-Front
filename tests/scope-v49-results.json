@@ -1,0 +1,19 @@
+{
+  "version": "49.0.0",
+  "bundleSha256": "841164524e2d1ff010376f6bc84251445938beb5026a77959e8730d7f5e9cf28",
+  "passed": true,
+  "baseline": "delivered V48 source ZIP",
+  "preservedFiles": 1543,
+  "protectedExistingArtFontStyleFiles": 523,
+  "changedExistingFiles": [
+    "README.md",
+    "build.py",
+    "package-lock.json",
+    "package.json",
+    "package_browser.py",
+    "src/assembled-game.js"
+  ],
+  "allExecutableJavaScriptByteExactApartFromReleaseMarker": true,
+  "newArtwork": "18 conventional gun sheets x 16 native views and 3 refreshed research portraits",
+  "preserved": "all balance, research copy, mechanics, physics, saves, V48 preview loading, camera allocation reuse and terrain edges"
+}
