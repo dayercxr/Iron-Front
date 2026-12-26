@@ -14,8 +14,4 @@ Install the pinned JavaScript test dependencies with `npm ci`. Python asset chec
 
 Run `python package_browser.py` after verification. It packages the explicit `SOURCE-FILES.json` inventory, checks a byte-identical clean build, regenerates `SOURCE-MANIFEST.json`, verifies ZIP integrity and normalizes archive metadata. Historical versioned tests and reports are retained; their original external-baseline requirements still apply. Only `*-1.0.0-results.json` reports describe this release.
 
-## Artwork and source
 
-The game retains all V49 original artwork, three gun tiers, sixteen gun directions and native 1024px gun views. Asset generation scripts and public visual-reference notes remain in `art-source`; the production atlases are under `rendered-assets`. Blender is required only to regenerate 3D artwork. Older generation scripts are historical; consult their corresponding manifests before overwriting production assets.
-
-Font licenses, attribution and modification notices are included under `fonts`. Existing third-party notices and public reference links are retained. Handover documents are omitted from this release. Source comments and Python docstrings have been removed; executable game code is equivalent to V49 apart from the release identifier.
