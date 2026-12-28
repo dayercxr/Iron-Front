@@ -9,7 +9,7 @@
     "package": "python package_browser.py"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "0.1.100",
+    "@napi-rs/canvas": "1.2.1",
     "playwright-core": "1.56.1"
   }
 }
