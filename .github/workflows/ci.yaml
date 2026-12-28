@@ -37,13 +37,17 @@ jobs:
         run: npm test
       - name: Verify clean rebuild and source archive
         run: npm run package
+      - name: Stage release files
+        run: |
+          mkdir -p release
+          cp Iron-Front.html release/
+          cp ../Iron-Front-1.0.0-Source.zip release/
+
       - name: Upload verified release files
         uses: actions/upload-artifact@v4
         with:
           name: iron-front-release
-          path: |
-            Iron-Front.html
-            ../Iron-Front-1.0.0-Source.zip
+          path: release/
           if-no-files-found: error
           retention-days: 14
       - name: Upload test reports and captures
